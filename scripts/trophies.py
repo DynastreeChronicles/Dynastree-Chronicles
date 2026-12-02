@@ -16,8 +16,8 @@ which belong to the live standings and leaderboard). They are only shown for the
   punching_bag     The Punching Bag: highest regular-season points against (PA).
   quote_of_year    Quote of the Year: the desk's pick from the weekly Quotes of the Week.
 
-The last four have NO ART YET. Until assets/trophies/<file>.webp and <file>-sm.webp exist, img() draws a dashed placeholder cup labelled
-"Art coming soon". Drop the two files in (and fix the sizes in TROPHIES if they are not 480x640 / 180x240) and the real art replaces it, no other change.
+All eleven trophies now have art. If a file is ever missing, img() falls back to a dashed placeholder cup labelled "Art coming soon"
+(it needs both assets/trophies/<file>.webp and <file>-sm.webp). Each trophy keeps its own aspect ratio, so fix its sizes in TROPHIES to match the files.
 Files live in assets/trophies/<file>.webp (tall, 640 px) and <file>-sm.webp (240 px, for tight spots).
 To show a trophy anywhere new, call trophies.img(key, root) rather than writing the <img> by hand.
 """
@@ -32,10 +32,10 @@ TROPHIES = {
     "best_manager": ("best-manager", "Best Manager",     "Best Manager award",           (435, 640),    (163, 240)),
     "biggest_tank": ("biggest-tank", "Biggest Tank",     "Biggest Tank award",           (437, 640),    (164, 240)),
     "waiver_mvp":   ("waiver-mvp",   "Waiver Wire MVP",  "Waiver Wire MVP award",        (438, 640),    (164, 240)),
-    "best_draft_pick": ("best-draft-pick", "Best Draft Pick", "Highest-scoring player from the most recent draft", (480, 640), (180, 240)),
-    "the_shark":    ("the-shark",    "The Shark",        "Trade of the year",            (480, 640),    (180, 240)),
-    "punching_bag": ("punching-bag", "The Punching Bag", "Highest points against (PA)",  (480, 640),    (180, 240)),
-    "quote_of_year": ("quote-of-the-year", "Quote of the Year", "Best quote of the year", (480, 640),  (180, 240)),
+    "best_draft_pick": ("best-draft-pick", "Best Draft Pick", "Highest-scoring player from the most recent draft", (479, 640), (180, 240)),
+    "the_shark":    ("the-shark",    "The Shark",        "Trade of the year",            (460, 640), (172, 240)),
+    "punching_bag": ("punching-bag", "The Punching Bag", "Highest points against (PA)",  (498, 640), (187, 240)),
+    "quote_of_year": ("quote-of-the-year", "Quote of the Year", "Best quote of the year", (489, 640), (183, 240)),
 }
 AWARD_KEYS = ("apex_predator", "best_manager", "biggest_tank", "waiver_mvp", "best_draft_pick", "the_shark", "punching_bag", "quote_of_year")   # derived from the numbers, each with its reserved trophy
 SHELF_ORDER = ("lombardi", "silver_cup", "apex_predator", "best_manager", "toilet_bowl", "biggest_tank", "waiver_mvp", "bold_hit",
