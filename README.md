@@ -333,7 +333,7 @@ Details: `DYNASTREE_REFERENCE.md` sections 3b and 6c.
 | Managers | `/managers/` and `/managers/<handle>/` | `build_managers.py` | One page per manager: record, stat tiles, game log, transactions, desk quotes, bio, trophy case, portfolio value. Alumni keep their pages. The home page gets the ranked portfolio table, "The Market". |
 | Market | `/market/` | `build_managers.py` | The Market table at the top (`#market`), the trade calculator below it (`#calculator`). |
 | Rules & Scoring | `/rules/` (sections `#rules` and `#scoring`) | `build_site.py` | Rules and settings (from `data/settings.json` and the league data), then the scoring system, on one page with a Rules and a Scoring jump button. `/scoring/` is a redirect stub to `/rules/#scoring` so old links still work. |
-| History | `/history/` | `build_history.py` | Hall of Fame, in order: award shelf (with a live regular-season progress bar on the active season), prediction ledger, manager careers, all-time records, season-by-season timeline. There is no Champions wall; the champion and the Toilet Bowl winner are on the award shelf. |
+| History | `/history/` | `build_history.py` | Hall of Fame, in order: award shelf (with a live regular-season progress bar on the active season), prediction ledger, manager careers, all-time records (ten traveling medals, see below), season-by-season timeline. There is no Champions wall; the champion and the Toilet Bowl winner are on the award shelf. |
 | Ledger | `/ledger/` | `build_ledger.py` | Every draft pick and trade, with grades and blockbuster scores. |
 | Receipts | `/receipts/` | `build_receipts.py` | Every quote, hit, bold prediction and hot take, with filters and a random-receipt button. |
 
@@ -349,7 +349,7 @@ MAXPF is **Max PF: the points of each week's best possible lineup, added up over
 
 ## 12. Trophies (reserved art)
 
-Eleven trophies are reserved for one job each (the last four have placeholder art until their files are added). They live in `assets/trophies/` and are mapped in `scripts/trophies.py`, the single place that says which trophy means what. Each has a full version and a `-sm` version for tight spots.
+Eleven trophies are reserved for one job each. They live in `assets/trophies/` and are mapped in `scripts/trophies.py`, the single place that says which trophy means what. Each has a full version and a `-sm` version for tight spots.
 
 | Trophy | File | Used for |
 |---|---|---|
@@ -358,19 +358,19 @@ Eleven trophies are reserved for one job each (the last four have placeholder ar
 | Best Manager (football with the rising arrow) | `best-manager` | Hall of Fame award shelf |
 | Biggest Tank (deflated football, 1.01) | `biggest-tank` | Hall of Fame award shelf |
 | Waiver Wire MVP (diamond) | `waiver-mvp` | Hall of Fame award shelf |
-| Best Draft Pick | `best-draft-pick` | Hall of Fame award shelf (art pending) |
-| The Shark | `the-shark` | Hall of Fame award shelf (art pending) |
-| The Punching Bag | `punching-bag` | Hall of Fame award shelf (art pending) |
-| Quote of the Year | `quote-of-the-year` | Hall of Fame award shelf (art pending) |
+| Best Draft Pick | `best-draft-pick` | Hall of Fame award shelf |
+| The Shark | `the-shark` | Hall of Fame award shelf |
+| The Punching Bag | `punching-bag` | Hall of Fame award shelf |
+| Quote of the Year | `quote-of-the-year` | Hall of Fame award shelf |
 
-Until `assets/trophies/<file>.webp` and `<file>-sm.webp` both exist, `trophies.img()` draws a dashed "Art coming soon" placeholder. Add the two files (and fix the sizes in `TROPHIES` if they are not 480x640 and 180x240) and the real art takes over with no other change.
+All eleven have art. If `assets/trophies/<file>.webp` or `<file>-sm.webp` is ever missing, `trophies.img()` draws a dashed "Art coming soon" placeholder. Each trophy keeps its own aspect ratio (full version 640 px tall, `-sm` 240 px tall), so set its sizes in `TROPHIES` to match the files.
 
 They are separate from the in-season rank trophies (`trophy-gold`, `-silver`, `-bronze`, `-trash`), which belong to the live standings and leaderboard. Do not use the five above for rank.
 
 Where they appear:
 
 * **History page:** the Champions wall was removed. `build_history.py` still warns in the build log when a closed season has no champion in `data/history.json`.
-* **History page, Award shelf:** Best Manager, Biggest Tank and Waiver Wire MVP each show their own trophy.
+* **History page, Award shelf:** every award except the Bold Prediction Hit (which uses its badge) shows its own trophy, in the order set by `SHELF_ORDER` in `scripts/trophies.py`: League Champion, Silver Cup, Apex Predator, Best Manager, Best Draft Pick, The Shark, Waiver Wire MVP, Quote of the Year, Toilet Bowl Champion, Biggest Tank, The Punching Bag, Bold Prediction Hit.
 * **Manager pages, Trophy case:** appears only once a manager has actually won something. Champion and Toilet Bowl come from `data/history.json`. The three awards count once their season is closed, or earlier if `history.json` names the winner by hand. A live season's current leader does not get the trophy early.
 
 To show one anywhere new, call `trophies.img("lombardi", root)` (keys: `lombardi`, `silver_cup`, `apex_predator`, `toilet_bowl`, `best_manager`, `biggest_tank`, `waiver_mvp`, `best_draft_pick`, `the_shark`, `punching_bag`, `quote_of_year`) instead of writing the `<img>` by hand.
@@ -488,3 +488,9 @@ Open the **Actions** tab, click the latest "Update league data" run, and read th
 * **Portfolio section or market table missing:** read the "Pull FantasyCalc values and build portfolios" step. It can warn and still pass; the pages show nothing until `data/<season>/portfolio.json` exists. A "Picks with no FantasyCalc value" warning means FantasyCalc has no value for that pick (or renamed it); check `parse_pick`.
 * **Style changes:** `css/dynastree.css` (site and issues) or the page's own stylesheet (`css/managers.css`, `history.css`, `ledger.css`, `receipts.css`).
 * **Push failed in the Commit step:** it retries three times. If it still fails, run the Action again by hand.
+
+## Medals (all-time records)
+
+Each of the ten all-time records has one medal (`scripts/medals.py`, art in `assets/medals/`, styles in `css/medals.css`). Medals travel: they sit in the trophy case of whoever holds the record now and move on the next build when a record is broken. Single-season trophies are kept forever, with the year they were won. The History page tiles come from `record_tiles()` in `build_history.py`; the manager pages get the current holders from `medal_holders()`. The award shelf and the manager trophy case share one order (`SHELF_ORDER` / `CASE_ORDER` in `scripts/trophies.py`).
+
+On a manager page the trophy case shows single-season trophies first, each with its year underneath, then a "Record medals" group with the medals that manager holds today (`load_medals()` in `build_managers.py`). The winners bracket is 8 teams: set `playoff_teams` to 8 in `data/settings.json` (the code default is 6).

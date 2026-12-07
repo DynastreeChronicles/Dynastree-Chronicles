@@ -14,6 +14,7 @@ import shell as sh
 import auto_data as ad
 import seasons as ss
 import trophies as tr
+import medals as md
 try:
     import pull_player_stats as pps   # only for norm(), the same name key the stats files use
 except Exception:
@@ -118,22 +119,76 @@ def records(S, ps):
             streak.append((top[0], m, span, "Still active" if top[3] else "Snapped"))
     return best, worst, blow, mxp, streak, faab
 
-def record_tiles(S, ps):
+OMA_SKIP_POS = ("DEF",)   # One-Man Army is about players; a team defense does not count (add "DEF" back by emptying this tuple)
+
+def extra_records(S):
+    """The four newer all-time records, as (value, manager, where, context) rows in the order the games were played:
+    Peak Wealth Index (highest weekly total in data/<year>/wealth.json), Photo Finish (smallest winning margin), The Fleece God
+    (biggest single-trade value gain ever) and One-Man Army (biggest single-player score in a week, starter or bench; each team's
+    best starter is its week's `mvp` and its best bench player is `best_bench`, so the league-wide maximum is always one of those)."""
+    wealth, photo, fleece, oma = [], [], [], []
+    for s in S:
+        y = s["year"]
+        for w in s["weeks"]:
+            loc = f'{y} &middot; Week {w["week"]}'
+            for t in w["teams"]:
+                if t["result"] == "W" and t["points"] - t["opponent_points"] > 0:
+                    photo.append((round(t["points"] - t["opponent_points"], 2), t["manager"], loc,
+                                  f'{fmt(t["points"])} to {fmt(t["opponent_points"])} over {esc(t["opponent"])}'))
+                for key, where in (("mvp", "in the starting lineup"), ("best_bench", "on the bench")):
+                    p = t.get(key)
+                    if isinstance(p, dict) and p.get("pts") is not None and p.get("pos") not in OMA_SKIP_POS:
+                        oma.append((p["pts"], t["manager"], loc, f'{esc(p["name"])} ({esc(p.get("pos", ""))}), {where}, against {esc(t["opponent"])}'))
+        wk = (jload(f"data/{y}/wealth.json", {}) or {}).get("weeks") or {}
+        for n in sorted(wk, key=lambda k: int(k) if str(k).isdigit() else 0):
+            for m, r in (wk[n].get("teams") or {}).items():
+                wealth.append((r["total"], m, f'{y} &middot; Week {n}', f'Roster {r["roster"]:,} + picks {r["picks"]:,}'))
+        b = _trade_best(y)
+        if b:
+            fleece.append((b[0], b[1]["manager"], f'{y} &middot; Week {b[4].get("week", "?")}', esc(_trade_text(b))))
+    return wealth, photo, fleece, oma
+
+def record_table(S, ps):
+    """[(key, rows best-first, value formatter)] for all ten all-time records, in the order of medals.ORDER. A tie keeps the earlier
+    holder (sorts are stable and rows are built in the order the games were played)."""
     best, worst, blow, mxp, streak, faab = records(S, ps)
-    spec = [("Best single week", "&#128293;", sorted(best, key=lambda x: -x[0]), fmt),
-            ("Worst week", "&#129398;", sorted(worst, key=lambda x: x[0]), fmt),
-            ("Biggest blowout", "&#128165;", sorted(blow, key=lambda x: -x[0]), lambda v: "+" + fmt(v)),
-            ("Best MAXPF season", "&#128208;", sorted(mxp, key=lambda x: -x[0]), fmt),
-            ("Longest win streak", "&#9889;", sorted(streak, key=lambda x: -x[0]), lambda v: f"{v} wins"),
-            ("Most FAAB on one player", "&#128176;", sorted(faab, key=lambda x: -x[0]), lambda v: f"${v}")]
+    wealth, photo, fleece, oma = extra_records(S)
+    spec = {"best_week": (sorted(best, key=lambda x: -x[0]), fmt),
+            "worst_week": (sorted(worst, key=lambda x: x[0]), fmt),
+            "blowout": (sorted(blow, key=lambda x: -x[0]), lambda v: "+" + fmt(v)),
+            "maxpf": (sorted(mxp, key=lambda x: -x[0]), fmt),
+            "streak": (sorted(streak, key=lambda x: -x[0]), lambda v: f"{v} wins"),
+            "faab": (sorted(faab, key=lambda x: -x[0]), lambda v: f"${v}"),
+            "wealth": (sorted(wealth, key=lambda x: -x[0]), lambda v: f"{v:,}"),
+            "photo": (sorted(photo, key=lambda x: x[0]), lambda v: "+" + fmt(v)),
+            "fleece": (sorted(fleece, key=lambda x: -x[0]), lambda v: f"+{v:,}"),
+            "oma": (sorted(oma, key=lambda x: -x[0]), fmt)}
+    return [(k, spec[k][0], spec[k][1]) for k in md.ORDER]
+
+def medal_holders(S=None, ps=None):
+    """Every all-time medal and who holds it right now: {manager: [{"key", "label", "value", "ctx", "loc"}]}.
+    Used by the manager pages for their trophy case. Medals travel: the holder is simply whoever is first in each record today,
+    so a broken record moves the medal on the next build with nothing to edit."""
+    if S is None:
+        S = load_seasons()
+    if ps is None:
+        ps = load_settings()[0]
+    out = defaultdict(list)
+    for key, rows, f in record_table(S, ps):
+        if rows:
+            v, m, loc, ctx = rows[0]
+            out[m].append({"key": key, "label": md.label(key), "value": f(v), "ctx": ctx, "loc": loc})
+    return dict(out)
+
+def record_tiles(S, ps):
     out = []
-    for label, ico, rows, f in spec:
+    for key, rows, f in record_table(S, ps):
         if not rows:
             continue
         v, m, loc, ctx = rows[0]
         nxt = next((r for r in rows[1:] if r[1] != m), None)
         chase = f'<p class="hf-next">Next: {esc(nxt[1])} &middot; {f(nxt[0])}</p>' if nxt else ""
-        out.append(f'<div class="hf-rec"><small><i aria-hidden="true">{ico}</i>{label}</small><b>{f(v)}</b>{who(m)}<p>{ctx}</p><p class="hf-loc">{loc}</p>{chase}</div>')
+        out.append(f'<div class="hf-rec hf-rec-m"><div class="hf-mstage">{md.img(key, R, cls="hf-medal")}</div><small>{md.label(key)}</small><b>{f(v)}</b>{who(m)}<p>{ctx}</p><p class="hf-loc">{loc}</p>{chase}</div>')
     return '<div class="hf-recs">' + "".join(out) + "</div>"
 
 # ------------------------------------------------------------------ champions
@@ -232,9 +287,10 @@ def draft_star(y):
     tail = "" if st.get("final") else f' through Week {st.get("through_week")}'
     return (p["m"], f'{p["name"]} ({p["pos"]}, {p["team"]}): {rec["pts"]:.1f} pts{tail}, taken in round {p["r"]}, pick {p["s"]} of the {yrs[-1]} draft')
 
-def shark(y):
-    """The Shark: the trade of the season with the biggest FantasyCalc value gain for one side, measured on the day of the deal
-    (data/market/ledger_values.json, the same numbers as the Ledger's "At the trade" card). Returns (winning manager, text) or None."""
+def _trade_best(y):
+    """The trade of season y with the biggest FantasyCalc value gain for one side, measured on the day of the deal
+    (data/market/ledger_values.json, the same numbers as the Ledger's "At the trade" card). Returns (gap, winning side, losing side,
+    values by manager, transaction) or None. The Shark uses one season's best; The Fleece God takes the best of every season."""
     lv = (jload("data/market/ledger_values.json", {}) or {}).get("trades") or {}
     best = None
     for tx in jload(f"data/{y}/transactions.json", []) or []:
@@ -253,8 +309,9 @@ def shark(y):
         w_, l_ = (a, b) if d > 0 else (b, a)
         if best is None or abs(d) > best[0]:
             best = (abs(d), w_, l_, vs, tx)
-    if not best:
-        return None
+    return best
+
+def _trade_text(best):
     gap, w_, l_, vs, tx = best
     parts = [p["name"] for p in w_.get("receives_players", [])]
     n = len(w_.get("receives_picks", []))
@@ -262,7 +319,12 @@ def shark(y):
         parts.append(f'{n} pick{"" if n == 1 else "s"}')
     got = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1] if parts else "the better end of the deal"
     now = vs[w_["manager"]]["now"] - vs[l_["manager"]]["now"]
-    return (w_["manager"], f'Took {got} from {l_["manager"]} in Week {tx.get("week", "?")}: +{gap:,} in FantasyCalc value on the day, {now:+,} in the latest pull')
+    return f'Took {got} from {l_["manager"]} in Week {tx.get("week", "?")}: +{gap:,} in FantasyCalc value on the day, {now:+,} in the latest pull'
+
+def shark(y):
+    """The Shark: the trade of the season with the biggest FantasyCalc value gain for one side. Returns (winning manager, text) or None."""
+    best = _trade_best(y)
+    return (best[1]["manager"], _trade_text(best)) if best else None
 
 def award_values(S, H, preds):
     IS = all_issue_data()
@@ -421,7 +483,7 @@ def shell(body, sub):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hall of Fame &amp; League History | Dynastree Chronicles</title><meta name="description" content="Champions, records, careers, awards and every volume of the Dynastree dynasty league. It never resets."><meta name="robots" content="noindex">
 {bs.og_block("Hall of Fame & League History | Dynastree Chronicles", "Champions, records, careers, awards and every volume of the Dynastree dynasty league. It never resets.", "history/")}
-{fonts}<link rel="stylesheet" href="{R}css/dynastree.css"><link rel="stylesheet" href="{R}css/history.css">
+{fonts}<link rel="stylesheet" href="{R}css/dynastree.css"><link rel="stylesheet" href="{R}css/history.css"><link rel="stylesheet" href="{R}css/medals.css">
 <link rel="icon" type="image/png" sizes="32x32" href="{R}assets/favicon-32.png"><link rel="apple-touch-icon" href="{R}assets/apple-touch-icon.png"></head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="mast"><div class="wrap"><img src="{R}assets/crest-mark.webp" alt="Dynastree Chronicles crest" width="79" height="96"><div><h1><a href="{R}">Dynastree <span>Chronicles</span></a></h1><p>{esc(sub)}</p></div></div></header>

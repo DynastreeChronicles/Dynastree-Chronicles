@@ -9,6 +9,7 @@ import shell as sh
 import market as mk
 import seasons as ss
 import trophies as tr
+import medals as md
 from build_site import esc, av, jload, ROOT, ordinal
 
 slug = lambda m: m.lower()
@@ -18,7 +19,7 @@ def shell(title, desc, body, r, sub, path=""):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Dynastree Chronicles</title><meta name="description" content="{esc(desc)}"><meta name="robots" content="noindex">
 {bs.og_block(title + " | Dynastree Chronicles", desc, path)}
-{FONTS}<link rel="stylesheet" href="{r}css/dynastree.css"><link rel="stylesheet" href="{r}css/managers.css">
+{FONTS}<link rel="stylesheet" href="{r}css/dynastree.css"><link rel="stylesheet" href="{r}css/managers.css"><link rel="stylesheet" href="{r}css/medals.css">
 <link rel="icon" type="image/png" sizes="32x32" href="{r}assets/favicon-32.png"><link rel="apple-touch-icon" href="{r}assets/apple-touch-icon.png"></head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="mast"><div class="wrap"><img src="{r}assets/crest-mark.webp" alt="Dynastree Chronicles crest" width="79" height="96"><div><h1><a href="{r}">Dynastree <span>Chronicles</span></a></h1><p>{esc(sub)}</p></div></div></header>
@@ -217,6 +218,17 @@ def load_trophy_case():
         print(f"  note (trophy case skipped: {e})")
         return {}
 
+MEDALS = {}   # {manager: [{"key", "label", "value", "ctx", "loc"}]}, the all-time record medals each manager holds RIGHT NOW (they travel), filled once in main
+
+def load_medals():
+    """Who holds each all-time record today (build_history.medal_holders). Never lets a problem here stop the manager pages from building."""
+    try:
+        import build_history as bh
+        return bh.medal_holders()
+    except Exception as e:
+        print(f"  note (record medals skipped: {e})")
+        return {}
+
 WEALTH = {}      # data/<display season>/wealth.json, filled once in main
 PORTFOLIO = {}   # data/<display season>/portfolio.json, filled once in main (empty = no portfolio block anywhere)
 
@@ -324,9 +336,13 @@ def portfolio_block(m, r):
             f'<div><dt>Status flag</dt><dd>{STATUS_RULE}</dd></div></dl></details></section>')
 
 def trophy_case(m, r):
-    """A manager's trophy case: only trophies they have actually won. Empty (no section at all) until the first one lands."""
+    """A manager's trophy case. Two kinds of item:
+    - single-season trophies they have actually won (kept forever), each with the year it was won underneath, in tr.CASE_ORDER;
+    - record medals they hold right now. Medals travel: they leave when someone breaks the record and join the new holder's case.
+    Empty (no section at all) until the first one lands."""
     wins = TROPHY_CASE.get(m) or []
-    if not wins:
+    held = MEDALS.get(m) or []
+    if not wins and not held:
         return ""
     cards = []
     for key in tr.CASE_ORDER:
@@ -334,9 +350,19 @@ def trophy_case(m, r):
         if not mine:
             continue
         times = f'<em>{len(mine)}&times;</em>' if len(mine) > 1 else ""
-        lines = "".join(f'<li><b>{esc(w["year"])}</b>{" &middot; " + esc(w["note"]) if w["note"] else ""}</li>' for w in mine)
-        cards.append(f'<li class="tc">{tr.img(key, r, cls="tc-img", small=True)}<div><small>{esc(tr.label(key))}{times}</small><ul>{lines}</ul></div></li>')
-    return f'<h2 class="sec" id="trophies">Trophy case</h2><ul class="tcase">{"".join(cards)}</ul>'
+        years = "".join(f'<li><b>{esc(w["year"])}</b>{"<span>" + esc(w["note"]) + "</span>" if w["note"] else ""}</li>' for w in mine)
+        cards.append(f'<li class="cs-item cs-trophy">{tr.img(key, r, cls="cs-img", small=True)}<small>{esc(tr.label(key))}{times}</small><ul class="cs-years">{years}</ul></li>')
+    out = '<h2 class="sec" id="trophies">Trophy case</h2>'
+    if cards:
+        out += f'<ul class="cs-case">{"".join(cards)}</ul>'
+    if held:
+        rank = {k: i for i, k in enumerate(md.ORDER)}
+        meds = "".join(f'<li class="cs-item cs-medal">{md.img(h["key"], r, cls="cs-img cs-mimg", small=True)}<small>{esc(md.label(h["key"]))}</small>'
+                       f'<b class="cs-val">{esc(h["value"])}</b><span class="cs-loc">{h["loc"]}</span><span class="cs-ctx">{h["ctx"]}</span></li>'
+                       for h in sorted(held, key=lambda h: rank.get(h["key"], 99)))
+        out += ('<h3 class="cs-sub">Record medals</h3><p class="cs-note">Traveling medals: held by whoever owns the all-time record right now, '
+                f'and handed to the next record-breaker.</p><ul class="cs-case cs-medals">{meds}</ul>')
+    return out
 
 def manager_page(m, names, years, display, active):
     r = "../../"
@@ -515,7 +541,7 @@ def hub(rows, quotes, moves, active, alumni):
 
 if __name__ == "__main__":
     display = bs.display_season(); bs.use(display)
-    TROPHY_CASE.update(load_trophy_case()); bs.use(display)
+    TROPHY_CASE.update(load_trophy_case()); MEDALS.update(load_medals()); bs.use(display)
     PORTFOLIO.update(jload(f"data/{display}/portfolio.json", {}) or {})
     WEALTH.update(jload(f"data/{display}/wealth.json", {}) or {})
     market_page()

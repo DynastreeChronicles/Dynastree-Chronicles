@@ -38,11 +38,11 @@ TROPHIES = {
     "quote_of_year": ("quote-of-the-year", "Quote of the Year", "Best quote of the year", (489, 640), (183, 240)),
 }
 AWARD_KEYS = ("apex_predator", "best_manager", "biggest_tank", "waiver_mvp", "best_draft_pick", "the_shark", "punching_bag", "quote_of_year")   # derived from the numbers, each with its reserved trophy
-SHELF_ORDER = ("lombardi", "silver_cup", "apex_predator", "best_manager", "toilet_bowl", "biggest_tank", "waiver_mvp", "bold_hit",
-               "best_draft_pick", "the_shark", "punching_bag", "quote_of_year")   # award shelf: three rows of four
+SHELF_ORDER = ("lombardi", "silver_cup", "apex_predator", "best_manager", "best_draft_pick", "the_shark", "waiver_mvp", "quote_of_year",
+               "toilet_bowl", "biggest_tank", "punching_bag", "bold_hit")   # award shelf: three rows of four
 # Shown to people who earned them, in this order, on their manager page.
-CASE_ORDER = ("lombardi", "silver_cup", "apex_predator", "toilet_bowl", "best_manager", "waiver_mvp", "biggest_tank",
-              "best_draft_pick", "the_shark", "punching_bag", "quote_of_year")
+CASE_ORDER = ("lombardi", "silver_cup", "apex_predator", "best_manager", "best_draft_pick", "the_shark", "waiver_mvp", "quote_of_year",
+              "toilet_bowl", "biggest_tank", "punching_bag")   # same order as the award shelf (the Bold Prediction Hit has no trophy, so it is not in the case)
 
 
 def label(key):

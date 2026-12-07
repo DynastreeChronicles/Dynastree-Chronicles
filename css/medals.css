@@ -1,0 +1,17 @@
+/* Traveling all-time medals (History page records, manager trophy case). Loaded after history.css. */
+.hf-rec-m .hf-mstage{display:flex;align-items:center;justify-content:center;height:132px;margin:.1rem 0 .55rem}
+.hf-rec-m .hf-medal{max-height:128px;width:auto;max-width:100%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.hf-rec-m i.hf-medal{font-size:3.2rem;font-style:normal;filter:none}
+@media(max-width:700px){.hf-rec-m .hf-mstage{height:108px}.hf-rec-m .hf-medal{max-height:104px}}
+
+/* Manager trophy case: trophies (kept forever, year underneath) and record medals (traveling). */
+.cs-case{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
+.cs-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.35rem;padding:.9rem .7rem 1rem;border:1px solid rgba(143,180,255,.22);border-radius:14px;background:linear-gradient(180deg,rgba(16,28,56,.72),rgba(10,18,38,.72))}
+.cs-img{height:150px;width:auto;max-width:100%;object-fit:contain}
+.cs-mimg{height:112px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.cs-item small{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:700;font-size:.95rem;color:var(--green,#45e03a)}
+.cs-item small em{font-style:normal;margin-left:.35rem;color:var(--mute,#8fb4ff)}
+.cs-years{list-style:none;margin:.1rem 0 0;padding:0}.cs-years li{display:flex;flex-direction:column;align-items:center;line-height:1.25}
+.cs-years b{font-size:1.2rem}.cs-years span{font-size:.8rem;color:var(--mute,#8fb4ff)}
+.cs-val{font-size:1.25rem}.cs-loc{font-size:.8rem;color:var(--mute,#8fb4ff)}.cs-ctx{font-size:.78rem;color:var(--mute,#8fb4ff);opacity:.85}
+.cs-sub{margin:1rem 0 .2rem;font:700 1.05rem/1.2 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.06em}.cs-note{margin:0 0 .8rem;font-size:.85rem;color:var(--mute,#8fb4ff)}
