@@ -4,6 +4,11 @@
 .hf-rec-m i.hf-medal{font-size:3.2rem;font-style:normal;filter:none}
 @media(max-width:700px){.hf-rec-m .hf-mstage{height:108px}.hf-rec-m .hf-medal{max-height:104px}}
 
+/* History record tiles: center the text under the medal, including the avatar + name line. */
+.hf-rec-m{text-align:center}
+.hf-rec-m .hf-who{display:inline-flex;align-items:center;justify-content:center;gap:.5rem}
+.hf-rec-m small,.hf-rec-m b,.hf-rec-m p{text-align:center}
+
 /* Manager trophy case: trophies (kept forever, year underneath) and record medals (traveling). */
 .cs-case{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
 .cs-item{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.35rem;padding:.9rem .7rem 1rem;border:1px solid rgba(143,180,255,.22);border-radius:14px;background:linear-gradient(180deg,rgba(16,28,56,.72),rgba(10,18,38,.72))}

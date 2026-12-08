@@ -10,6 +10,7 @@ import market as mk
 import seasons as ss
 import trophies as tr
 import medals as md
+import h2h
 from build_site import esc, av, jload, ROOT, ordinal
 
 slug = lambda m: m.lower()
@@ -19,7 +20,7 @@ def shell(title, desc, body, r, sub, path=""):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Dynastree Chronicles</title><meta name="description" content="{esc(desc)}"><meta name="robots" content="noindex">
 {bs.og_block(title + " | Dynastree Chronicles", desc, path)}
-{FONTS}<link rel="stylesheet" href="{r}css/dynastree.css"><link rel="stylesheet" href="{r}css/managers.css"><link rel="stylesheet" href="{r}css/medals.css">
+{FONTS}<link rel="stylesheet" href="{r}css/dynastree.css"><link rel="stylesheet" href="{r}css/managers.css"><link rel="stylesheet" href="{r}css/medals.css"><link rel="stylesheet" href="{r}css/h2h.css">
 <link rel="icon" type="image/png" sizes="32x32" href="{r}assets/favicon-32.png"><link rel="apple-touch-icon" href="{r}assets/apple-touch-icon.png"></head><body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="mast"><div class="wrap"><img src="{r}assets/crest-mark.webp" alt="Dynastree Chronicles crest" width="79" height="96"><div><h1><a href="{r}">Dynastree <span>Chronicles</span></a></h1><p>{esc(sub)}</p></div></div></header>
@@ -229,6 +230,28 @@ def load_medals():
         print(f"  note (record medals skipped: {e})")
         return {}
 
+H2H = {}      # {manager: {rival: {...}}}: every manager's regular-season record, margins, shootout and trades against every other manager, filled once in main
+
+def load_h2h():
+    """Head-to-head data for every pair (h2h.compute). Never lets a problem here stop the manager pages from building."""
+    try:
+        import build_history as bh
+        S = bh.load_seasons(); ps = bh.load_settings()[0]; trades = []
+        for sn in S:
+            bs.use(sn["year"])
+            lv = (jload("data/market/ledger_values.json", {}) or {}).get("trades") or {}
+            for t in bs.txfeed():
+                if t.get("type") != "trade" or len(t.get("sides", [])) != 2:
+                    continue
+                a, b = t["sides"]
+                then = {x["manager"]: x.get("then") for x in (lv.get(str(t.get("id"))) or {}).get("sides", [])}
+                trades.append({"year": sn["year"], "week": t["week"], "then": then,
+                               "sides": [{"manager": a["manager"], "got": bs.asset_list(a, b)}, {"manager": b["manager"], "got": bs.asset_list(b, a)}]})
+        return h2h.compute(S, ps, trades)
+    except Exception as e:
+        print(f"  note (head-to-head skipped: {e})")
+        return {}
+
 WEALTH = {}      # data/<display season>/wealth.json, filled once in main
 PORTFOLIO = {}   # data/<display season>/portfolio.json, filled once in main (empty = no portfolio block anywhere)
 
@@ -422,7 +445,7 @@ def manager_page(m, names, years, display, active):
     body = f'''<p class="crumb"><a href="../">All managers</a></p>
 <section class="mhero"><div class="mid">{av(m, 120, r)}<div><h2>{esc(m)}</h2>{f'<p class="tn">{esc(team)}</p>' if team else ""}{former}{status}{f'<p class="tag">{esc(bio["tagline"])}</p>' if bio.get("tagline") else ""}</div></div>
 {hero_stats}</section>
-{trophy_case(m, r)}{deskfile}{portfolio_block(m, r)}<h2 class="sec" id="archive">The season archive</h2><div class="yrs">{"".join(blocks)}</div>
+{trophy_case(m, r)}{deskfile}{portfolio_block(m, r)}{h2h.block(m, H2H.get(m) or {}, lambda o: av(o, 44, r), r)}<h2 class="sec" id="archive">The season archive</h2><div class="yrs">{"".join(blocks)}</div>
 {nav}'''
     return shell(m, f"{m}: biography, record, transactions and desk quotes.", body, r, f"Manager file: {m}", f"managers/{slug(m)}/")
 
@@ -541,7 +564,7 @@ def hub(rows, quotes, moves, active, alumni):
 
 if __name__ == "__main__":
     display = bs.display_season(); bs.use(display)
-    TROPHY_CASE.update(load_trophy_case()); MEDALS.update(load_medals()); bs.use(display)
+    TROPHY_CASE.update(load_trophy_case()); MEDALS.update(load_medals()); H2H.update(load_h2h()); bs.use(display)
     PORTFOLIO.update(jload(f"data/{display}/portfolio.json", {}) or {})
     WEALTH.update(jload(f"data/{display}/wealth.json", {}) or {})
     market_page()

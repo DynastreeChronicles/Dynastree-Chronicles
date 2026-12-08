@@ -494,3 +494,8 @@ Open the **Actions** tab, click the latest "Update league data" run, and read th
 Each of the ten all-time records has one medal (`scripts/medals.py`, art in `assets/medals/`, styles in `css/medals.css`). Medals travel: they sit in the trophy case of whoever holds the record now and move on the next build when a record is broken. Single-season trophies are kept forever, with the year they were won. The History page tiles come from `record_tiles()` in `build_history.py`; the manager pages get the current holders from `medal_holders()`. The award shelf and the manager trophy case share one order (`SHELF_ORDER` / `CASE_ORDER` in `scripts/trophies.py`).
 
 On a manager page the trophy case shows single-season trophies first, each with its year underneath, then a "Record medals" group with the medals that manager holds today (`load_medals()` in `build_managers.py`). The winners bracket is 8 teams: set `playoff_teams` to 8 in `data/settings.json` (the code default is 6).
+
+## Head-to-head (manager pages)
+
+Each manager page has a Head-to-head section: pick a rival to see the record, average margins in each side's wins, the highest-scoring shootout and every trade the two have made together. Regular season only. Files: `scripts/h2h.py`, `js/h2h.js`, `css/h2h.css`, wired in by `scripts/build_managers.py`.
+
