@@ -8,6 +8,7 @@
 .hf-rec-m{text-align:center}
 .hf-rec-m .hf-who{display:inline-flex;align-items:center;justify-content:center;gap:.5rem}
 .hf-rec-m small,.hf-rec-m b,.hf-rec-m p{text-align:center}
+.hf-recs .hf-rec.hf-rec-m>small{display:block;width:100%;align-self:center;text-align:center}
 
 /* Manager trophy case: trophies (kept forever, year underneath) and record medals (traveling). */
 .cs-case{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}

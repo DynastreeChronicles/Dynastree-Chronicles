@@ -375,17 +375,12 @@ def trophy_case(m, r):
         times = f'<em>{len(mine)}&times;</em>' if len(mine) > 1 else ""
         years = "".join(f'<li><b>{esc(w["year"])}</b>{"<span>" + esc(w["note"]) + "</span>" if w["note"] else ""}</li>' for w in mine)
         cards.append(f'<li class="cs-item cs-trophy">{tr.img(key, r, cls="cs-img", small=True)}<small>{esc(tr.label(key))}{times}</small><ul class="cs-years">{years}</ul></li>')
-    out = '<h2 class="sec" id="trophies">Trophy case</h2>'
-    if cards:
-        out += f'<ul class="cs-case">{"".join(cards)}</ul>'
     if held:
         rank = {k: i for i, k in enumerate(md.ORDER)}
-        meds = "".join(f'<li class="cs-item cs-medal">{md.img(h["key"], r, cls="cs-img cs-mimg", small=True)}<small>{esc(md.label(h["key"]))}</small>'
-                       f'<b class="cs-val">{esc(h["value"])}</b><span class="cs-loc">{h["loc"]}</span><span class="cs-ctx">{h["ctx"]}</span></li>'
-                       for h in sorted(held, key=lambda h: rank.get(h["key"], 99)))
-        out += ('<h3 class="cs-sub">Record medals</h3><p class="cs-note">Traveling medals: held by whoever owns the all-time record right now, '
-                f'and handed to the next record-breaker.</p><ul class="cs-case cs-medals">{meds}</ul>')
-    return out
+        cards += [f'<li class="cs-item cs-medal">{md.img(h["key"], r, cls="cs-img cs-mimg", small=True)}<small>{esc(md.label(h["key"]))}</small>'
+                  f'<b class="cs-val">{esc(h["value"])}</b><span class="cs-loc">{h["loc"]}</span><span class="cs-ctx">{h["ctx"]}</span></li>'
+                  for h in sorted(held, key=lambda h: rank.get(h["key"], 99))]
+    return f'<h2 class="sec" id="trophies">Trophy case</h2><ul class="cs-case">{"".join(cards)}</ul>'
 
 def manager_page(m, names, years, display, active):
     r = "../../"
