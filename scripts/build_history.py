@@ -182,6 +182,8 @@ def medal_holders(S=None, ps=None):
 
 def record_tiles(S, ps):
     out = []
+    found = [k for k in md.ORDER if md.has_art(k)]
+    print(f"  record medals: art found for {len(found)}/{len(md.ORDER)} in {os.path.join(md.ROOT, 'assets', 'medals')}" + ("" if len(found) == len(md.ORDER) else f" (missing: {', '.join(k for k in md.ORDER if k not in found)})"))
     for key, rows, f in record_table(S, ps):
         if not rows:
             continue
