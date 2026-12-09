@@ -1,15 +1,18 @@
 {
- "generated_at": "2026-12-09T13:10:39+00:00",
+ "generated_at": "2026-12-09T18:26:16+00:00",
  "season": "2026",
  "volume": 1,
  "season_status": "active",
- "data_pulled_at": "2026-12-09T13:10:34+00:00",
- "ready_for_new_issue": true,
- "warnings": [],
+ "data_pulled_at": "2026-12-09T18:26:13+00:00",
+ "ready_for_new_issue": false,
+ "warnings": [
+  "Week 13 is already covered by Issue 14. Wait for Week 14 to go final (Tuesday after its Monday game) before drafting a new issue."
+ ],
  "next_issue": {
-  "no": 14,
-  "wire_week": 13,
-  "pre_week": 14
+  "no": 15,
+  "wire_week": 14,
+  "pre_week": 15,
+  "blocked_until": "Week 14 is final"
  },
  "season_end": {
   "decided": false
@@ -17,17 +20,17 @@
  "predictions_to_rule": [
   {
    "year": 2026,
-   "issue": 13,
+   "issue": 14,
    "i": 0,
-   "prediction": "No trade is processed before the Week 13 deadline",
-   "context": "The chat was silent in Week 12, there were no trades in the feed, and Darkspaces's listings from Week 9 have not moved. Deadline: Week 13 final."
+   "prediction": "Darkspaces beats StealingGas in Week 14",
+   "context": "The desk gives Darkspaces 33% (113 to 137). The commissioner is one of four teams chasing two seats and said \"we have one more week.\" Deadline: Week 14 final."
   },
   {
    "year": 2026,
-   "issue": 13,
+   "issue": 14,
    "i": 1,
-   "prediction": "StealingGas scores 140 or more against CMac91",
-   "context": "He scored 129.34 in Week 12 and averages 141 on the desk's estimate. CMac91's ideal lineup of 208.88 says the opponent has points to find too. Deadline: Week 13 final."
+   "prediction": "Hades9mm scores 100 or more against fumbduckdumbfuck",
+   "context": "He scored 77.32 this week against an average of 134 on the desk's estimate, and his opponent scored 74.82. Deadline: Week 14 final."
   }
  ],
  "final_weeks": [
@@ -47,22 +50,22 @@
  ],
  "in_progress_weeks": [],
  "latest_published_issue": {
-  "no": 13,
+  "no": 14,
   "year": 2026,
-  "title": "Four Teams Are In, Two Are Out, and the League Chat Said Nothing Before the Deadline",
-  "weeks": "Week 12 post-game and Week 13 pre-game",
+  "title": "Zygon Owns the 1 Seed, and Four Teams Fight for the Last Two Seats",
+  "weeks": "Week 13 post-game and Week 14 pre-game",
   "web": true,
   "month": "December 2026",
-  "dek": "Zygon is 11-1 after the week's top score, 172.18, and joins Hades9mm, StealingGas and fumbduckdumbfuck in the eight-team winners bracket. Painty69 and Sarge71 are out, six teams are chasing four seats, and the chat held a four-vote poll and no messages in the week before the Week 13 trade deadline.",
-  "banner": "Four teams are in the winners bracket, two are out, and the chat went quiet",
+  "dek": "Zygon is 12-1 and holds the 1 seed after a 120.96 win over YesChef23, while C33DeezNutzz posted the week's top score, 153.38, in a 76.06-point rout of Hades9mm. Johnny4Skins, Darkspaces, YesChef23 and Snipe58 chase the last two winners-bracket seats in Week 14, the Cowboys defense became the chat's group therapy, and the trade deadline passed without a trade.",
+  "banner": "Zygon owns the 1 seed and four teams fight for the last two seats",
   "ticker": [
-   "Zygon posts the top score, 172.18, and is 11-1; four teams are in the eight-team winners bracket",
-   "Six teams chase the last four seats; Painty69 and Sarge71 are out",
-   "Hades9mm beats CMac91 141.92 to 136.72 while CMac91's ideal lineup scored 208.88",
-   "StealingGas meets CMac91 in the Week 13 Match of the Week, with the trade deadline this week"
+   "C33DeezNutzz posts the top score, 153.38, and beats Hades9mm by 76.06",
+   "Zygon is 12-1 and owns the 1 seed; six teams hold bracket seats",
+   "Johnny4Skins, Darkspaces, YesChef23 and Snipe58 chase two seats in Week 14",
+   "The trade deadline passes with no trade, and Darkspaces spends his last $31 of FAAB"
   ],
-  "wire_week": 12,
-  "standings_week": 12
+  "wire_week": 13,
+  "standings_week": 13
  },
  "week_summary": {
   "week": 13,
@@ -619,279 +622,280 @@
  "market_portfolios": {
   "source": "FantasyCalc",
   "as_of": "2026-12-09",
-  "league_avg": 63388,
+  "league_avg": 63449,
   "how_to_read": "Values are FantasyCalc dynasty trade values (superflex, 12 teams, full PPR). move30 = 30-day market move of the players held now (trade-neutral). since_change = change since the snapshot dated `since` (includes trades). sidelined = value on IR/Out/PUP. Status flags: crash, correction, stable, bull.",
   "crash_watch": [],
   "teams": [
    {
     "manager": "Zygon",
     "rank": 1,
-    "total": 81269,
+    "total": 81226,
     "status": "stable",
-    "move30": -100,
-    "move30_pct": -0.1,
+    "move30": -143,
+    "move30_pct": -0.2,
     "since": "2026-12-04",
-    "since_change": -347,
-    "sidelined": 688,
+    "since_change": -390,
+    "sidelined": 681,
     "sidelined_pct": 0.8,
-    "picks": 27190,
+    "picks": 27210,
     "top_assets": [
-     "Jaxon Smith-Njigba (WR) 10049",
-     "Trey McBride (TE) 6540",
-     "Kenneth Walker III (RB) 5783"
+     "Jaxon Smith-Njigba (WR) 10041",
+     "Trey McBride (TE) 6543",
+     "Patrick Mahomes (QB) 5785"
     ],
     "sidelined_players": [
-     "Chris Brazzell II (IR) 611",
-     "Barion Brown (Doubtful) 77"
+     "Chris Brazzell II (IR) 605",
+     "Barion Brown (Doubtful) 76"
     ]
    },
    {
     "manager": "Darkspaces",
     "rank": 2,
-    "total": 78611,
+    "total": 78662,
     "status": "stable",
-    "move30": 1573,
-    "move30_pct": 2.0,
+    "move30": 1624,
+    "move30_pct": 2.1,
     "since": "2026-12-04",
-    "since_change": 1909,
-    "sidelined": 15585,
+    "since_change": 1960,
+    "sidelined": 15594,
     "sidelined_pct": 19.8,
-    "picks": 26179,
+    "picks": 26205,
     "top_assets": [
-     "Drake Maye (QB) 6352",
-     "Fernando Mendoza (QB) 4735",
-     "Parker Washington (WR) 4049"
+     "Drake Maye (QB) 6333",
+     "Fernando Mendoza (QB) 4716",
+     "Parker Washington (WR) 4012"
     ],
     "sidelined_players": [
-     "Drake Maye (Out) 6352",
-     "Colston Loveland (Out) 3906",
-     "De'Von Achane (IR) 3807",
-     "Terrance Ferguson (IR) 1520"
+     "Drake Maye (Out) 6333",
+     "Colston Loveland (Out) 3929",
+     "De'Von Achane (IR) 3810",
+     "Terrance Ferguson (IR) 1522"
     ]
    },
    {
     "manager": "StealingGas",
     "rank": 3,
-    "total": 73049,
+    "total": 73074,
     "status": "stable",
-    "move30": -584,
+    "move30": -559,
     "move30_pct": -0.8,
     "since": "2026-12-04",
-    "since_change": -93,
-    "sidelined": 16561,
-    "sidelined_pct": 22.7,
-    "picks": 11783,
+    "since_change": -68,
+    "sidelined": 16543,
+    "sidelined_pct": 22.6,
+    "picks": 11793,
     "top_assets": [
-     "Malik Nabers (WR) 6381",
-     "Puka Nacua (WR) 6133",
-     "Trevor Lawrence (QB) 5706"
+     "Malik Nabers (WR) 6379",
+     "Puka Nacua (WR) 6128",
+     "Trevor Lawrence (QB) 5705"
     ],
     "sidelined_players": [
-     "Puka Nacua (IR) 6133",
-     "Jaxson Dart (IR) 3814",
+     "Puka Nacua (IR) 6128",
+     "Jaxson Dart (IR) 3807",
      "Antonio Williams (Out) 1958",
-     "Michael Penix Jr. (Out) 1700",
-     "De'Zhaun Stribling (IR) 1638"
+     "Michael Penix Jr. (IR) 1701",
+     "De'Zhaun Stribling (IR) 1640"
     ]
    },
    {
     "manager": "Painty69",
     "rank": 4,
-    "total": 68372,
+    "total": 68435,
     "status": "stable",
-    "move30": 1510,
-    "move30_pct": 2.3,
+    "move30": 1573,
+    "move30_pct": 2.4,
     "since": "2026-12-04",
-    "since_change": 464,
+    "since_change": 527,
     "sidelined": 0,
     "sidelined_pct": 0.0,
-    "picks": 14361,
+    "picks": 14371,
     "top_assets": [
-     "Jahmyr Gibbs (RB) 10857",
-     "Joe Burrow (QB) 8087",
-     "C.J. Stroud (QB) 5064"
+     "Jahmyr Gibbs (RB) 10856",
+     "Joe Burrow (QB) 8078",
+     "C.J. Stroud (QB) 5065"
     ],
     "sidelined_players": []
    },
    {
     "manager": "C33DeezNutzz",
     "rank": 5,
-    "total": 64212,
+    "total": 64261,
     "status": "stable",
-    "move30": 1942,
-    "move30_pct": 3.1,
+    "move30": 1991,
+    "move30_pct": 3.2,
     "since": "2026-12-04",
-    "since_change": 873,
-    "sidelined": 1335,
+    "since_change": 922,
+    "sidelined": 1322,
     "sidelined_pct": 2.1,
-    "picks": 15494,
+    "picks": 15508,
     "top_assets": [
-     "Josh Allen (QB) 10008",
-     "Bucky Irving (RB) 5160",
+     "Josh Allen (QB) 9990",
+     "Bucky Irving (RB) 5164",
      "Chris Olave (WR) 4332"
     ],
     "sidelined_players": [
-     "Jayden Reed (IR) 1154",
-     "Zonovan Knight (Out) 181"
+     "Jayden Reed (IR) 1143",
+     "Zonovan Knight (Out) 179"
     ]
    },
    {
     "manager": "YesChef23",
     "rank": 6,
-    "total": 62314,
+    "total": 62334,
     "status": "stable",
-    "move30": 1105,
+    "move30": 1124,
     "move30_pct": 1.8,
     "since": "2026-12-04",
-    "since_change": -1929,
-    "sidelined": 9987,
+    "since_change": -1909,
+    "sidelined": 9991,
     "sidelined_pct": 16.0,
-    "picks": 17763,
+    "picks": 17781,
     "top_assets": [
-     "Caleb Williams (QB) 7754",
-     "Jeremiyah Love (RB) 5052",
-     "Matthew Golden (WR) 4783"
+     "Caleb Williams (QB) 7767",
+     "Jeremiyah Love (RB) 5056",
+     "Matthew Golden (WR) 4784"
     ],
     "sidelined_players": [
-     "Jeremiyah Love (IR) 5052",
-     "Tyler Shough (Out) 2699",
-     "Jadarian Price (Out) 2236"
+     "Jeremiyah Love (IR) 5056",
+     "Tyler Shough (Out) 2709",
+     "Jadarian Price (Out) 2226"
     ]
    },
    {
     "manager": "Johnny4Skins",
     "rank": 7,
-    "total": 60106,
+    "total": 60179,
     "status": "correction",
-    "move30": -2335,
-    "move30_pct": -3.7,
+    "move30": -2262,
+    "move30_pct": -3.6,
     "since": "2026-12-04",
-    "since_change": -205,
-    "sidelined": 12136,
+    "since_change": -132,
+    "sidelined": 12163,
     "sidelined_pct": 20.2,
-    "picks": 15494,
+    "picks": 15508,
     "top_assets": [
-     "Ja'Marr Chase (WR) 9084",
-     "Lamar Jackson (QB) 4994",
-     "Chuba Hubbard (RB) 3817"
+     "Ja'Marr Chase (WR) 9089",
+     "Lamar Jackson (QB) 4982",
+     "Chuba Hubbard (RB) 3783"
     ],
     "sidelined_players": [
-     "Lamar Jackson (IR) 4994",
-     "Jalen Hurts (IR) 3172",
-     "A.J. Brown (IR) 1897",
-     "Malik Washington (IR) 1124",
-     "Kenny Gainwell (IR) 949"
+     "Lamar Jackson (IR) 4982",
+     "Jalen Hurts (IR) 3173",
+     "A.J. Brown (IR) 1899",
+     "Malik Washington (IR) 1122",
+     "Kenny Gainwell (IR) 987"
     ]
    },
    {
     "manager": "CMac91",
     "rank": 8,
-    "total": 59403,
+    "total": 59533,
     "status": "stable",
-    "move30": -245,
-    "move30_pct": -0.4,
+    "move30": -115,
+    "move30_pct": -0.2,
     "since": "2026-12-04",
-    "since_change": -1441,
-    "sidelined": 2285,
+    "since_change": -1311,
+    "sidelined": 2283,
     "sidelined_pct": 3.8,
-    "picks": 14361,
+    "picks": 14371,
     "top_assets": [
-     "CeeDee Lamb (WR) 7000",
-     "James Cook III (RB) 5203",
-     "Jordan Love (QB) 5033"
+     "CeeDee Lamb (WR) 7001",
+     "James Cook III (RB) 5223",
+     "Jordan Love (QB) 5002"
     ],
     "sidelined_players": [
-     "Alec Pierce (IR) 1644",
-     "Dontayvion Wicks (IR) 641"
+     "Alec Pierce (IR) 1648",
+     "Dontayvion Wicks (IR) 635"
     ]
    },
    {
     "manager": "fumbduckdumbfuck",
     "rank": 9,
-    "total": 55695,
+    "total": 55675,
     "status": "stable",
-    "move30": -647,
-    "move30_pct": -1.1,
+    "move30": -667,
+    "move30_pct": -1.2,
     "since": "2026-12-04",
-    "since_change": -2358,
-    "sidelined": 1095,
+    "since_change": -2378,
+    "sidelined": 1096,
     "sidelined_pct": 2.0,
-    "picks": 15494,
+    "picks": 15508,
     "top_assets": [
-     "Brock Bowers (TE) 7425",
-     "Ashton Jeanty (RB) 4775",
-     "Dak Prescott (QB) 4404"
+     "Brock Bowers (TE) 7399",
+     "Ashton Jeanty (RB) 4777",
+     "Dak Prescott (QB) 4407"
     ],
     "sidelined_players": [
-     "Chimere Dike (IR) 1095"
+     "Chimere Dike (IR) 1096"
     ]
    },
    {
     "manager": "Snipe58",
     "rank": 10,
-    "total": 54690,
+    "total": 54828,
     "status": "stable",
-    "move30": 1220,
-    "move30_pct": 2.3,
+    "move30": 1358,
+    "move30_pct": 2.5,
     "since": "2026-12-04",
-    "since_change": 1243,
-    "sidelined": 3121,
+    "since_change": 1381,
+    "sidelined": 3146,
     "sidelined_pct": 5.7,
-    "picks": 14590,
+    "picks": 14604,
     "top_assets": [
-     "Brock Purdy (QB) 7088",
-     "Justin Jefferson (WR) 6020",
-     "Omarion Hampton (RB) 3451"
+     "Brock Purdy (QB) 7101",
+     "Justin Jefferson (WR) 6053",
+     "Omarion Hampton (RB) 3456"
     ],
     "sidelined_players": [
-     "Malik Willis (IR) 1600",
-     "Jake Ferguson (Out) 1180",
-     "Demond Claiborne (IR) 341"
+     "Malik Willis (IR) 1603",
+     "Jake Ferguson (Out) 1205",
+     "Demond Claiborne (IR) 338"
     ]
    },
    {
     "manager": "Sarge71",
     "rank": 11,
-    "total": 52624,
+    "total": 52711,
     "status": "stable",
-    "move30": 877,
-    "move30_pct": 1.7,
+    "move30": 964,
+    "move30_pct": 1.9,
     "since": "2026-12-04",
-    "since_change": 290,
-    "sidelined": 2502,
-    "sidelined_pct": 4.8,
-    "picks": 17763,
+    "since_change": 377,
+    "sidelined": 3889,
+    "sidelined_pct": 7.4,
+    "picks": 17781,
     "top_assets": [
-     "Bijan Robinson (RB) 9553",
-     "Tetairoa McMillan (WR) 4404",
-     "Sam Darnold (QB) 2419"
+     "Bijan Robinson (RB) 9581",
+     "Tetairoa McMillan (WR) 4407",
+     "Sam Darnold (QB) 2393"
     ],
     "sidelined_players": [
-     "Terry McLaurin (IR) 1120",
-     "Tank Bigsby (IR) 936",
-     "Tyjae Spears (IR) 446"
+     "David Montgomery (IR) 1412",
+     "Terry McLaurin (IR) 1108",
+     "Tank Bigsby (IR) 927",
+     "Tyjae Spears (IR) 442"
     ]
    },
    {
     "manager": "Hades9mm",
     "rank": 12,
-    "total": 50308,
+    "total": 50469,
     "status": "stable",
-    "move30": 1897,
-    "move30_pct": 3.9,
+    "move30": 2058,
+    "move30_pct": 4.3,
     "since": "2026-12-04",
-    "since_change": -758,
-    "sidelined": 3683,
+    "since_change": -597,
+    "sidelined": 3686,
     "sidelined_pct": 7.3,
     "picks": 0,
     "top_assets": [
-     "Amon-Ra St. Brown (WR) 6965",
-     "Jayden Daniels (QB) 5170",
-     "Jared Goff (QB) 3952"
+     "Amon-Ra St. Brown (WR) 6979",
+     "Jayden Daniels (QB) 5207",
+     "Jared Goff (QB) 3944"
     ],
     "sidelined_players": [
-     "TreVeyon Henderson (IR) 1855",
-     "Davante Adams (IR) 1828"
+     "TreVeyon Henderson (IR) 1860",
+     "Davante Adams (IR) 1826"
     ]
    }
   ]
@@ -899,24 +903,6 @@
  "trade_finder": {
   "how": "Each suggestion comes from the Trade Finder logic: one side has a real need (the offered players would raise its starting lineup) or, for a rebuilder, the deal fits its timeline; the two sides are within 10% in FantasyCalc market value; each team is read as a contender, retooling or rebuilder. Build the issue's hypothetical trades from these (a and b are the two managers; as/bs are already in issue wording, keep them as written so the values and the Load in trade calculator link work). Write the desk commentary yourself; do not invent assets or values.",
   "suggestions": [
-   {
-    "a": "StealingGas",
-    "b": "Darkspaces",
-    "as": [
-     "Eli Raridon"
-    ],
-    "bs": [
-     "Brandon Aiyuk",
-     "Kevin Coleman Jr."
-    ],
-    "a_sends_value": 1531,
-    "b_sends_value": 1523,
-    "gap_pct": 1,
-    "why": [
-     "Darkspaces would start Eli Raridon, a 1,531 upgrade to their starting lineup.",
-     "StealingGas gives up 0 in starting lineup value."
-    ]
-   },
    {
     "a": "C33DeezNutzz",
     "b": "Johnny4Skins",
@@ -927,30 +913,12 @@
      "Jaylen Warren",
      "Carson Wentz"
     ],
-    "a_sends_value": 2331,
-    "b_sends_value": 2309,
+    "a_sends_value": 2332,
+    "b_sends_value": 2313,
     "gap_pct": 1,
     "why": [
      "Johnny4Skins: the deal works on value and timing rather than a lineup hole.",
-     "C33DeezNutzz gains 1,005 in starting lineup value."
-    ]
-   },
-   {
-    "a": "Hades9mm",
-    "b": "Sarge71",
-    "as": [
-     "Shedeur Sanders"
-    ],
-    "bs": [
-     "Pat Freiermuth",
-     "Michael Pittman Jr."
-    ],
-    "a_sends_value": 2244,
-    "b_sends_value": 2228,
-    "gap_pct": 1,
-    "why": [
-     "Sarge71 would start Shedeur Sanders, a 1,088 upgrade to their starting lineup.",
-     "Hades9mm gives up 0 in starting lineup value."
+     "C33DeezNutzz gains 1,008 in starting lineup value."
     ]
    },
    {
@@ -963,11 +931,29 @@
      "Deebo Samuel Sr.",
      "Jalen Nailor"
     ],
-    "a_sends_value": 1531,
-    "b_sends_value": 1505,
-    "gap_pct": 2,
+    "a_sends_value": 1532,
+    "b_sends_value": 1515,
+    "gap_pct": 1,
     "why": [
-     "Snipe58 would start Eli Raridon, a 890 upgrade to their starting lineup.",
+     "Snipe58 would start Eli Raridon, a 875 upgrade to their starting lineup.",
+     "StealingGas gives up 0 in starting lineup value."
+    ]
+   },
+   {
+    "a": "StealingGas",
+    "b": "Darkspaces",
+    "as": [
+     "Eli Raridon"
+    ],
+    "bs": [
+     "Brandon Aiyuk",
+     "Kevin Coleman Jr."
+    ],
+    "a_sends_value": 1532,
+    "b_sends_value": 1543,
+    "gap_pct": 1,
+    "why": [
+     "Darkspaces would start Eli Raridon, a 1,532 upgrade to their starting lineup.",
      "StealingGas gives up 0 in starting lineup value."
     ]
    },
@@ -981,12 +967,30 @@
      "Michael Pittman Jr.",
      "Mason Rudolph"
     ],
-    "a_sends_value": 2087,
-    "b_sends_value": 2103,
-    "gap_pct": 1,
+    "a_sends_value": 2105,
+    "b_sends_value": 2095,
+    "gap_pct": 0,
     "why": [
-     "Sarge71 would start Josh Downs, a 931 upgrade to their starting lineup.",
+     "Sarge71 would start Josh Downs, a 956 upgrade to their starting lineup.",
      "C33DeezNutzz gives up 0 in starting lineup value."
+    ]
+   },
+   {
+    "a": "Zygon",
+    "b": "Sarge71",
+    "as": [
+     "Jalen Coker"
+    ],
+    "bs": [
+     "Michael Pittman Jr.",
+     "Chris Godwin Jr."
+    ],
+    "a_sends_value": 1938,
+    "b_sends_value": 1946,
+    "gap_pct": 0,
+    "why": [
+     "Sarge71 would start Jalen Coker, a 789 upgrade to their starting lineup.",
+     "Zygon gives up 0 in starting lineup value."
     ]
    },
    {
@@ -1000,31 +1004,12 @@
      "Nico Collins",
      "Tre Tucker"
     ],
-    "a_sends_value": 4996,
-    "b_sends_value": 5006,
+    "a_sends_value": 4999,
+    "b_sends_value": 5010,
     "gap_pct": 0,
     "why": [
      "Darkspaces: the deal works on value and timing rather than a lineup hole.",
-     "Zygon gains 1,861 in starting lineup value."
-    ]
-   },
-   {
-    "a": "YesChef23",
-    "b": "Snipe58",
-    "as": [
-     "2027 1st-round pick",
-     "2028 1st-round pick"
-    ],
-    "bs": [
-     "Justin Jefferson",
-     "Deebo Samuel Sr."
-    ],
-    "a_sends_value": 7470,
-    "b_sends_value": 7447,
-    "gap_pct": 0,
-    "why": [
-     "Snipe58: the deal works on value and timing rather than a lineup hole.",
-     "YesChef23 gains 4,559 in starting lineup value."
+     "Zygon gains 1,862 in starting lineup value."
     ]
    },
    {
@@ -1038,12 +1023,31 @@
      "Chuba Hubbard",
      "Carson Wentz"
     ],
-    "a_sends_value": 3864,
-    "b_sends_value": 3897,
-    "gap_pct": 1,
+    "a_sends_value": 3867,
+    "b_sends_value": 3862,
+    "gap_pct": 0,
     "why": [
-     "Johnny4Skins would start Pat Bryant, a -2,284 upgrade to their starting lineup.",
-     "CMac91 gains 2,153 in starting lineup value."
+     "Johnny4Skins would start Pat Bryant, a -2,248 upgrade to their starting lineup.",
+     "CMac91 gains 2,128 in starting lineup value."
+    ]
+   },
+   {
+    "a": "YesChef23",
+    "b": "Snipe58",
+    "as": [
+     "2027 1st-round pick",
+     "2028 1st-round pick"
+    ],
+    "bs": [
+     "Justin Jefferson",
+     "Deebo Samuel Sr."
+    ],
+    "a_sends_value": 7480,
+    "b_sends_value": 7491,
+    "gap_pct": 0,
+    "why": [
+     "Snipe58: the deal works on value and timing rather than a lineup hole.",
+     "YesChef23 gains 4,588 in starting lineup value."
     ]
    }
   ]
@@ -1094,11 +1098,11 @@
  },
  "bios": {
   "Darkspaces": {
-   "tagline": "102.86, Best Manager at 93%, and 5-7.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "103.7, Best Manager at 95%, and 5-8.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "Drake Maye and Colston Loveland are Out and De'Von Achane is on IR, 23.8% of his market value.",
-    "The desk is watching": "Snipe58 in Week 13, the deadline, $31 of FAAB, and a MAXPF of 1511.3, 50.06 above the top of the rookie draft order."
+    "Nemesis": "Drake Maye and Colston Loveland are Out and De'Von Achane and Terrance Ferguson are on IR, 19.8% of his market value.",
+    "The desk is watching": "StealingGas in Week 14, $0 of FAAB, and a MAXPF of 1620.4, 33.92 above the top of the rookie order."
    },
    "season": "2026",
    "headline": null,
@@ -1106,11 +1110,11 @@
    "takes": null
   },
   "Snipe58": {
-   "tagline": "91.7, a 37.64-point loss, and 4-8.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "119.32, Jefferson's 40.9, and 5-8.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "His own scoring. His ideal lineup added 107.5 to MAXPF while Sarge71 added 138.62, so the gap at the top of the rookie order is 31.7.",
-    "The desk is watching": "Darkspaces in Week 13, $400 of FAAB, and the 31.7 MAXPF points behind Sarge71."
+    "Nemesis": "His own scoring. His 1369.76 PF is second-lowest in the league, and his 1621.9 MAXPF sits 35.42 above Sarge71's.",
+    "The desk is watching": "Johnny4Skins in the Week 14 Match of the Week, $400 of FAAB, and the 1.03."
    },
    "season": "2026",
    "headline": null,
@@ -1118,11 +1122,11 @@
    "takes": null
   },
   "StealingGas": {
-   "tagline": "129.34, Swift's 29.2, and 8-4 in the bracket.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "92.16, London's 22.8, and 8-5 with a bracket seat.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The IR slot, where Puka Nacua and Jaxson Dart sit, with 20.7% of his market value sidelined.",
-    "The desk is watching": "CMac91 in the Week 13 Match of the Week, $94 of FAAB, and the deadline."
+    "Nemesis": "The IR slot, where Puka Nacua and Jaxson Dart sit, with Antonio Williams and Michael Penix Jr. Out, 22.7% of his market value.",
+    "The desk is watching": "Darkspaces in Week 14, $94 of FAAB, and a 47.84-point miss on the 140 he needed against CMac91."
    },
    "season": "2026",
    "headline": null,
@@ -1130,11 +1134,11 @@
    "takes": null
   },
   "Zygon": {
-   "tagline": "172.18, the top score, and 11-1.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "120.96, Mayfield's 20.36, and 12-1 with the 1 seed.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "His own lineup. A 197.26 was available and he scored 172.18.",
-    "The desk is watching": "YesChef23 in Week 13, and where he lands in the seeding."
+    "Nemesis": "His own average. A 120.96 was 29.18 below his 150.14 through Week 12, and it still won by 33.28.",
+    "The desk is watching": "Sarge71 in Week 14, and the playoffs from the 1 seed."
    },
    "season": "2026",
    "headline": null,
@@ -1142,11 +1146,11 @@
    "takes": null
   },
   "Hades9mm": {
-   "tagline": "141.92, a 5.2-point win, and 8.08 short of 150.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "77.32, a 76.06-point loss, and 9-4.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The pick market. His portfolio holds no picks and ranks last at 52,020, though the 30-day move is up 8.8%.",
-    "The desk is watching": "C33DeezNutzz in Week 13, and $160 of FAAB."
+    "Nemesis": "The quarterback room. Jared Goff led his lineup at 15.32 while Cam Ward scored 26.1 on his bench.",
+    "The desk is watching": "fumbduckdumbfuck in Week 14, $160 of FAAB, and a portfolio of 50,308 that ranks last with no picks."
    },
    "season": "2026",
    "headline": null,
@@ -1154,11 +1158,11 @@
    "takes": null
   },
   "Johnny4Skins": {
-   "tagline": "131.62, Hubbard's 44.0, and 6-6.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "94.48, Chase's 29.2, and 6-7.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The injury list. Lamar Jackson, Jalen Hurts and A.J. Brown are on IR, 18.9% of his market value.",
-    "The desk is watching": "Painty69 in Week 13, and $500 of FAAB, still untouched."
+    "Nemesis": "The injury list. Lamar Jackson, Jalen Hurts and A.J. Brown are on IR, 20.2% of his market value, and the market has him on correction at -3.7%.",
+    "The desk is watching": "Snipe58 in the Week 14 Match of the Week, $500 of FAAB, still untouched, and a one-game lead on the three 5-8 teams."
    },
    "season": "2026",
    "headline": null,
@@ -1166,11 +1170,11 @@
    "takes": null
   },
   "Sarge71": {
-   "tagline": "111.58, a 24.86-point loss, and 1-11.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "113.08, a 38.26-point win, and 2-11.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The record. He is 1-11 with the lowest MAXPF in the league, 1461.24.",
-    "The desk is watching": "fumbduckdumbfuck in Week 13, and the 31.7 MAXPF points that protect the top of the rookie draft order."
+    "Nemesis": "The record. He is 2-11 and out of the bracket, with the lowest MAXPF in the league, 1586.48.",
+    "The desk is watching": "Zygon in Week 14, and the 33.92 MAXPF points that protect the 1.01."
    },
    "season": "2026",
    "headline": null,
@@ -1178,11 +1182,11 @@
    "takes": null
   },
   "C33DeezNutzz": {
-   "tagline": "136.44, Irving's 29.7, and sixth at 6-6.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "153.38, the top score, and 7-6 with a bracket seat.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The bench. Joe Milton scored 31.74 there, the best quarterback bench score of the week.",
-    "The desk is watching": "Hades9mm in Week 13, and the last four bracket seats."
+    "Nemesis": "His lineup card. 26.9 points sat on his bench in the rout, and Green Bay's defense (12) was the best defense benchwarmer of the week.",
+    "The desk is watching": "CMac91 in Week 14, $500 of FAAB, and where a win puts him in the bracket."
    },
    "season": "2026",
    "headline": null,
@@ -1190,11 +1194,11 @@
    "takes": null
   },
   "Painty69": {
-   "tagline": "88.44, 46% of his ideal lineup, and 2-10.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "139.78, Carnell Tate's 30.7, and 3-10.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The bench. Gibbs (48.2) and Hockenson (18.3) sat while the lineup scored 88.44.",
-    "The desk is watching": "Johnny4Skins in Week 13, and a MAXPF of 2024.14, second only to Zygon."
+    "Nemesis": "Jahmyr Gibbs (23.5) and T.J. Hockenson (10.8), the best running back and tight end on any bench this week.",
+    "The desk is watching": "YesChef23 in Week 14, and a MAXPF of 2205.84, second only to Zygon."
    },
    "season": "2026",
    "headline": null,
@@ -1202,11 +1206,11 @@
    "takes": null
   },
   "CMac91": {
-   "tagline": "136.72, 208.88 available, and 7-5.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "136.32, Pat Bryant's 31.5, and 8-5 with a bracket seat.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The bench. 72.16 points went unused in the Match of the Week, with Malachi Fields at 24 among them.",
-    "The desk is watching": "StealingGas in the Week 13 Match of the Week."
+    "Nemesis": "The roster math. 65.96 points sat on his bench, 25.76 of them better than what started.",
+    "The desk is watching": "C33DeezNutzz in Week 14, and $500 of FAAB, untouched."
    },
    "season": "2026",
    "headline": null,
@@ -1214,11 +1218,11 @@
    "takes": null
   },
   "YesChef23": {
-   "tagline": "110.92, a 53.22-point loss, and 5-7.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "87.68, Worst Manager at 66%, and 5-8.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The IR slot, where Jeremiyah Love, RJ Harvey and Deshaun Watson sit, 16.8% of his market value.",
-    "The desk is watching": "Zygon in Week 13, and $449 of FAAB."
+    "Nemesis": "His lineup card. 60.4 points sat on his bench, led by Matthew Golden's 25.6, the best receiver bench score of the week.",
+    "The desk is watching": "Painty69 in Week 14, $448 of FAAB, and the chase for two seats."
    },
    "season": "2026",
    "headline": null,
@@ -1226,11 +1230,11 @@
    "takes": null
   },
   "fumbduckdumbfuck": {
-   "tagline": "164.14, DeVonta Smith's 43.0, and 8-4 in the bracket.",
-   "asof": "Issue 13, through Week 12",
+   "tagline": "74.82, the low score, and 8-5 with a bracket seat.",
+   "asof": "Issue 14, through Week 13",
    "file": {
-    "Nemesis": "The injury list. Brock Bowers is Out and Michael Wilson is on IR, 20.1% of his market value.",
-    "The desk is watching": "Sarge71 in Week 13, and $500 of FAAB, still untouched."
+    "Nemesis": "Free agency. Four swaps (Dowdle, Kupp, Ty Johnson, Henry) and DeVonta Smith fell from 43.0 to 16.0.",
+    "The desk is watching": "Hades9mm in Week 14, and $500 of FAAB, still untouched."
    },
    "season": "2026",
    "headline": null,
@@ -1241,83 +1245,116 @@
  "bios_note": "Write data/bios/weekly/<handle>.json (see the issue guide, 6b-weekly). Paragraph 1 of each story is kept from the stable bio; the weekly file replaces everything after it.",
  "previous_issue_json": {
   "desk": [
-   "Eight teams make the winners bracket and four of them are set: Zygon (11-1), Hades9mm (9-3), StealingGas (8-4) and fumbduckdumbfuck (8-4). Painty69 (2-10) and Sarge71 (1-11) are out of it. That leaves CMac91 (7-5), C33DeezNutzz and Johnny4Skins (6-6), YesChef23 and Darkspaces (5-7) and Snipe58 (4-8) chasing the last four seats, and no seed is locked. The league chat held a poll with four votes, a transaction feed and Sleeper's weekly report, and not one message from a manager, in the week before the Week 13 trade deadline.",
-   "On the field, Zygon posted the top score, 172.18, and Darkspaces was named Best Manager at 93% of his ideal lineup. On the draft side, MAXPF, the points an ideal lineup would have scored each week, added up (the lowest total picks first in the 2027 rookie draft), has Sarge71 at the top of the rookie order at 1461.24, with Snipe58 31.7 behind and Darkspaces 50.06 behind. CMac91 posted the highest ideal lineup of the week, 208.88, and scored 136.72 in the Match of the Week loss to Hades9mm."
+   "Zygon (12-1) owns the 1 seed after a 120.96 win over YesChef23, and Hades9mm (9-4), StealingGas, fumbduckdumbfuck and CMac91 (all 8-5) and C33DeezNutzz (7-6) hold winners-bracket seats too. Painty69 (3-10) and Sarge71 (2-11) are out of it. That leaves Johnny4Skins (6-7) and Darkspaces, YesChef23 and Snipe58 (all 5-8) fighting for the last two seats in Week 14, the final week before the playoffs start in Week 15. The Week 13 trade deadline passed with no trade in the feed, so whatever Darkspaces was shopping is now offseason material.",
+   "C33DeezNutzz posted the top score, 153.38, in a 76.06-point rout of Hades9mm, who scored 77.32 and missed Sleeper's 120.49 projection by 36%. fumbduckdumbfuck posted the low score, 74.82, one week after his Hero turn at 164.14. On the draft side, MAXPF is the points a best-case lineup would have scored each week, added up, and the lowest total picks first in the 2027 rookie draft. Sarge71 holds the 1.01 at 1586.48, Darkspaces moves up to the 1.02 at 1620.4, 33.92 behind, and Snipe58 slips to the 1.03 at 1621.9. Darkspaces also spent his last $31 of FAAB on two claims and now has $0."
   ],
-  "pull": "Four teams are in, two are out, and nobody typed a word.",
+  "pull": "Zygon owns the 1 seed, and four teams are left fighting for two seats.",
   "hero": {
-   "manager": "fumbduckdumbfuck",
-   "text": "164.14 and a 53.22-point win over YesChef23, 48% over Sleeper's 111.25 projection. DeVonta Smith scored 43.0 (11 catches, 200 yards, 2 touchdowns) and Dak Prescott 26.54, the best quarterback score of the week.",
-   "desk": "He is 8-4 and in the bracket, and he plays Sarge71 in Week 13."
+   "manager": "C33DeezNutzz",
+   "text": "153.38, the top score of the week, and a 76.06-point rout of Hades9mm that Sleeper's report named the week's biggest blowout, at 98.4%. Josh Allen scored 22.68 and Green Bay's defense (12) was the best defense benchwarmer of the week.",
+   "desk": "He is 7-6 with a bracket seat, and he plays CMac91 in Week 14."
   },
   "zero": {
-   "manager": "Painty69",
-   "text": "88.44, a 14.42-point loss to Darkspaces and Worst Manager again, at 46% of a 190.88 ideal lineup. Sleeper's 109.31 projection was missed by 19%, and Jahmyr Gibbs (48.2) and T.J. Hockenson (18.3) both scored on his bench.",
-   "desk": "He is 2-10 and out of the bracket, and his 2024.14 MAXPF is second only to Zygon's 2136.06."
+   "manager": "fumbduckdumbfuck",
+   "text": "74.82, the lowest score of the week and an 89.32-point drop from the 164.14 that made him Hero in Week 12. DeVonta Smith went from 43.0 to 16.0, and the week included four free-agent swaps: Dowdle, Kupp, Ty Johnson and Henry.",
+   "desk": "He is 8-5 with a bracket seat, and his Week 14 opponent is Hades9mm, the only team that scored under 80 besides him."
   },
   "quote": {
-   "text": "[No messages this week.]",
-   "by": "The league chat",
-   "desk": "The week's chat log held one poll with four votes, a transaction feed and Sleeper's weekly report. Twelve managers, a trade deadline in Week 13, and nobody typed a word."
+   "text": "holy shit I made the playoffs. watch out @Zygon I'm coming for you\noh wait NVM we have one more week",
+   "by": "Darkspaces",
+   "desk": "He is 5-8, one of four teams chasing two seats, and he plays StealingGas in Week 14. The desk notes he was Best Manager this week and lost."
   },
   "poll": {
-   "id": "issue-13",
-   "q": "Who wins StealingGas vs CMac91 in Week 13?",
+   "id": "issue-14",
+   "q": "Who wins Snipe58 vs Johnny4Skins in Week 14?",
    "opts": [
-    "StealingGas by double digits",
-    "StealingGas in a squeaker",
-    "CMac91 in a squeaker",
-    "CMac91 by double digits"
+    "Snipe58 by double digits",
+    "Snipe58 in a squeaker",
+    "Johnny4Skins in a squeaker",
+    "Johnny4Skins by double digits"
    ],
-   "desk": "The desk projects 141 to 125 for StealingGas. Last week four of twelve managers voted, so the desk will count whatever shows up."
+   "desk": "The desk projects 122 to 105 for Johnny4Skins. Last week four voters picked StealingGas and CMac91 won by 44.16, so the desk is counting votes and doubting them."
   },
   "bold": [
    [
-    "No trade is processed before the Week 13 deadline",
-    "The chat was silent in Week 12, there were no trades in the feed, and Darkspaces's listings from Week 9 have not moved. Deadline: Week 13 final."
+    "Darkspaces beats StealingGas in Week 14",
+    "The desk gives Darkspaces 33% (113 to 137). The commissioner is one of four teams chasing two seats and said \"we have one more week.\" Deadline: Week 14 final."
    ],
    [
-    "StealingGas scores 140 or more against CMac91",
-    "He scored 129.34 in Week 12 and averages 141 on the desk's estimate. CMac91's ideal lineup of 208.88 says the opponent has points to find too. Deadline: Week 13 final."
+    "Hades9mm scores 100 or more against fumbduckdumbfuck",
+    "He scored 77.32 this week against an average of 134 on the desk's estimate, and his opponent scored 74.82. Deadline: Week 14 final."
    ]
   ],
-  "receipts": [],
+  "receipts": [
+   {
+    "who": "Darkspaces",
+    "text": "holy shit I made the playoffs. watch out @Zygon I'm coming for you\noh wait NVM we have one more week",
+    "context": "Week 13 chat, while 5-8 and one of four teams chasing two seats",
+    "date": "Week 13",
+    "tags": [
+     "playoffs",
+     "commissioner"
+    ],
+    "status": "pending",
+    "note": "Week 14 against StealingGas decides how funny the second line stays."
+   }
+  ],
   "hits": [
    [
-    "Hades9mm by double digits: 3 votes",
-    "The poll"
+    "watching the cowboys play defense is like watching a [r-word] animal fight for its life / kinda like my dynasty team",
+    "Darkspaces"
    ],
    [
-    "Hades9mm in a squeaker: 1 vote",
-    "The poll"
+    "They are embracing their namesake / The boys that do be cows",
+    "Zygon"
    ],
    [
-    "CMac91 in a squeaker: 0 votes. CMac91 by double digits: 0 votes.",
-    "The poll"
+    "and that's putting it nicely",
+    "C33DeezNutzz"
+   ],
+   [
+    "[GIF of Homer Simpson slowly backing into a large bush making him invisible]",
+    "Hades9mm"
+   ],
+   [
+    "Man, the Cowboys offense tackle better than their defense!",
+    "Sarge71"
+   ],
+   [
+    "For real move him to DLine",
+    "StealingGas"
+   ],
+   [
+    "I don't remember where I've seen this before but it's awakened something in me. like a dream long forgotten...from the early years of the Internet",
+    "Darkspaces"
+   ],
+   [
+    "And it was not a “real” music video lol, as in, it was just some content creator from before when “content creator” was a term",
+    "Zygon"
    ]
   ],
   "closer": {
    "label": "The desk's last word",
-   "h": "The Quietest Week of the Season",
-   "text": "Four teams are in, two are out, six are chasing four seats, and the trade deadline is Week 13. The chat said nothing, which is either calm before a deadline or twelve managers refreshing Sleeper."
+   "h": "Two Seats, Four Teams, One Defense That Cannot Tackle",
+   "text": "Zygon owns the 1 seed, six teams have bracket seats, and the last two seats come down to Week 14. The trade deadline is gone and Darkspaces's FAAB is gone. The chat's best material this week was a defense that cannot tackle, and the group correctly compared it to their own rosters."
   },
   "motw": {
-   "a": "StealingGas",
-   "b": "CMac91",
-   "desk": "Third against fifth, and the better of the two ideal lineups last week belonged to the one who lost.",
-   "verdict": "The desk leans StealingGas 141 to 125, 61 to 39 on the 0.7-per-point rule. CMac91 has the bigger lineup on paper and the lower habit of using it."
+   "a": "Snipe58",
+   "b": "Johnny4Skins",
+   "desk": "Two of the four teams chasing two seats meet head to head in the last regular-season week. Johnny4Skins is 6-7 and Snipe58 is 5-8.",
+   "verdict": "The desk leans Johnny4Skins 122 to 105, 62 to 38 on the 0.7-per-point rule. He has the higher average and the longer injury list, and Snipe58 just scored 119.32 to remind everyone that averages are rumors."
   },
   "drama_sample": {
-   "h": "The Quietest Deadline Week",
-   "heat": 92,
-   "p": "The Week 13 trade deadline is here and the chat log held a poll with four votes and no messages from any manager. Darkspaces listed Collins, Odunze, Tucker and Dell in Week 9 and none has moved. Rome Odunze scored 26.7 for him in Week 12, the most on his roster.",
-   "desk": "A listed receiver scored the most on the listing manager's roster, so the price just went up."
+   "h": "The Commissioner Made the Playoffs for Four Seconds",
+   "heat": 95,
+   "p": "Darkspaces wrote \"holy shit I made the playoffs. watch out @Zygon I'm coming for you\" and followed it with \"oh wait NVM we have one more week.\" He is 5-8, moved up to 8th, and is one of four teams chasing two seats. He was also named Best Manager at 95% of a 109.1 best-case lineup, scored 103.7, and lost by 15.62 to Snipe58. Then he spent his last $31 of FAAB on Estime ($21) and Mumpfield ($10).",
+   "desk": "Best Manager in the league and the record of a team that needs a miracle. The commissioner has now been both the rule and the exception."
   },
   "trade_titles": [
-   "The Collins Exit",
-   "The Richardson Offer",
-   "The Sanders Offer",
-   "The Douglas Offer"
+   "The Collins Sequel",
+   "The Jefferson Fire Sale",
+   "The Bryant Package",
+   "The Raridon Rematch"
   ],
   "trimmed": "Cut to continuity fields. Use issue_template for the schema."
  },
