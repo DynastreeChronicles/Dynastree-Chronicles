@@ -7,30 +7,30 @@
   "numTeams": 12,
   "ppr": 1
  },
- "generated_at": "2026-12-10T04:01:40+00:00",
+ "generated_at": "2026-12-11T02:50:07+00:00",
  "thresholds": {
   "crash_move_pct": -5.0,
   "crash_sidelined_pct": 25.0,
   "correction_move_pct": -2.5,
   "bull_move_pct": 5.0
  },
- "league_avg": 63494,
+ "league_avg": 63350,
  "teams": {
   "Darkspaces": {
-   "total": 78777,
-   "players": 52654,
-   "picks": 26123,
+   "total": 79114,
+   "players": 53011,
+   "picks": 26103,
    "pick_count": 13,
    "by_pos": {
-    "WR": 26193,
-    "QB": 12979,
-    "RB": 8132,
-    "TE": 5350,
-    "PICK": 26123
+    "WR": 26114,
+    "QB": 13039,
+    "RB": 8477,
+    "TE": 5381,
+    "PICK": 26103
    },
-   "move30": 1734,
-   "move30_pct": 2.3,
-   "sidelined": 15561,
+   "move30": 1191,
+   "move30_pct": 1.5,
+   "sidelined": 15650,
    "sidelined_pct": 19.8,
    "status": "stable",
    "top": [
@@ -38,9 +38,9 @@
      "name": "Drake Maye",
      "pos": "QB",
      "team": "NE",
-     "value": 6373,
+     "value": 6422,
      "rank": 13,
-     "trend30": -1461,
+     "trend30": -1139,
      "sidelined": true,
      "status": "Out"
     },
@@ -48,19 +48,9 @@
      "name": "Fernando Mendoza",
      "pos": "QB",
      "team": "LV",
-     "value": 4639,
+     "value": 4644,
      "rank": 31,
-     "trend30": 698,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "team": "HOU",
-     "value": 3978,
-     "rank": 42,
-     "trend30": 53,
+     "trend30": 226,
      "sidelined": false,
      "status": ""
     },
@@ -68,19 +58,29 @@
      "name": "Parker Washington",
      "pos": "WR",
      "team": "JAX",
-     "value": 3914,
-     "rank": 44,
-     "trend30": 55,
+     "value": 3987,
+     "rank": 41,
+     "trend30": 247,
      "sidelined": false,
      "status": "Questionable"
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR",
+     "team": "HOU",
+     "value": 3931,
+     "rank": 44,
+     "trend30": -30,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Colston Loveland",
      "pos": "TE",
      "team": "CHI",
-     "value": 3858,
-     "rank": 45,
-     "trend30": -331,
+     "value": 3889,
+     "rank": 46,
+     "trend30": -201,
      "sidelined": true,
      "status": "Out"
     },
@@ -88,9 +88,9 @@
      "name": "De'Von Achane",
      "pos": "RB",
      "team": "MIA",
-     "value": 3838,
-     "rank": 46,
-     "trend30": -29,
+     "value": 3847,
+     "rank": 47,
+     "trend30": 183,
      "sidelined": true,
      "status": "IR"
     }
@@ -100,9 +100,9 @@
      "name": "Drake Maye",
      "pos": "QB",
      "team": "NE",
-     "value": 6373,
+     "value": 6422,
      "rank": 13,
-     "trend30": -1461,
+     "trend30": -1139,
      "sidelined": true,
      "status": "Out"
     },
@@ -110,19 +110,9 @@
      "name": "Fernando Mendoza",
      "pos": "QB",
      "team": "LV",
-     "value": 4639,
+     "value": 4644,
      "rank": 31,
-     "trend30": 698,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "team": "HOU",
-     "value": 3978,
-     "rank": 42,
-     "trend30": 53,
+     "trend30": 226,
      "sidelined": false,
      "status": ""
     },
@@ -130,19 +120,29 @@
      "name": "Parker Washington",
      "pos": "WR",
      "team": "JAX",
-     "value": 3914,
-     "rank": 44,
-     "trend30": 55,
+     "value": 3987,
+     "rank": 41,
+     "trend30": 247,
      "sidelined": false,
      "status": "Questionable"
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR",
+     "team": "HOU",
+     "value": 3931,
+     "rank": 44,
+     "trend30": -30,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Colston Loveland",
      "pos": "TE",
      "team": "CHI",
-     "value": 3858,
-     "rank": 45,
-     "trend30": -331,
+     "value": 3889,
+     "rank": 46,
+     "trend30": -201,
      "sidelined": true,
      "status": "Out"
     },
@@ -150,9 +150,9 @@
      "name": "De'Von Achane",
      "pos": "RB",
      "team": "MIA",
-     "value": 3838,
-     "rank": 46,
-     "trend30": -29,
+     "value": 3847,
+     "rank": 47,
+     "trend30": 183,
      "sidelined": true,
      "status": "IR"
     },
@@ -160,19 +160,9 @@
      "name": "Rome Odunze",
      "pos": "WR",
      "team": "CHI",
-     "value": 3302,
+     "value": 3290,
      "rank": 61,
-     "trend30": 870,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Emeka Egbuka",
-     "pos": "WR",
-     "team": "TB",
-     "value": 2773,
-     "rank": 71,
-     "trend30": -159,
+     "trend30": 682,
      "sidelined": false,
      "status": ""
     },
@@ -180,9 +170,19 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "value": 2555,
-     "rank": 76,
-     "trend30": 763,
+     "value": 2813,
+     "rank": 72,
+     "trend30": 823,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "team": "TB",
+     "value": 2718,
+     "rank": 74,
+     "trend30": -196,
      "sidelined": false,
      "status": ""
     },
@@ -190,9 +190,9 @@
      "name": "Omar Cooper Jr.",
      "pos": "WR",
      "team": "NYJ",
-     "value": 2361,
-     "rank": 85,
-     "trend30": 22,
+     "value": 2317,
+     "rank": 87,
+     "trend30": -24,
      "sidelined": false,
      "status": ""
     },
@@ -200,9 +200,9 @@
      "name": "Ty Simpson",
      "pos": "QB",
      "team": "LAR",
-     "value": 1967,
-     "rank": 105,
-     "trend30": -112,
+     "value": 1973,
+     "rank": 106,
+     "trend30": -33,
      "sidelined": false,
      "status": ""
     },
@@ -210,9 +210,9 @@
      "name": "Caleb Douglas",
      "pos": "WR",
      "team": "MIA",
-     "value": 1633,
-     "rank": 128,
-     "trend30": 45,
+     "value": 1608,
+     "rank": 131,
+     "trend30": -71,
      "sidelined": false,
      "status": ""
     },
@@ -222,7 +222,7 @@
      "team": "LAR",
      "value": 1492,
      "rank": 139,
-     "trend30": -85,
+     "trend30": -70,
      "sidelined": true,
      "status": "IR"
     },
@@ -230,19 +230,9 @@
      "name": "Ted Hurst III",
      "pos": "WR",
      "team": "TB",
-     "value": 1306,
-     "rank": 155,
-     "trend30": 300,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Brandon Aiyuk",
-     "pos": "WR",
-     "team": "SF",
-     "value": 1246,
-     "rank": 162,
-     "trend30": 150,
+     "value": 1268,
+     "rank": 157,
+     "trend30": 219,
      "sidelined": false,
      "status": ""
     },
@@ -250,9 +240,19 @@
      "name": "Chris Bell",
      "pos": "WR",
      "team": "MIA",
-     "value": 1215,
-     "rank": 166,
-     "trend30": -63,
+     "value": 1225,
+     "rank": 163,
+     "trend30": -71,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Brandon Aiyuk",
+     "pos": "WR",
+     "team": "SF",
+     "value": 1199,
+     "rank": 167,
+     "trend30": 130,
      "sidelined": false,
      "status": ""
     },
@@ -260,29 +260,19 @@
      "name": "Tank Dell",
      "pos": "WR",
      "team": "HOU",
-     "value": 1120,
-     "rank": 176,
-     "trend30": -164,
+     "value": 1122,
+     "rank": 177,
+     "trend30": -326,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Konata Mumpfield",
-     "pos": "WR",
-     "team": "LAR",
-     "value": 1104,
-     "rank": 180,
-     "trend30": 356,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Nicholas Singleton",
      "pos": "RB",
      "team": "TEN",
-     "value": 1074,
-     "rank": 190,
-     "trend30": -51,
+     "value": 1093,
+     "rank": 182,
+     "trend30": -4,
      "sidelined": false,
      "status": ""
     },
@@ -290,9 +280,19 @@
      "name": "Tre Tucker",
      "pos": "WR",
      "team": "LV",
-     "value": 1067,
-     "rank": 191,
-     "trend30": -322,
+     "value": 1078,
+     "rank": 186,
+     "trend30": -382,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "LAR",
+     "value": 1077,
+     "rank": 187,
+     "trend30": 268,
      "sidelined": false,
      "status": ""
     },
@@ -300,9 +300,9 @@
      "name": "Cyrus Allen",
      "pos": "WR",
      "team": "KC",
-     "value": 896,
-     "rank": 215,
-     "trend30": -65,
+     "value": 925,
+     "rank": 206,
+     "trend30": -21,
      "sidelined": false,
      "status": ""
     },
@@ -310,9 +310,9 @@
      "name": "Audric Estime",
      "pos": "RB",
      "team": "NO",
-     "value": 665,
-     "rank": 237,
-     "trend30": 149,
+     "value": 724,
+     "rank": 232,
+     "trend30": -23,
      "sidelined": false,
      "status": ""
     },
@@ -320,9 +320,9 @@
      "name": "Kevin Coleman Jr.",
      "pos": "WR",
      "team": "MIA",
-     "value": 278,
-     "rank": 290,
-     "trend30": -129,
+     "value": 369,
+     "rank": 272,
+     "trend30": 5,
      "sidelined": false,
      "status": ""
     }
@@ -333,104 +333,104 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 5132,
-     "trend30": 196
+     "value": 5162,
+     "trend30": 179
     },
     {
      "label": "2027 1st (Mid)",
      "season": 2027,
      "round": 1,
      "via": "StealingGas",
-     "value": 3380,
-     "trend30": 130
+     "value": 3399,
+     "trend30": 118
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2027 2nd (Early)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 2178,
-     "trend30": 143
+     "value": 2158,
+     "trend30": 85
     },
     {
      "label": "2027 2nd (Early)",
      "season": 2027,
      "round": 2,
      "via": "Snipe58",
-     "value": 2178,
-     "trend30": 143
+     "value": 2158,
+     "trend30": 85
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": "Snipe58",
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": "Snipe58",
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Early)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1318,
-     "trend30": 33
+     "value": 1303,
+     "trend30": -10
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -438,9 +438,9 @@
      "name": "Drake Maye",
      "pos": "QB",
      "team": "NE",
-     "value": 6373,
+     "value": 6422,
      "rank": 13,
-     "trend30": -1461,
+     "trend30": -1139,
      "sidelined": true,
      "status": "Out"
     },
@@ -448,9 +448,9 @@
      "name": "Colston Loveland",
      "pos": "TE",
      "team": "CHI",
-     "value": 3858,
-     "rank": 45,
-     "trend30": -331,
+     "value": 3889,
+     "rank": 46,
+     "trend30": -201,
      "sidelined": true,
      "status": "Out"
     },
@@ -458,9 +458,9 @@
      "name": "De'Von Achane",
      "pos": "RB",
      "team": "MIA",
-     "value": 3838,
-     "rank": 46,
-     "trend30": -29,
+     "value": 3847,
+     "rank": 47,
+     "trend30": 183,
      "sidelined": true,
      "status": "IR"
     },
@@ -470,41 +470,41 @@
      "team": "LAR",
      "value": 1492,
      "rank": 139,
-     "trend30": -85,
+     "trend30": -70,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 2,
-   "since": "2026-12-05",
-   "since_change": 2100
+   "since": "2026-12-06",
+   "since_change": 2543
   },
   "Snipe58": {
-   "total": 54768,
-   "players": 40201,
-   "picks": 14567,
+   "total": 54997,
+   "players": 40464,
+   "picks": 14533,
    "pick_count": 7,
    "by_pos": {
-    "WR": 16165,
-    "RB": 10582,
-    "QB": 11545,
-    "TE": 1909,
-    "PICK": 14567
+    "WR": 16249,
+    "RB": 10767,
+    "QB": 11669,
+    "TE": 1779,
+    "PICK": 14533
    },
-   "move30": 1298,
-   "move30_pct": 2.4,
-   "sidelined": 3190,
-   "sidelined_pct": 5.8,
+   "move30": 1687,
+   "move30_pct": 3.2,
+   "sidelined": 3158,
+   "sidelined_pct": 5.7,
    "status": "stable",
    "top": [
     {
      "name": "Brock Purdy",
      "pos": "QB",
      "team": "SF",
-     "value": 7092,
+     "value": 7202,
      "rank": 9,
-     "trend30": 976,
+     "trend30": 1214,
      "sidelined": false,
      "status": ""
     },
@@ -512,9 +512,9 @@
      "name": "Justin Jefferson",
      "pos": "WR",
      "team": "MIN",
-     "value": 6154,
-     "rank": 16,
-     "trend30": 317,
+     "value": 6349,
+     "rank": 14,
+     "trend30": 493,
      "sidelined": false,
      "status": ""
     },
@@ -522,9 +522,9 @@
      "name": "Omarion Hampton",
      "pos": "RB",
      "team": "LAC",
-     "value": 3437,
+     "value": 3426,
      "rank": 57,
-     "trend30": 701,
+     "trend30": 579,
      "sidelined": false,
      "status": ""
     },
@@ -532,9 +532,19 @@
      "name": "KC Concepcion Jr.",
      "pos": "WR",
      "team": "CLE",
-     "value": 2862,
-     "rank": 70,
-     "trend30": 468,
+     "value": 2868,
+     "rank": 69,
+     "trend30": 377,
+     "sidelined": false,
+     "status": "Questionable"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "team": "CLE",
+     "value": 2743,
+     "rank": 73,
+     "trend30": 48,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -542,21 +552,11 @@
      "name": "Jameson Williams",
      "pos": "WR",
      "team": "DET",
-     "value": 2755,
-     "rank": 73,
-     "trend30": -39,
+     "value": 2705,
+     "rank": 75,
+     "trend30": -32,
      "sidelined": false,
      "status": ""
-    },
-    {
-     "name": "Quinshon Judkins",
-     "pos": "RB",
-     "team": "CLE",
-     "value": 2666,
-     "rank": 75,
-     "trend30": 31,
-     "sidelined": false,
-     "status": "Questionable"
     }
    ],
    "assets": [
@@ -564,9 +564,9 @@
      "name": "Brock Purdy",
      "pos": "QB",
      "team": "SF",
-     "value": 7092,
+     "value": 7202,
      "rank": 9,
-     "trend30": 976,
+     "trend30": 1214,
      "sidelined": false,
      "status": ""
     },
@@ -574,9 +574,9 @@
      "name": "Justin Jefferson",
      "pos": "WR",
      "team": "MIN",
-     "value": 6154,
-     "rank": 16,
-     "trend30": 317,
+     "value": 6349,
+     "rank": 14,
+     "trend30": 493,
      "sidelined": false,
      "status": ""
     },
@@ -584,9 +584,9 @@
      "name": "Omarion Hampton",
      "pos": "RB",
      "team": "LAC",
-     "value": 3437,
+     "value": 3426,
      "rank": 57,
-     "trend30": 701,
+     "trend30": 579,
      "sidelined": false,
      "status": ""
     },
@@ -594,9 +594,19 @@
      "name": "KC Concepcion Jr.",
      "pos": "WR",
      "team": "CLE",
-     "value": 2862,
-     "rank": 70,
-     "trend30": 468,
+     "value": 2868,
+     "rank": 69,
+     "trend30": 377,
+     "sidelined": false,
+     "status": "Questionable"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "team": "CLE",
+     "value": 2743,
+     "rank": 73,
+     "trend30": 48,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -604,39 +614,19 @@
      "name": "Jameson Williams",
      "pos": "WR",
      "team": "DET",
-     "value": 2755,
-     "rank": 73,
-     "trend30": -39,
+     "value": 2705,
+     "rank": 75,
+     "trend30": -32,
      "sidelined": false,
      "status": ""
-    },
-    {
-     "name": "Quinshon Judkins",
-     "pos": "RB",
-     "team": "CLE",
-     "value": 2666,
-     "rank": 75,
-     "trend30": 31,
-     "sidelined": false,
-     "status": "Questionable"
     },
     {
      "name": "Matthew Stafford",
      "pos": "QB",
      "team": "LAR",
-     "value": 2004,
-     "rank": 102,
-     "trend30": -254,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Germie Bernard",
-     "pos": "WR",
-     "team": "PIT",
-     "value": 1641,
-     "rank": 126,
-     "trend30": -158,
+     "value": 2074,
+     "rank": 96,
+     "trend30": -207,
      "sidelined": false,
      "status": ""
     },
@@ -644,19 +634,29 @@
      "name": "Malik Willis",
      "pos": "QB",
      "team": "MIA",
-     "value": 1617,
-     "rank": 132,
-     "trend30": -392,
+     "value": 1627,
+     "rank": 128,
+     "trend30": -235,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "team": "PIT",
+     "value": 1572,
+     "rank": 133,
+     "trend30": -307,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Kaelon Black",
      "pos": "RB",
      "team": "SF",
-     "value": 1474,
-     "rank": 140,
-     "trend30": -21,
+     "value": 1457,
+     "rank": 141,
+     "trend30": -44,
      "sidelined": false,
      "status": ""
     },
@@ -664,9 +664,9 @@
      "name": "Deebo Samuel Sr.",
      "pos": "WR",
      "team": "SF",
-     "value": 1435,
-     "rank": 145,
-     "trend30": 155,
+     "value": 1413,
+     "rank": 146,
+     "trend30": 109,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -674,9 +674,9 @@
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "team": "LV",
-     "value": 1392,
-     "rank": 150,
-     "trend30": -126,
+     "value": 1395,
+     "rank": 149,
+     "trend30": -93,
      "sidelined": false,
      "status": ""
     },
@@ -684,9 +684,9 @@
      "name": "Jake Ferguson",
      "pos": "TE",
      "team": "DAL",
-     "value": 1257,
-     "rank": 159,
-     "trend30": 22,
+     "value": 1218,
+     "rank": 164,
+     "trend30": 58,
      "sidelined": true,
      "status": "Out"
     },
@@ -694,9 +694,9 @@
      "name": "Seth McGowan",
      "pos": "RB",
      "team": "IND",
-     "value": 1065,
-     "rank": 193,
-     "trend30": -144,
+     "value": 1087,
+     "rank": 184,
+     "trend30": -167,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -704,9 +704,9 @@
      "name": "Elic Ayomanor",
      "pos": "WR",
      "team": "TEN",
-     "value": 1003,
+     "value": 983,
      "rank": 201,
-     "trend30": 499,
+     "trend30": 491,
      "sidelined": false,
      "status": ""
     },
@@ -714,9 +714,9 @@
      "name": "Drew Allar",
      "pos": "QB",
      "team": "PIT",
-     "value": 832,
-     "rank": 223,
-     "trend30": -217,
+     "value": 766,
+     "rank": 227,
+     "trend30": 112,
      "sidelined": false,
      "status": ""
     },
@@ -724,9 +724,9 @@
      "name": "Juwan Johnson",
      "pos": "TE",
      "team": "NO",
-     "value": 652,
-     "rank": 239,
-     "trend30": -615,
+     "value": 561,
+     "rank": 253,
+     "trend30": -741,
      "sidelined": false,
      "status": ""
     },
@@ -734,9 +734,9 @@
      "name": "Demond Claiborne",
      "pos": "RB",
      "team": "MIN",
-     "value": 316,
-     "rank": 281,
-     "trend30": -81,
+     "value": 313,
+     "rank": 284,
+     "trend30": 6,
      "sidelined": true,
      "status": "IR"
     },
@@ -744,9 +744,9 @@
      "name": "CJ Daniels",
      "pos": "WR",
      "team": "LAR",
-     "value": 254,
-     "rank": 293,
-     "trend30": 103,
+     "value": 295,
+     "rank": 285,
+     "trend30": 153,
      "sidelined": false,
      "status": ""
     },
@@ -754,9 +754,19 @@
      "name": "Kendre Miller",
      "pos": "RB",
      "team": "DAL",
-     "value": 232,
-     "rank": 300,
-     "trend30": -344,
+     "value": 262,
+     "rank": 289,
+     "trend30": -413,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Eli Heidenreich",
+     "pos": "RB",
+     "team": "PIT",
+     "value": 84,
+     "rank": 348,
+     "trend30": -73,
      "sidelined": false,
      "status": ""
     },
@@ -764,9 +774,9 @@
      "name": "Jalen Nailor",
      "pos": "WR",
      "team": "LV",
-     "value": 61,
-     "rank": 377,
-     "trend30": -196,
+     "value": 64,
+     "rank": 369,
+     "trend30": -109,
      "sidelined": false,
      "status": ""
     }
@@ -777,56 +787,56 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 5132,
-     "trend30": 196
+     "value": 5162,
+     "trend30": 179
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Mid)",
      "season": 2027,
      "round": 2,
      "via": "StealingGas",
-     "value": 1846,
-     "trend30": 147
+     "value": 1815,
+     "trend30": 75
     },
     {
      "label": "2027 3rd (Early)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1318,
-     "trend30": 33
+     "value": 1303,
+     "trend30": -10
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -834,9 +844,9 @@
      "name": "Malik Willis",
      "pos": "QB",
      "team": "MIA",
-     "value": 1617,
-     "rank": 132,
-     "trend30": -392,
+     "value": 1627,
+     "rank": 128,
+     "trend30": -235,
      "sidelined": true,
      "status": "IR"
     },
@@ -844,9 +854,9 @@
      "name": "Jake Ferguson",
      "pos": "TE",
      "team": "DAL",
-     "value": 1257,
-     "rank": 159,
-     "trend30": 22,
+     "value": 1218,
+     "rank": 164,
+     "trend30": 58,
      "sidelined": true,
      "status": "Out"
     },
@@ -854,33 +864,33 @@
      "name": "Demond Claiborne",
      "pos": "RB",
      "team": "MIN",
-     "value": 316,
-     "rank": 281,
-     "trend30": -81,
+     "value": 313,
+     "rank": 284,
+     "trend30": 6,
      "sidelined": true,
      "status": "IR"
     }
    ],
-   "off_index": 1,
+   "off_index": 0,
    "rank": 10,
-   "since": "2026-12-05",
-   "since_change": 1317
+   "since": "2026-12-06",
+   "since_change": 1774
   },
   "StealingGas": {
-   "total": 72858,
-   "players": 61098,
-   "picks": 11760,
+   "total": 72196,
+   "players": 60456,
+   "picks": 11740,
    "pick_count": 7,
    "by_pos": {
-    "QB": 14486,
-    "RB": 12231,
-    "WR": 29129,
-    "TE": 5252,
-    "PICK": 11760
+    "QB": 14258,
+    "RB": 11940,
+    "WR": 28942,
+    "TE": 5316,
+    "PICK": 11740
    },
-   "move30": -777,
-   "move30_pct": -1.1,
-   "sidelined": 16577,
+   "move30": -1544,
+   "move30_pct": -2.1,
+   "sidelined": 16452,
    "sidelined_pct": 22.8,
    "status": "stable",
    "top": [
@@ -888,9 +898,9 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "value": 6318,
-     "rank": 14,
-     "trend30": -264,
+     "value": 6197,
+     "rank": 15,
+     "trend30": -583,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -898,9 +908,9 @@
      "name": "Puka Nacua",
      "pos": "WR",
      "team": "LAR",
-     "value": 6163,
-     "rank": 15,
-     "trend30": -1100,
+     "value": 6155,
+     "rank": 16,
+     "trend30": -1129,
      "sidelined": true,
      "status": "IR"
     },
@@ -908,9 +918,9 @@
      "name": "Trevor Lawrence",
      "pos": "QB",
      "team": "JAX",
-     "value": 5682,
+     "value": 5574,
      "rank": 19,
-     "trend30": -240,
+     "trend30": -357,
      "sidelined": false,
      "status": ""
     },
@@ -918,9 +928,9 @@
      "name": "Drake London",
      "pos": "WR",
      "team": "ATL",
-     "value": 4986,
-     "rank": 27,
-     "trend30": -146,
+     "value": 5089,
+     "rank": 25,
+     "trend30": -238,
      "sidelined": false,
      "status": ""
     },
@@ -928,9 +938,9 @@
      "name": "Jonah Coleman",
      "pos": "RB",
      "team": "DEN",
-     "value": 3932,
-     "rank": 43,
-     "trend30": 1192,
+     "value": 3975,
+     "rank": 42,
+     "trend30": 1007,
      "sidelined": false,
      "status": ""
     },
@@ -938,9 +948,9 @@
      "name": "Jaxson Dart",
      "pos": "QB",
      "team": "NYG",
-     "value": 3816,
+     "value": 3810,
      "rank": 48,
-     "trend30": -242,
+     "trend30": -162,
      "sidelined": true,
      "status": "IR"
     }
@@ -950,9 +960,9 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "value": 6318,
-     "rank": 14,
-     "trend30": -264,
+     "value": 6197,
+     "rank": 15,
+     "trend30": -583,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -960,9 +970,9 @@
      "name": "Puka Nacua",
      "pos": "WR",
      "team": "LAR",
-     "value": 6163,
-     "rank": 15,
-     "trend30": -1100,
+     "value": 6155,
+     "rank": 16,
+     "trend30": -1129,
      "sidelined": true,
      "status": "IR"
     },
@@ -970,9 +980,9 @@
      "name": "Trevor Lawrence",
      "pos": "QB",
      "team": "JAX",
-     "value": 5682,
+     "value": 5574,
      "rank": 19,
-     "trend30": -240,
+     "trend30": -357,
      "sidelined": false,
      "status": ""
     },
@@ -980,9 +990,9 @@
      "name": "Drake London",
      "pos": "WR",
      "team": "ATL",
-     "value": 4986,
-     "rank": 27,
-     "trend30": -146,
+     "value": 5089,
+     "rank": 25,
+     "trend30": -238,
      "sidelined": false,
      "status": ""
     },
@@ -990,9 +1000,9 @@
      "name": "Jonah Coleman",
      "pos": "RB",
      "team": "DEN",
-     "value": 3932,
-     "rank": 43,
-     "trend30": 1192,
+     "value": 3975,
+     "rank": 42,
+     "trend30": 1007,
      "sidelined": false,
      "status": ""
     },
@@ -1000,9 +1010,9 @@
      "name": "Jaxson Dart",
      "pos": "QB",
      "team": "NYG",
-     "value": 3816,
+     "value": 3810,
      "rank": 48,
-     "trend30": -242,
+     "trend30": -162,
      "sidelined": true,
      "status": "IR"
     },
@@ -1010,9 +1020,9 @@
      "name": "Garrett Wilson",
      "pos": "WR",
      "team": "NYJ",
-     "value": 3668,
-     "rank": 52,
-     "trend30": -81,
+     "value": 3697,
+     "rank": 50,
+     "trend30": -204,
      "sidelined": false,
      "status": ""
     },
@@ -1020,9 +1030,9 @@
      "name": "Bhayshul Tuten",
      "pos": "RB",
      "team": "JAX",
-     "value": 3348,
-     "rank": 60,
-     "trend30": -119,
+     "value": 3180,
+     "rank": 62,
+     "trend30": -520,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1030,9 +1040,9 @@
      "name": "Jordyn Tyson",
      "pos": "WR",
      "team": "NO",
-     "value": 3084,
-     "rank": 64,
-     "trend30": 25,
+     "value": 2940,
+     "rank": 67,
+     "trend30": -18,
      "sidelined": false,
      "status": ""
     },
@@ -1040,9 +1050,9 @@
      "name": "D'Andre Swift",
      "pos": "RB",
      "team": "CHI",
-     "value": 3060,
-     "rank": 65,
-     "trend30": -400,
+     "value": 2906,
+     "rank": 68,
+     "trend30": -141,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1050,9 +1060,9 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "team": "WAS",
-     "value": 1928,
-     "rank": 107,
-     "trend30": 208,
+     "value": 1911,
+     "rank": 109,
+     "trend30": 216,
      "sidelined": true,
      "status": "Out"
     },
@@ -1060,9 +1070,9 @@
      "name": "Braelon Allen",
      "pos": "RB",
      "team": "NYJ",
-     "value": 1891,
-     "rank": 110,
-     "trend30": -136,
+     "value": 1879,
+     "rank": 111,
+     "trend30": -56,
      "sidelined": false,
      "status": ""
     },
@@ -1070,9 +1080,9 @@
      "name": "Kyle Pitts Sr.",
      "pos": "TE",
      "team": "ATL",
-     "value": 1831,
+     "value": 1816,
      "rank": 116,
-     "trend30": 14,
+     "trend30": 41,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1080,29 +1090,29 @@
      "name": "Anthony Richardson Sr.",
      "pos": "QB",
      "team": "IND",
-     "value": 1747,
-     "rank": 118,
-     "trend30": 408,
+     "value": 1697,
+     "rank": 120,
+     "trend30": 542,
      "sidelined": false,
      "status": ""
-    },
-    {
-     "name": "Michael Penix Jr.",
-     "pos": "QB",
-     "team": "ATL",
-     "value": 1688,
-     "rank": 121,
-     "trend30": -528,
-     "sidelined": true,
-     "status": "IR"
     },
     {
      "name": "De'Zhaun Stribling",
      "pos": "WR",
      "team": "SF",
-     "value": 1658,
-     "rank": 123,
-     "trend30": -34,
+     "value": 1639,
+     "rank": 126,
+     "trend30": -46,
+     "sidelined": true,
+     "status": "IR"
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "team": "ATL",
+     "value": 1623,
+     "rank": 129,
+     "trend30": -608,
      "sidelined": true,
      "status": "IR"
     },
@@ -1110,9 +1120,9 @@
      "name": "Geno Smith",
      "pos": "QB",
      "team": "NYJ",
-     "value": 1553,
-     "rank": 135,
-     "trend30": -10,
+     "value": 1554,
+     "rank": 134,
+     "trend30": -5,
      "sidelined": false,
      "status": ""
     },
@@ -1120,9 +1130,9 @@
      "name": "Eli Raridon",
      "pos": "TE",
      "team": "NE",
-     "value": 1518,
-     "rank": 136,
-     "trend30": 95,
+     "value": 1541,
+     "rank": 135,
+     "trend30": 114,
      "sidelined": false,
      "status": ""
     },
@@ -1130,9 +1140,9 @@
      "name": "Eli Stowers",
      "pos": "TE",
      "team": "PHI",
-     "value": 1505,
+     "value": 1530,
      "rank": 137,
-     "trend30": -12,
+     "trend30": -29,
      "sidelined": false,
      "status": ""
     },
@@ -1140,9 +1150,9 @@
      "name": "Jayden Higgins",
      "pos": "WR",
      "team": "HOU",
-     "value": 1324,
-     "rank": 153,
-     "trend30": 44,
+     "value": 1314,
+     "rank": 152,
+     "trend30": 94,
      "sidelined": true,
      "status": "IR"
     },
@@ -1150,9 +1160,9 @@
      "name": "Oscar Delp",
      "pos": "TE",
      "team": "NO",
-     "value": 398,
-     "rank": 268,
-     "trend30": -6,
+     "value": 429,
+     "rank": 262,
+     "trend30": 57,
      "sidelined": false,
      "status": ""
     }
@@ -1163,56 +1173,56 @@
      "season": 2027,
      "round": 1,
      "via": "Hades9mm",
-     "value": 2656,
-     "trend30": 137
+     "value": 2652,
+     "trend30": 98
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -1220,9 +1230,9 @@
      "name": "Puka Nacua",
      "pos": "WR",
      "team": "LAR",
-     "value": 6163,
-     "rank": 15,
-     "trend30": -1100,
+     "value": 6155,
+     "rank": 16,
+     "trend30": -1129,
      "sidelined": true,
      "status": "IR"
     },
@@ -1230,9 +1240,9 @@
      "name": "Jaxson Dart",
      "pos": "QB",
      "team": "NYG",
-     "value": 3816,
+     "value": 3810,
      "rank": 48,
-     "trend30": -242,
+     "trend30": -162,
      "sidelined": true,
      "status": "IR"
     },
@@ -1240,63 +1250,63 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "team": "WAS",
-     "value": 1928,
-     "rank": 107,
-     "trend30": 208,
+     "value": 1911,
+     "rank": 109,
+     "trend30": 216,
      "sidelined": true,
      "status": "Out"
-    },
-    {
-     "name": "Michael Penix Jr.",
-     "pos": "QB",
-     "team": "ATL",
-     "value": 1688,
-     "rank": 121,
-     "trend30": -528,
-     "sidelined": true,
-     "status": "IR"
     },
     {
      "name": "De'Zhaun Stribling",
      "pos": "WR",
      "team": "SF",
-     "value": 1658,
-     "rank": 123,
-     "trend30": -34,
+     "value": 1639,
+     "rank": 126,
+     "trend30": -46,
+     "sidelined": true,
+     "status": "IR"
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos": "QB",
+     "team": "ATL",
+     "value": 1623,
+     "rank": 129,
+     "trend30": -608,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 3,
-   "since": "2026-12-05",
-   "since_change": -108
+   "since": "2026-12-06",
+   "since_change": -278
   },
   "Zygon": {
-   "total": 81596,
-   "players": 54444,
-   "picks": 27152,
+   "total": 81539,
+   "players": 54490,
+   "picks": 27049,
    "pick_count": 18,
    "by_pos": {
-    "RB": 17537,
-    "WR": 18169,
-    "TE": 8254,
-    "QB": 10484,
-    "PICK": 27152
+    "RB": 17433,
+    "WR": 18462,
+    "TE": 8210,
+    "QB": 10385,
+    "PICK": 27049
    },
-   "move30": 228,
-   "move30_pct": 0.3,
-   "sidelined": 739,
-   "sidelined_pct": 0.9,
+   "move30": -370,
+   "move30_pct": -0.5,
+   "sidelined": 930,
+   "sidelined_pct": 1.1,
    "status": "stable",
    "top": [
     {
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "value": 10148,
+     "value": 10194,
      "rank": 2,
-     "trend30": -411,
+     "trend30": -141,
      "sidelined": false,
      "status": ""
     },
@@ -1304,19 +1314,9 @@
      "name": "Trey McBride",
      "pos": "TE",
      "team": "ARI",
-     "value": 6609,
+     "value": 6568,
      "rank": 12,
-     "trend30": -189,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "team": "KC",
-     "value": 5800,
-     "rank": 17,
-     "trend30": 357,
+     "trend30": -74,
      "sidelined": false,
      "status": ""
     },
@@ -1324,9 +1324,19 @@
      "name": "Kenneth Walker III",
      "pos": "RB",
      "team": "KC",
-     "value": 5796,
+     "value": 5833,
+     "rank": 17,
+     "trend30": -1016,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "team": "KC",
+     "value": 5626,
      "rank": 18,
-     "trend30": -721,
+     "trend30": 346,
      "sidelined": false,
      "status": ""
     },
@@ -1334,9 +1344,9 @@
      "name": "Blake Corum",
      "pos": "RB",
      "team": "LAR",
-     "value": 3013,
-     "rank": 66,
-     "trend30": 975,
+     "value": 2987,
+     "rank": 65,
+     "trend30": 920,
      "sidelined": false,
      "status": ""
     },
@@ -1344,9 +1354,9 @@
      "name": "Baker Mayfield",
      "pos": "QB",
      "team": "TB",
-     "value": 2400,
-     "rank": 82,
-     "trend30": 129,
+     "value": 2439,
+     "rank": 79,
+     "trend30": 123,
      "sidelined": false,
      "status": ""
     }
@@ -1356,9 +1366,9 @@
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
-     "value": 10148,
+     "value": 10194,
      "rank": 2,
-     "trend30": -411,
+     "trend30": -141,
      "sidelined": false,
      "status": ""
     },
@@ -1366,19 +1376,9 @@
      "name": "Trey McBride",
      "pos": "TE",
      "team": "ARI",
-     "value": 6609,
+     "value": 6568,
      "rank": 12,
-     "trend30": -189,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Patrick Mahomes",
-     "pos": "QB",
-     "team": "KC",
-     "value": 5800,
-     "rank": 17,
-     "trend30": 357,
+     "trend30": -74,
      "sidelined": false,
      "status": ""
     },
@@ -1386,9 +1386,19 @@
      "name": "Kenneth Walker III",
      "pos": "RB",
      "team": "KC",
-     "value": 5796,
+     "value": 5833,
+     "rank": 17,
+     "trend30": -1016,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "team": "KC",
+     "value": 5626,
      "rank": 18,
-     "trend30": -721,
+     "trend30": 346,
      "sidelined": false,
      "status": ""
     },
@@ -1396,9 +1406,9 @@
      "name": "Blake Corum",
      "pos": "RB",
      "team": "LAR",
-     "value": 3013,
-     "rank": 66,
-     "trend30": 975,
+     "value": 2987,
+     "rank": 65,
+     "trend30": 920,
      "sidelined": false,
      "status": ""
     },
@@ -1406,9 +1416,9 @@
      "name": "Baker Mayfield",
      "pos": "QB",
      "team": "TB",
-     "value": 2400,
-     "rank": 82,
-     "trend30": 129,
+     "value": 2439,
+     "rank": 79,
+     "trend30": 123,
      "sidelined": false,
      "status": ""
     },
@@ -1416,9 +1426,9 @@
      "name": "Chase Brown",
      "pos": "RB",
      "team": "CIN",
-     "value": 2371,
+     "value": 2335,
      "rank": 84,
-     "trend30": -534,
+     "trend30": -835,
      "sidelined": false,
      "status": ""
     },
@@ -1426,9 +1436,9 @@
      "name": "Emmett Johnson",
      "pos": "RB",
      "team": "KC",
-     "value": 2345,
-     "rank": 87,
-     "trend30": 634,
+     "value": 2317,
+     "rank": 86,
+     "trend30": 620,
      "sidelined": false,
      "status": ""
     },
@@ -1436,9 +1446,9 @@
      "name": "DJ Moore",
      "pos": "WR",
      "team": "BUF",
-     "value": 2058,
-     "rank": 97,
-     "trend30": -237,
+     "value": 2054,
+     "rank": 99,
+     "trend30": -114,
      "sidelined": false,
      "status": ""
     },
@@ -1446,29 +1456,9 @@
      "name": "Jalen Coker",
      "pos": "WR",
      "team": "CAR",
-     "value": 1988,
-     "rank": 104,
-     "trend30": -124,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Ollie Gordon II",
-     "pos": "RB",
-     "team": "MIA",
-     "value": 1712,
-     "rank": 119,
-     "trend30": -86,
-     "sidelined": false,
-     "status": "Questionable"
-    },
-    {
-     "name": "Travis Kelce",
-     "pos": "TE",
-     "team": "KC",
-     "value": 1645,
-     "rank": 124,
-     "trend30": 96,
+     "value": 1989,
+     "rank": 105,
+     "trend30": -132,
      "sidelined": false,
      "status": ""
     },
@@ -1476,9 +1466,29 @@
      "name": "Jordan Addison",
      "pos": "WR",
      "team": "MIN",
-     "value": 1626,
-     "rank": 130,
-     "trend30": -44,
+     "value": 1705,
+     "rank": 119,
+     "trend30": -93,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "team": "MIA",
+     "value": 1650,
+     "rank": 124,
+     "trend30": -349,
+     "sidelined": false,
+     "status": "Questionable"
+    },
+    {
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "team": "KC",
+     "value": 1642,
+     "rank": 125,
+     "trend30": 76,
      "sidelined": false,
      "status": ""
     },
@@ -1488,17 +1498,7 @@
      "team": "BAL",
      "value": 1263,
      "rank": 158,
-     "trend30": -167,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jacoby Brissett",
-     "pos": "QB",
-     "team": "BAL",
-     "value": 1227,
-     "rank": 165,
-     "trend30": -334,
+     "trend30": -257,
      "sidelined": false,
      "status": ""
     },
@@ -1506,9 +1506,19 @@
      "name": "Chris Rodriguez Jr.",
      "pos": "RB",
      "team": "JAX",
-     "value": 1208,
-     "rank": 167,
-     "trend30": 167,
+     "value": 1204,
+     "rank": 166,
+     "trend30": 118,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jacoby Brissett",
+     "pos": "QB",
+     "team": "BAL",
+     "value": 1190,
+     "rank": 168,
+     "trend30": -235,
      "sidelined": false,
      "status": ""
     },
@@ -1516,9 +1526,9 @@
      "name": "Daniel Jones",
      "pos": "QB",
      "team": "IND",
-     "value": 1057,
-     "rank": 194,
-     "trend30": -603,
+     "value": 1130,
+     "rank": 176,
+     "trend30": -612,
      "sidelined": false,
      "status": ""
     },
@@ -1526,9 +1536,9 @@
      "name": "Emanuel Wilson",
      "pos": "RB",
      "team": "SEA",
-     "value": 843,
-     "rank": 222,
-     "trend30": 360,
+     "value": 859,
+     "rank": 219,
+     "trend30": 353,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1536,9 +1546,9 @@
      "name": "Chris Brazzell II",
      "pos": "WR",
      "team": "CAR",
-     "value": 676,
-     "rank": 236,
-     "trend30": -44,
+     "value": 859,
+     "rank": 218,
+     "trend30": 181,
      "sidelined": true,
      "status": "IR"
     },
@@ -1546,9 +1556,9 @@
      "name": "Rashod Bateman",
      "pos": "WR",
      "team": "BAL",
-     "value": 347,
-     "rank": 277,
-     "trend30": -24,
+     "value": 327,
+     "rank": 279,
+     "trend30": 39,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1556,9 +1566,9 @@
      "name": "Kaytron Allen",
      "pos": "RB",
      "team": "MIA",
-     "value": 249,
-     "rank": 296,
-     "trend30": 42,
+     "value": 248,
+     "rank": 294,
+     "trend30": -15,
      "sidelined": false,
      "status": ""
     },
@@ -1566,11 +1576,11 @@
      "name": "Barion Brown",
      "pos": "WR",
      "team": "NO",
-     "value": 63,
-     "rank": 374,
-     "trend30": -110,
+     "value": 71,
+     "rank": 363,
+     "trend30": -75,
      "sidelined": true,
-     "status": "Doubtful"
+     "status": "Out"
     }
    ],
    "pick_list": [
@@ -1579,144 +1589,144 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 2656,
-     "trend30": 137
+     "value": 2652,
+     "trend30": 98
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": "Hades9mm",
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": "Hades9mm",
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Late)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1547,
-     "trend30": 83
+     "value": 1525,
+     "trend30": 27
     },
     {
      "label": "2027 2nd (Late)",
      "season": 2027,
      "round": 2,
      "via": "Hades9mm",
-     "value": 1547,
-     "trend30": 83
+     "value": 1525,
+     "trend30": 27
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": "Hades9mm",
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": "Hades9mm",
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Mid)",
      "season": 2027,
      "round": 3,
      "via": "StealingGas",
-     "value": 1140,
-     "trend30": -5
-    },
-    {
-     "label": "2028 3rd",
-     "season": 2028,
-     "round": 3,
-     "via": null,
-     "value": 1029,
-     "trend30": 44
-    },
-    {
-     "label": "2028 3rd",
-     "season": 2028,
-     "round": 3,
-     "via": "Hades9mm",
-     "value": 1029,
-     "trend30": 44
+     "value": 1129,
+     "trend30": -40
     },
     {
      "label": "2027 3rd (Late)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1027,
-     "trend30": -19
+     "value": 1021,
+     "trend30": -38
     },
     {
      "label": "2027 3rd (Late)",
      "season": 2027,
      "round": 3,
      "via": "Hades9mm",
-     "value": 1027,
-     "trend30": -19
+     "value": 1021,
+     "trend30": -38
+    },
+    {
+     "label": "2028 3rd",
+     "season": 2028,
+     "round": 3,
+     "via": null,
+     "value": 1021,
+     "trend30": 1
+    },
+    {
+     "label": "2028 3rd",
+     "season": 2028,
+     "round": 3,
+     "via": "Hades9mm",
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": "Hades9mm",
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -1724,9 +1734,9 @@
      "name": "Chris Brazzell II",
      "pos": "WR",
      "team": "CAR",
-     "value": 676,
-     "rank": 236,
-     "trend30": -44,
+     "value": 859,
+     "rank": 218,
+     "trend30": 181,
      "sidelined": true,
      "status": "IR"
     },
@@ -1734,42 +1744,42 @@
      "name": "Barion Brown",
      "pos": "WR",
      "team": "NO",
-     "value": 63,
-     "rank": 374,
-     "trend30": -110,
+     "value": 71,
+     "rank": 363,
+     "trend30": -75,
      "sidelined": true,
-     "status": "Doubtful"
+     "status": "Out"
     }
    ],
    "off_index": 0,
    "rank": 1,
-   "since": "2026-12-05",
-   "since_change": 434
+   "since": "2026-12-06",
+   "since_change": 512
   },
   "Hades9mm": {
-   "total": 50214,
-   "players": 50214,
+   "total": 50532,
+   "players": 50532,
    "picks": 0,
    "pick_count": 0,
    "by_pos": {
-    "QB": 15261,
-    "WR": 16591,
-    "RB": 10856,
-    "TE": 7506
+    "QB": 15389,
+    "WR": 16897,
+    "RB": 10921,
+    "TE": 7325
    },
-   "move30": 1804,
-   "move30_pct": 3.7,
-   "sidelined": 3656,
-   "sidelined_pct": 7.3,
+   "move30": 1919,
+   "move30_pct": 3.9,
+   "sidelined": 3652,
+   "sidelined_pct": 7.2,
    "status": "stable",
    "top": [
     {
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
      "team": "DET",
-     "value": 7083,
+     "value": 7155,
      "rank": 10,
-     "trend30": 53,
+     "trend30": 270,
      "sidelined": false,
      "status": ""
     },
@@ -1777,19 +1787,19 @@
      "name": "Jayden Daniels",
      "pos": "QB",
      "team": "WAS",
-     "value": 5115,
-     "rank": 22,
-     "trend30": -620,
+     "value": 5209,
+     "rank": 21,
+     "trend30": -570,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "Cam Ward",
      "pos": "QB",
      "team": "TEN",
-     "value": 4011,
+     "value": 4048,
      "rank": 40,
-     "trend30": 1300,
+     "trend30": 1457,
      "sidelined": false,
      "status": ""
     },
@@ -1797,9 +1807,9 @@
      "name": "Jared Goff",
      "pos": "QB",
      "team": "DET",
-     "value": 3992,
-     "rank": 41,
-     "trend30": 137,
+     "value": 3968,
+     "rank": 43,
+     "trend30": 167,
      "sidelined": false,
      "status": ""
     },
@@ -1807,19 +1817,19 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "team": "CIN",
-     "value": 3816,
-     "rank": 49,
-     "trend30": -319,
+     "value": 3909,
+     "rank": 45,
+     "trend30": -418,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "team": "CLE",
-     "value": 3721,
-     "rank": 51,
-     "trend30": 649,
+     "value": 3625,
+     "rank": 52,
+     "trend30": 550,
      "sidelined": false,
      "status": "Questionable"
     }
@@ -1829,9 +1839,9 @@
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
      "team": "DET",
-     "value": 7083,
+     "value": 7155,
      "rank": 10,
-     "trend30": 53,
+     "trend30": 270,
      "sidelined": false,
      "status": ""
     },
@@ -1839,19 +1849,19 @@
      "name": "Jayden Daniels",
      "pos": "QB",
      "team": "WAS",
-     "value": 5115,
-     "rank": 22,
-     "trend30": -620,
+     "value": 5209,
+     "rank": 21,
+     "trend30": -570,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "Cam Ward",
      "pos": "QB",
      "team": "TEN",
-     "value": 4011,
+     "value": 4048,
      "rank": 40,
-     "trend30": 1300,
+     "trend30": 1457,
      "sidelined": false,
      "status": ""
     },
@@ -1859,9 +1869,9 @@
      "name": "Jared Goff",
      "pos": "QB",
      "team": "DET",
-     "value": 3992,
-     "rank": 41,
-     "trend30": 137,
+     "value": 3968,
+     "rank": 43,
+     "trend30": 167,
      "sidelined": false,
      "status": ""
     },
@@ -1869,19 +1879,19 @@
      "name": "Tee Higgins",
      "pos": "WR",
      "team": "CIN",
-     "value": 3816,
-     "rank": 49,
-     "trend30": -319,
+     "value": 3909,
+     "rank": 45,
+     "trend30": -418,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "team": "CLE",
-     "value": 3721,
-     "rank": 51,
-     "trend30": 649,
+     "value": 3625,
+     "rank": 52,
+     "trend30": 550,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1889,9 +1899,9 @@
      "name": "Javonte Williams",
      "pos": "RB",
      "team": "DAL",
-     "value": 3520,
-     "rank": 54,
-     "trend30": 17,
+     "value": 3454,
+     "rank": 56,
+     "trend30": -149,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1899,9 +1909,9 @@
      "name": "George Kittle",
      "pos": "TE",
      "team": "SF",
-     "value": 2965,
-     "rank": 68,
-     "trend30": 336,
+     "value": 2948,
+     "rank": 66,
+     "trend30": 233,
      "sidelined": false,
      "status": ""
     },
@@ -1909,9 +1919,9 @@
      "name": "Derrick Henry",
      "pos": "RB",
      "team": "BAL",
-     "value": 2360,
-     "rank": 86,
-     "trend30": -422,
+     "value": 2471,
+     "rank": 78,
+     "trend30": -306,
      "sidelined": false,
      "status": ""
     },
@@ -1919,9 +1929,9 @@
      "name": "Cam Skattebo",
      "pos": "RB",
      "team": "NYG",
-     "value": 2173,
-     "rank": 92,
-     "trend30": -128,
+     "value": 2204,
+     "rank": 93,
+     "trend30": -20,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -1929,9 +1939,9 @@
      "name": "Shedeur Sanders",
      "pos": "QB",
      "team": "CLE",
-     "value": 2143,
-     "rank": 95,
-     "trend30": 543,
+     "value": 2164,
+     "rank": 94,
+     "trend30": 522,
      "sidelined": false,
      "status": ""
     },
@@ -1939,9 +1949,9 @@
      "name": "TreVeyon Henderson",
      "pos": "RB",
      "team": "NE",
-     "value": 1832,
-     "rank": 115,
-     "trend30": -238,
+     "value": 1834,
+     "rank": 114,
+     "trend30": -138,
      "sidelined": true,
      "status": "IR"
     },
@@ -1949,9 +1959,9 @@
      "name": "Davante Adams",
      "pos": "WR",
      "team": "LAR",
-     "value": 1824,
-     "rank": 117,
-     "trend30": 56,
+     "value": 1818,
+     "rank": 115,
+     "trend30": -31,
      "sidelined": true,
      "status": "IR"
     },
@@ -1959,9 +1969,9 @@
      "name": "Stefon Diggs",
      "pos": "WR",
      "team": "WAS",
-     "value": 1450,
-     "rank": 142,
-     "trend30": 45,
+     "value": 1438,
+     "rank": 143,
+     "trend30": 5,
      "sidelined": false,
      "status": ""
     },
@@ -1969,9 +1979,9 @@
      "name": "Josh Cameron",
      "pos": "WR",
      "team": "JAX",
-     "value": 1088,
-     "rank": 187,
-     "trend30": 614,
+     "value": 1094,
+     "rank": 180,
+     "trend30": 670,
      "sidelined": false,
      "status": ""
     },
@@ -1979,9 +1989,9 @@
      "name": "Ryan Flournoy",
      "pos": "WR",
      "team": "DAL",
-     "value": 1083,
-     "rank": 188,
-     "trend30": -191,
+     "value": 1088,
+     "rank": 183,
+     "trend30": -262,
      "sidelined": false,
      "status": ""
     },
@@ -1989,9 +1999,9 @@
      "name": "Justice Hill",
      "pos": "RB",
      "team": "BAL",
-     "value": 971,
-     "rank": 203,
-     "trend30": 410,
+     "value": 958,
+     "rank": 204,
+     "trend30": 218,
      "sidelined": false,
      "status": ""
     },
@@ -1999,8 +2009,8 @@
      "name": "Mike Gesicki",
      "pos": "TE",
      "team": "CIN",
-     "value": 820,
-     "rank": 224,
+     "value": 752,
+     "rank": 229,
      "trend30": -322,
      "sidelined": false,
      "status": ""
@@ -2009,9 +2019,9 @@
      "name": "Skyler Bell",
      "pos": "WR",
      "team": "BUF",
-     "value": 247,
-     "rank": 297,
-     "trend30": -116,
+     "value": 395,
+     "rank": 266,
+     "trend30": 43,
      "sidelined": false,
      "status": ""
     }
@@ -2022,9 +2032,9 @@
      "name": "TreVeyon Henderson",
      "pos": "RB",
      "team": "NE",
-     "value": 1832,
-     "rank": 115,
-     "trend30": -238,
+     "value": 1834,
+     "rank": 114,
+     "trend30": -138,
      "sidelined": true,
      "status": "IR"
     },
@@ -2032,33 +2042,33 @@
      "name": "Davante Adams",
      "pos": "WR",
      "team": "LAR",
-     "value": 1824,
-     "rank": 117,
-     "trend30": 56,
+     "value": 1818,
+     "rank": 115,
+     "trend30": -31,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 12,
-   "since": "2026-12-05",
-   "since_change": -668
+   "since": "2026-12-06",
+   "since_change": 80
   },
   "Johnny4Skins": {
-   "total": 59866,
-   "players": 44396,
-   "picks": 15470,
+   "total": 59474,
+   "players": 44043,
+   "picks": 15431,
    "pick_count": 9,
    "by_pos": {
-    "WR": 17561,
-    "QB": 9726,
-    "TE": 7746,
-    "RB": 9363,
-    "PICK": 15470
+    "WR": 17417,
+    "QB": 9625,
+    "TE": 7750,
+    "RB": 9251,
+    "PICK": 15431
    },
-   "move30": -2573,
-   "move30_pct": -4.1,
-   "sidelined": 12063,
+   "move30": -1826,
+   "move30_pct": -3.0,
+   "sidelined": 12041,
    "sidelined_pct": 20.2,
    "status": "correction",
    "top": [
@@ -2066,9 +2076,9 @@
      "name": "Ja'Marr Chase",
      "pos": "WR",
      "team": "CIN",
-     "value": 9144,
+     "value": 9085,
      "rank": 5,
-     "trend30": 650,
+     "trend30": 518,
      "sidelined": false,
      "status": ""
     },
@@ -2076,9 +2086,9 @@
      "name": "Lamar Jackson",
      "pos": "QB",
      "team": "BAL",
-     "value": 5029,
-     "rank": 26,
-     "trend30": -400,
+     "value": 5138,
+     "rank": 22,
+     "trend30": -163,
      "sidelined": true,
      "status": "IR"
     },
@@ -2086,9 +2096,9 @@
      "name": "Chuba Hubbard",
      "pos": "RB",
      "team": "CAR",
-     "value": 3747,
-     "rank": 50,
-     "trend30": 664,
+     "value": 3695,
+     "rank": 51,
+     "trend30": 677,
      "sidelined": false,
      "status": ""
     },
@@ -2096,9 +2106,9 @@
      "name": "Isaiah Likely",
      "pos": "TE",
      "team": "NYG",
-     "value": 3443,
-     "rank": 56,
-     "trend30": 450,
+     "value": 3593,
+     "rank": 54,
+     "trend30": 585,
      "sidelined": false,
      "status": ""
     },
@@ -2106,9 +2116,9 @@
      "name": "Tyler Warren",
      "pos": "TE",
      "team": "IND",
-     "value": 3279,
-     "rank": 62,
-     "trend30": -402,
+     "value": 3296,
+     "rank": 60,
+     "trend30": -276,
      "sidelined": false,
      "status": ""
     },
@@ -2116,9 +2126,9 @@
      "name": "Jalen Hurts",
      "pos": "QB",
      "team": "PHI",
-     "value": 3116,
-     "rank": 63,
-     "trend30": -169,
+     "value": 3134,
+     "rank": 64,
+     "trend30": -228,
      "sidelined": true,
      "status": "IR"
     }
@@ -2128,9 +2138,9 @@
      "name": "Ja'Marr Chase",
      "pos": "WR",
      "team": "CIN",
-     "value": 9144,
+     "value": 9085,
      "rank": 5,
-     "trend30": 650,
+     "trend30": 518,
      "sidelined": false,
      "status": ""
     },
@@ -2138,9 +2148,9 @@
      "name": "Lamar Jackson",
      "pos": "QB",
      "team": "BAL",
-     "value": 5029,
-     "rank": 26,
-     "trend30": -400,
+     "value": 5138,
+     "rank": 22,
+     "trend30": -163,
      "sidelined": true,
      "status": "IR"
     },
@@ -2148,9 +2158,9 @@
      "name": "Chuba Hubbard",
      "pos": "RB",
      "team": "CAR",
-     "value": 3747,
-     "rank": 50,
-     "trend30": 664,
+     "value": 3695,
+     "rank": 51,
+     "trend30": 677,
      "sidelined": false,
      "status": ""
     },
@@ -2158,9 +2168,9 @@
      "name": "Isaiah Likely",
      "pos": "TE",
      "team": "NYG",
-     "value": 3443,
-     "rank": 56,
-     "trend30": 450,
+     "value": 3593,
+     "rank": 54,
+     "trend30": 585,
      "sidelined": false,
      "status": ""
     },
@@ -2168,9 +2178,9 @@
      "name": "Tyler Warren",
      "pos": "TE",
      "team": "IND",
-     "value": 3279,
-     "rank": 62,
-     "trend30": -402,
+     "value": 3296,
+     "rank": 60,
+     "trend30": -276,
      "sidelined": false,
      "status": ""
     },
@@ -2178,9 +2188,9 @@
      "name": "Jalen Hurts",
      "pos": "QB",
      "team": "PHI",
-     "value": 3116,
-     "rank": 63,
-     "trend30": -169,
+     "value": 3134,
+     "rank": 64,
+     "trend30": -228,
      "sidelined": true,
      "status": "IR"
     },
@@ -2188,9 +2198,9 @@
      "name": "Kyren Williams",
      "pos": "RB",
      "team": "LAR",
-     "value": 2484,
+     "value": 2472,
      "rank": 77,
-     "trend30": -1429,
+     "trend30": -1446,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -2198,9 +2208,9 @@
      "name": "Jaylen Warren",
      "pos": "RB",
      "team": "PIT",
-     "value": 2207,
+     "value": 2218,
      "rank": 91,
-     "trend30": -913,
+     "trend30": -792,
      "sidelined": false,
      "status": ""
     },
@@ -2208,9 +2218,9 @@
      "name": "A.J. Brown",
      "pos": "WR",
      "team": "NE",
-     "value": 1883,
-     "rank": 111,
-     "trend30": -566,
+     "value": 1809,
+     "rank": 117,
+     "trend30": -536,
      "sidelined": true,
      "status": "IR"
     },
@@ -2218,9 +2228,9 @@
      "name": "Brian Thomas Jr.",
      "pos": "WR",
      "team": "JAX",
-     "value": 1619,
-     "rank": 131,
-     "trend30": -441,
+     "value": 1660,
+     "rank": 123,
+     "trend30": -339,
      "sidelined": false,
      "status": ""
     },
@@ -2228,9 +2238,9 @@
      "name": "DK Metcalf",
      "pos": "WR",
      "team": "PIT",
-     "value": 1498,
-     "rank": 138,
-     "trend30": -50,
+     "value": 1474,
+     "rank": 140,
+     "trend30": -91,
      "sidelined": false,
      "status": ""
     },
@@ -2238,9 +2248,9 @@
      "name": "Adonai Mitchell",
      "pos": "WR",
      "team": "NYJ",
-     "value": 1231,
-     "rank": 164,
-     "trend30": -251,
+     "value": 1272,
+     "rank": 156,
+     "trend30": -176,
      "sidelined": false,
      "status": ""
     },
@@ -2248,9 +2258,9 @@
      "name": "Malik Washington",
      "pos": "WR",
      "team": "MIA",
-     "value": 1110,
-     "rank": 178,
-     "trend30": -135,
+     "value": 1094,
+     "rank": 181,
+     "trend30": -204,
      "sidelined": true,
      "status": "IR"
     },
@@ -2258,39 +2268,39 @@
      "name": "Tre' Harris",
      "pos": "WR",
      "team": "LAC",
-     "value": 1076,
-     "rank": 189,
-     "trend30": 92,
+     "value": 1023,
+     "rank": 197,
+     "trend30": 83,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Dalton Schultz",
-     "pos": "TE",
-     "team": "HOU",
-     "value": 1024,
-     "rank": 199,
-     "trend30": 142,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Kenny Gainwell",
      "pos": "RB",
      "team": "TB",
-     "value": 925,
-     "rank": 209,
-     "trend30": -269,
+     "value": 866,
+     "rank": 214,
+     "trend30": -333,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Dalton Schultz",
+     "pos": "TE",
+     "team": "HOU",
+     "value": 861,
+     "rank": 216,
+     "trend30": 106,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Kyle McCord",
      "pos": "QB",
      "team": "MIA",
-     "value": 920,
-     "rank": 210,
-     "trend30": 801,
+     "value": 809,
+     "rank": 224,
+     "trend30": 186,
      "sidelined": false,
      "status": ""
     },
@@ -2298,19 +2308,9 @@
      "name": "Jalon Daniels",
      "pos": "QB",
      "team": "TB",
-     "value": 610,
-     "rank": 245,
-     "trend30": 35,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Carson Wentz",
-     "pos": "QB",
-     "team": "MIN",
-     "value": 51,
-     "rank": 381,
-     "trend30": -1072,
+     "value": 544,
+     "rank": 255,
+     "trend30": 67,
      "sidelined": false,
      "status": ""
     }
@@ -2321,72 +2321,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 3380,
-     "trend30": 130
+     "value": 3399,
+     "trend30": 118
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Mid)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1846,
-     "trend30": 147
+     "value": 1815,
+     "trend30": 75
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Mid)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1140,
-     "trend30": -5
+     "value": 1129,
+     "trend30": -40
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -2394,9 +2394,9 @@
      "name": "Lamar Jackson",
      "pos": "QB",
      "team": "BAL",
-     "value": 5029,
-     "rank": 26,
-     "trend30": -400,
+     "value": 5138,
+     "rank": 22,
+     "trend30": -163,
      "sidelined": true,
      "status": "IR"
     },
@@ -2404,9 +2404,9 @@
      "name": "Jalen Hurts",
      "pos": "QB",
      "team": "PHI",
-     "value": 3116,
-     "rank": 63,
-     "trend30": -169,
+     "value": 3134,
+     "rank": 64,
+     "trend30": -228,
      "sidelined": true,
      "status": "IR"
     },
@@ -2414,9 +2414,9 @@
      "name": "A.J. Brown",
      "pos": "WR",
      "team": "NE",
-     "value": 1883,
-     "rank": 111,
-     "trend30": -566,
+     "value": 1809,
+     "rank": 117,
+     "trend30": -536,
      "sidelined": true,
      "status": "IR"
     },
@@ -2424,9 +2424,9 @@
      "name": "Malik Washington",
      "pos": "WR",
      "team": "MIA",
-     "value": 1110,
-     "rank": 178,
-     "trend30": -135,
+     "value": 1094,
+     "rank": 181,
+     "trend30": -204,
      "sidelined": true,
      "status": "IR"
     },
@@ -2434,43 +2434,43 @@
      "name": "Kenny Gainwell",
      "pos": "RB",
      "team": "TB",
-     "value": 925,
-     "rank": 209,
-     "trend30": -269,
+     "value": 866,
+     "rank": 214,
+     "trend30": -333,
      "sidelined": true,
      "status": "IR"
     }
    ],
-   "off_index": 0,
+   "off_index": 1,
    "rank": 8,
-   "since": "2026-12-05",
-   "since_change": -522
+   "since": "2026-12-06",
+   "since_change": -436
   },
   "Sarge71": {
-   "total": 53050,
-   "players": 35318,
-   "picks": 17732,
+   "total": 52286,
+   "players": 34575,
+   "picks": 17711,
    "pick_count": 9,
    "by_pos": {
-    "TE": 4721,
-    "RB": 15159,
-    "WR": 11568,
-    "QB": 3870,
-    "PICK": 17732
+    "TE": 4807,
+    "RB": 15000,
+    "WR": 11215,
+    "QB": 3553,
+    "PICK": 17711
    },
-   "move30": 1303,
-   "move30_pct": 2.5,
-   "sidelined": 4113,
-   "sidelined_pct": 7.8,
+   "move30": -514,
+   "move30_pct": -1.0,
+   "sidelined": 4166,
+   "sidelined_pct": 8.0,
    "status": "stable",
    "top": [
     {
      "name": "Bijan Robinson",
      "pos": "RB",
      "team": "ATL",
-     "value": 9505,
+     "value": 9480,
      "rank": 4,
-     "trend30": 563,
+     "trend30": 123,
      "sidelined": false,
      "status": ""
     },
@@ -2478,9 +2478,9 @@
      "name": "Tetairoa McMillan",
      "pos": "WR",
      "team": "CAR",
-     "value": 4488,
-     "rank": 32,
-     "trend30": 49,
+     "value": 4409,
+     "rank": 33,
+     "trend30": -69,
      "sidelined": false,
      "status": ""
     },
@@ -2488,9 +2488,9 @@
      "name": "Sam Darnold",
      "pos": "QB",
      "team": "SEA",
-     "value": 2392,
-     "rank": 83,
-     "trend30": 146,
+     "value": 2219,
+     "rank": 90,
+     "trend30": -85,
      "sidelined": false,
      "status": ""
     },
@@ -2498,19 +2498,9 @@
      "name": "Travis Etienne Jr.",
      "pos": "RB",
      "team": "NO",
-     "value": 2056,
-     "rank": 98,
-     "trend30": -45,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jaylen Waddle",
-     "pos": "WR",
-     "team": "DEN",
-     "value": 1934,
-     "rank": 106,
-     "trend30": -19,
+     "value": 2030,
+     "rank": 100,
+     "trend30": -32,
      "sidelined": false,
      "status": ""
     },
@@ -2518,9 +2508,19 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
-     "value": 1923,
-     "rank": 108,
-     "trend30": -344,
+     "value": 1999,
+     "rank": 102,
+     "trend30": -229,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "team": "DEN",
+     "value": 1891,
+     "rank": 110,
+     "trend30": -37,
      "sidelined": false,
      "status": ""
     }
@@ -2530,9 +2530,9 @@
      "name": "Bijan Robinson",
      "pos": "RB",
      "team": "ATL",
-     "value": 9505,
+     "value": 9480,
      "rank": 4,
-     "trend30": 563,
+     "trend30": 123,
      "sidelined": false,
      "status": ""
     },
@@ -2540,9 +2540,9 @@
      "name": "Tetairoa McMillan",
      "pos": "WR",
      "team": "CAR",
-     "value": 4488,
-     "rank": 32,
-     "trend30": 49,
+     "value": 4409,
+     "rank": 33,
+     "trend30": -69,
      "sidelined": false,
      "status": ""
     },
@@ -2550,9 +2550,9 @@
      "name": "Sam Darnold",
      "pos": "QB",
      "team": "SEA",
-     "value": 2392,
-     "rank": 83,
-     "trend30": 146,
+     "value": 2219,
+     "rank": 90,
+     "trend30": -85,
      "sidelined": false,
      "status": ""
     },
@@ -2560,19 +2560,9 @@
      "name": "Travis Etienne Jr.",
      "pos": "RB",
      "team": "NO",
-     "value": 2056,
-     "rank": 98,
-     "trend30": -45,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jaylen Waddle",
-     "pos": "WR",
-     "team": "DEN",
-     "value": 1934,
-     "rank": 106,
-     "trend30": -19,
+     "value": 2030,
+     "rank": 100,
+     "trend30": -32,
      "sidelined": false,
      "status": ""
     },
@@ -2580,9 +2570,19 @@
      "name": "Dalton Kincaid",
      "pos": "TE",
      "team": "BUF",
-     "value": 1923,
-     "rank": 108,
-     "trend30": -344,
+     "value": 1999,
+     "rank": 102,
+     "trend30": -229,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "team": "DEN",
+     "value": 1891,
+     "rank": 110,
+     "trend30": -37,
      "sidelined": false,
      "status": ""
     },
@@ -2590,59 +2590,49 @@
      "name": "Brenton Strange",
      "pos": "TE",
      "team": "JAX",
-     "value": 1626,
-     "rank": 129,
-     "trend30": -62,
+     "value": 1631,
+     "rank": 127,
+     "trend30": -140,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "David Montgomery",
      "pos": "RB",
      "team": "HOU",
-     "value": 1457,
-     "rank": 141,
-     "trend30": 65,
+     "value": 1440,
+     "rank": 142,
+     "trend30": 58,
      "sidelined": true,
      "status": "IR"
-    },
-    {
-     "name": "Romeo Doubs",
-     "pos": "WR",
-     "team": "NE",
-     "value": 1201,
-     "rank": 168,
-     "trend30": 54,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Pat Freiermuth",
-     "pos": "TE",
-     "team": "PIT",
-     "value": 1172,
-     "rank": 170,
-     "trend30": 153,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Terry McLaurin",
      "pos": "WR",
      "team": "WAS",
-     "value": 1157,
-     "rank": 171,
-     "trend30": -123,
+     "value": 1229,
+     "rank": 162,
+     "trend30": -115,
      "sidelined": true,
      "status": "IR"
     },
     {
-     "name": "Michael Pittman Jr.",
-     "pos": "WR",
+     "name": "Pat Freiermuth",
+     "pos": "TE",
      "team": "PIT",
-     "value": 1066,
-     "rank": 192,
-     "trend30": 23,
+     "value": 1177,
+     "rank": 169,
+     "trend30": 127,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Romeo Doubs",
+     "pos": "WR",
+     "team": "NE",
+     "value": 1138,
+     "rank": 174,
+     "trend30": -80,
      "sidelined": false,
      "status": ""
     },
@@ -2650,9 +2640,9 @@
      "name": "Mason Rudolph",
      "pos": "QB",
      "team": "PIT",
-     "value": 996,
-     "rank": 202,
-     "trend30": 996,
+     "value": 1018,
+     "rank": 199,
+     "trend30": 1018,
      "sidelined": false,
      "status": ""
     },
@@ -2660,19 +2650,29 @@
      "name": "Tank Bigsby",
      "pos": "RB",
      "team": "PHI",
-     "value": 918,
-     "rank": 211,
-     "trend30": 312,
+     "value": 922,
+     "rank": 209,
+     "trend30": 168,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Michael Pittman Jr.",
+     "pos": "WR",
+     "team": "PIT",
+     "value": 910,
+     "rank": 210,
+     "trend30": -48,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Jerry Jeudy",
      "pos": "WR",
      "team": "CLE",
-     "value": 870,
-     "rank": 218,
-     "trend30": 197,
+     "value": 860,
+     "rank": 217,
+     "trend30": 286,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -2680,39 +2680,39 @@
      "name": "Chris Godwin Jr.",
      "pos": "WR",
      "team": "TB",
-     "value": 852,
-     "rank": 221,
-     "trend30": -188,
+     "value": 778,
+     "rank": 226,
+     "trend30": -279,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Kaleb Johnson",
-     "pos": "RB",
-     "team": "GB",
-     "value": 642,
-     "rank": 241,
-     "trend30": -189,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Tyjae Spears",
      "pos": "RB",
      "team": "TEN",
-     "value": 581,
+     "value": 575,
      "rank": 249,
-     "trend30": -99,
+     "trend30": -210,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Kaleb Johnson",
+     "pos": "RB",
+     "team": "GB",
+     "value": 553,
+     "rank": 254,
+     "trend30": -509,
+     "sidelined": false,
+     "status": ""
     },
     {
      "name": "Aaron Rodgers",
      "pos": "QB",
      "team": "PIT",
-     "value": 482,
-     "rank": 260,
-     "trend30": -976,
+     "value": 316,
+     "rank": 282,
+     "trend30": -1098,
      "sidelined": false,
      "status": ""
     }
@@ -2723,72 +2723,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 5132,
-     "trend30": 196
+     "value": 5162,
+     "trend30": 179
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2027 2nd (Early)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 2178,
-     "trend30": 143
+     "value": 2158,
+     "trend30": 85
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Early)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1318,
-     "trend30": 33
+     "value": 1303,
+     "trend30": -10
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -2796,9 +2796,9 @@
      "name": "David Montgomery",
      "pos": "RB",
      "team": "HOU",
-     "value": 1457,
-     "rank": 141,
-     "trend30": 65,
+     "value": 1440,
+     "rank": 142,
+     "trend30": 58,
      "sidelined": true,
      "status": "IR"
     },
@@ -2806,9 +2806,9 @@
      "name": "Terry McLaurin",
      "pos": "WR",
      "team": "WAS",
-     "value": 1157,
-     "rank": 171,
-     "trend30": -123,
+     "value": 1229,
+     "rank": 162,
+     "trend30": -115,
      "sidelined": true,
      "status": "IR"
     },
@@ -2816,9 +2816,9 @@
      "name": "Tank Bigsby",
      "pos": "RB",
      "team": "PHI",
-     "value": 918,
-     "rank": 211,
-     "trend30": 312,
+     "value": 922,
+     "rank": 209,
+     "trend30": 168,
      "sidelined": true,
      "status": "IR"
     },
@@ -2826,33 +2826,33 @@
      "name": "Tyjae Spears",
      "pos": "RB",
      "team": "TEN",
-     "value": 581,
+     "value": 575,
      "rank": 249,
-     "trend30": -99,
+     "trend30": -210,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 11,
-   "since": "2026-12-05",
-   "since_change": 940
+   "since": "2026-12-06",
+   "since_change": 557
   },
   "C33DeezNutzz": {
-   "total": 64302,
-   "players": 48832,
-   "picks": 15470,
+   "total": 64182,
+   "players": 48751,
+   "picks": 15431,
    "pick_count": 9,
    "by_pos": {
-    "WR": 21916,
-    "QB": 15077,
-    "RB": 8715,
-    "TE": 3124,
-    "PICK": 15470
+    "WR": 21877,
+    "QB": 14849,
+    "RB": 8680,
+    "TE": 3345,
+    "PICK": 15431
    },
-   "move30": 2033,
-   "move30_pct": 3.3,
-   "sidelined": 1335,
+   "move30": 1025,
+   "move30_pct": 1.6,
+   "sidelined": 1342,
    "sidelined_pct": 2.1,
    "status": "stable",
    "top": [
@@ -2860,9 +2860,9 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "value": 10032,
+     "value": 9802,
      "rank": 3,
-     "trend30": -672,
+     "trend30": -813,
      "sidelined": false,
      "status": ""
     },
@@ -2870,9 +2870,19 @@
      "name": "Bucky Irving",
      "pos": "RB",
      "team": "TB",
-     "value": 5170,
-     "rank": 21,
-     "trend30": 876,
+     "value": 5100,
+     "rank": 24,
+     "trend30": 516,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "team": "BAL",
+     "value": 4387,
+     "rank": 35,
+     "trend30": 353,
      "sidelined": false,
      "status": ""
     },
@@ -2880,29 +2890,19 @@
      "name": "Christian Watson",
      "pos": "WR",
      "team": "GB",
-     "value": 4399,
-     "rank": 34,
-     "trend30": 71,
+     "value": 4288,
+     "rank": 36,
+     "trend30": -128,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "team": "BAL",
-     "value": 4337,
-     "rank": 37,
-     "trend30": 299,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Chris Olave",
      "pos": "WR",
      "team": "NO",
-     "value": 4301,
+     "value": 4172,
      "rank": 38,
-     "trend30": -254,
+     "trend30": -497,
      "sidelined": false,
      "status": ""
     },
@@ -2910,9 +2910,9 @@
      "name": "Justin Herbert",
      "pos": "QB",
      "team": "LAC",
-     "value": 3462,
+     "value": 3511,
      "rank": 55,
-     "trend30": 13,
+     "trend30": 221,
      "sidelined": false,
      "status": ""
     }
@@ -2922,9 +2922,9 @@
      "name": "Josh Allen",
      "pos": "QB",
      "team": "BUF",
-     "value": 10032,
+     "value": 9802,
      "rank": 3,
-     "trend30": -672,
+     "trend30": -813,
      "sidelined": false,
      "status": ""
     },
@@ -2932,9 +2932,19 @@
      "name": "Bucky Irving",
      "pos": "RB",
      "team": "TB",
-     "value": 5170,
-     "rank": 21,
-     "trend30": 876,
+     "value": 5100,
+     "rank": 24,
+     "trend30": 516,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "team": "BAL",
+     "value": 4387,
+     "rank": 35,
+     "trend30": 353,
      "sidelined": false,
      "status": ""
     },
@@ -2942,29 +2952,19 @@
      "name": "Christian Watson",
      "pos": "WR",
      "team": "GB",
-     "value": 4399,
-     "rank": 34,
-     "trend30": 71,
+     "value": 4288,
+     "rank": 36,
+     "trend30": -128,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "team": "BAL",
-     "value": 4337,
-     "rank": 37,
-     "trend30": 299,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Chris Olave",
      "pos": "WR",
      "team": "NO",
-     "value": 4301,
+     "value": 4172,
      "rank": 38,
-     "trend30": -254,
+     "trend30": -497,
      "sidelined": false,
      "status": ""
     },
@@ -2972,9 +2972,9 @@
      "name": "Justin Herbert",
      "pos": "QB",
      "team": "LAC",
-     "value": 3462,
+     "value": 3511,
      "rank": 55,
-     "trend30": 13,
+     "trend30": 221,
      "sidelined": false,
      "status": ""
     },
@@ -2982,9 +2982,9 @@
      "name": "Ladd McConkey",
      "pos": "WR",
      "team": "LAC",
-     "value": 2761,
-     "rank": 72,
-     "trend30": 171,
+     "value": 2816,
+     "rank": 71,
+     "trend30": 292,
      "sidelined": false,
      "status": ""
     },
@@ -2992,9 +2992,9 @@
      "name": "Josh Downs",
      "pos": "WR",
      "team": "KC",
-     "value": 2084,
-     "rank": 96,
-     "trend30": 408,
+     "value": 2247,
+     "rank": 89,
+     "trend30": 46,
      "sidelined": false,
      "status": ""
     },
@@ -3002,19 +3002,9 @@
      "name": "Joe Milton",
      "pos": "QB",
      "team": "PHI",
-     "value": 1583,
-     "rank": 133,
-     "trend30": 261,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jakobi Meyers",
-     "pos": "WR",
-     "team": "JAX",
-     "value": 1443,
-     "rank": 144,
-     "trend30": 136,
+     "value": 1536,
+     "rank": 136,
+     "trend30": 255,
      "sidelined": false,
      "status": ""
     },
@@ -3022,9 +3012,29 @@
      "name": "Khalil Shakir",
      "pos": "WR",
      "team": "BUF",
-     "value": 1411,
-     "rank": 147,
-     "trend30": 50,
+     "value": 1415,
+     "rank": 145,
+     "trend30": -2,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "JAX",
+     "value": 1378,
+     "rank": 151,
+     "trend30": 29,
+     "sidelined": false,
+     "status": "Questionable"
+    },
+    {
+     "name": "Aaron Jones Sr.",
+     "pos": "RB",
+     "team": "MIN",
+     "value": 1263,
+     "rank": 159,
+     "trend30": -30,
      "sidelined": false,
      "status": ""
     },
@@ -3032,39 +3042,9 @@
      "name": "AJ Barner",
      "pos": "TE",
      "team": "SEA",
-     "value": 1264,
-     "rank": 157,
-     "trend30": 118,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Aaron Jones Sr.",
-     "pos": "RB",
-     "team": "MIN",
-     "value": 1252,
-     "rank": 161,
-     "trend30": -1,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jayden Reed",
-     "pos": "WR",
-     "team": "GB",
-     "value": 1180,
-     "rank": 169,
-     "trend30": 19,
-     "sidelined": true,
-     "status": "IR"
-    },
-    {
-     "name": "Jonathon Brooks",
-     "pos": "RB",
-     "team": "CAR",
-     "value": 1107,
-     "rank": 179,
-     "trend30": -152,
+     "value": 1245,
+     "rank": 160,
+     "trend30": 115,
      "sidelined": false,
      "status": ""
     },
@@ -3072,9 +3052,29 @@
      "name": "Mark Andrews",
      "pos": "TE",
      "team": "BAL",
-     "value": 1089,
-     "rank": 185,
-     "trend30": 114,
+     "value": 1176,
+     "rank": 170,
+     "trend30": 232,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jayden Reed",
+     "pos": "WR",
+     "team": "GB",
+     "value": 1174,
+     "rank": 171,
+     "trend30": -36,
+     "sidelined": true,
+     "status": "IR"
+    },
+    {
+     "name": "Jonathon Brooks",
+     "pos": "RB",
+     "team": "CAR",
+     "value": 1115,
+     "rank": 178,
+     "trend30": -172,
      "sidelined": false,
      "status": ""
     },
@@ -3082,9 +3082,9 @@
      "name": "J.K. Dobbins",
      "pos": "RB",
      "team": "DEN",
-     "value": 1031,
-     "rank": 197,
-     "trend30": -74,
+     "value": 1034,
+     "rank": 195,
+     "trend30": -31,
      "sidelined": false,
      "status": ""
     },
@@ -3092,9 +3092,9 @@
      "name": "Gunnar Helm",
      "pos": "TE",
      "team": "TEN",
-     "value": 771,
-     "rank": 227,
-     "trend30": -11,
+     "value": 924,
+     "rank": 207,
+     "trend30": 226,
      "sidelined": false,
      "status": ""
     },
@@ -3102,9 +3102,9 @@
      "name": "Zonovan Knight",
      "pos": "RB",
      "team": "ARI",
-     "value": 155,
-     "rank": 320,
-     "trend30": -29,
+     "value": 168,
+     "rank": 312,
+     "trend30": -87,
      "sidelined": true,
      "status": "Out"
     }
@@ -3115,72 +3115,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 3380,
-     "trend30": 130
+     "value": 3399,
+     "trend30": 118
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Mid)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1846,
-     "trend30": 147
+     "value": 1815,
+     "trend30": 75
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Mid)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1140,
-     "trend30": -5
+     "value": 1129,
+     "trend30": -40
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -3188,9 +3188,9 @@
      "name": "Jayden Reed",
      "pos": "WR",
      "team": "GB",
-     "value": 1180,
-     "rank": 169,
-     "trend30": 19,
+     "value": 1174,
+     "rank": 171,
+     "trend30": -36,
      "sidelined": true,
      "status": "IR"
     },
@@ -3198,29 +3198,29 @@
      "name": "Zonovan Knight",
      "pos": "RB",
      "team": "ARI",
-     "value": 155,
-     "rank": 320,
-     "trend30": -29,
+     "value": 168,
+     "rank": 312,
+     "trend30": -87,
      "sidelined": true,
      "status": "Out"
     }
    ],
    "off_index": 0,
    "rank": 5,
-   "since": "2026-12-05",
-   "since_change": 526
+   "since": "2026-12-06",
+   "since_change": 803
   },
   "Painty69": {
-   "total": 68273,
-   "players": 53939,
-   "picks": 14334,
+   "total": 68038,
+   "players": 53752,
+   "picks": 14286,
    "pick_count": 9,
    "by_pos": {
-    "QB": 15104,
-    "TE": 6246,
-    "WR": 10667,
-    "RB": 21922,
-    "PICK": 14334
+    "QB": 15159,
+    "TE": 6395,
+    "WR": 10458,
+    "RB": 21740,
+    "PICK": 14286
    },
    "move30": 1412,
    "move30_pct": 2.1,
@@ -3232,9 +3232,9 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
-     "value": 10782,
+     "value": 10765,
      "rank": 1,
-     "trend30": 682,
+     "trend30": 707,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3242,19 +3242,19 @@
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "value": 8006,
+     "value": 7992,
      "rank": 6,
-     "trend30": 350,
+     "trend30": 275,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "C.J. Stroud",
      "pos": "QB",
      "team": "HOU",
-     "value": 5055,
-     "rank": 23,
-     "trend30": 664,
+     "value": 5034,
+     "rank": 27,
+     "trend30": 346,
      "sidelined": false,
      "status": ""
     },
@@ -3262,9 +3262,9 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "team": "TEN",
-     "value": 4818,
+     "value": 4838,
      "rank": 29,
-     "trend30": 1346,
+     "trend30": 1296,
      "sidelined": false,
      "status": ""
     },
@@ -3272,9 +3272,9 @@
      "name": "Christian McCaffrey",
      "pos": "RB",
      "team": "SF",
-     "value": 4466,
-     "rank": 33,
-     "trend30": -24,
+     "value": 4486,
+     "rank": 32,
+     "trend30": 126,
      "sidelined": false,
      "status": ""
     },
@@ -3282,9 +3282,9 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
-     "value": 2476,
-     "rank": 78,
-     "trend30": -170,
+     "value": 2429,
+     "rank": 80,
+     "trend30": -122,
      "sidelined": false,
      "status": ""
     }
@@ -3294,9 +3294,9 @@
      "name": "Jahmyr Gibbs",
      "pos": "RB",
      "team": "DET",
-     "value": 10782,
+     "value": 10765,
      "rank": 1,
-     "trend30": 682,
+     "trend30": 707,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3304,19 +3304,19 @@
      "name": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
-     "value": 8006,
+     "value": 7992,
      "rank": 6,
-     "trend30": 350,
+     "trend30": 275,
      "sidelined": false,
-     "status": "Questionable"
+     "status": ""
     },
     {
      "name": "C.J. Stroud",
      "pos": "QB",
      "team": "HOU",
-     "value": 5055,
-     "rank": 23,
-     "trend30": 664,
+     "value": 5034,
+     "rank": 27,
+     "trend30": 346,
      "sidelined": false,
      "status": ""
     },
@@ -3324,9 +3324,9 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "team": "TEN",
-     "value": 4818,
+     "value": 4838,
      "rank": 29,
-     "trend30": 1346,
+     "trend30": 1296,
      "sidelined": false,
      "status": ""
     },
@@ -3334,9 +3334,9 @@
      "name": "Christian McCaffrey",
      "pos": "RB",
      "team": "SF",
-     "value": 4466,
-     "rank": 33,
-     "trend30": -24,
+     "value": 4486,
+     "rank": 32,
+     "trend30": 126,
      "sidelined": false,
      "status": ""
     },
@@ -3344,9 +3344,19 @@
      "name": "Saquon Barkley",
      "pos": "RB",
      "team": "PHI",
-     "value": 2476,
-     "rank": 78,
-     "trend30": -170,
+     "value": 2429,
+     "rank": 80,
+     "trend30": -122,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "team": "GB",
+     "value": 2427,
+     "rank": 81,
+     "trend30": -443,
      "sidelined": false,
      "status": ""
     },
@@ -3354,29 +3364,9 @@
      "name": "Denzel Boston",
      "pos": "WR",
      "team": "CLE",
-     "value": 2444,
-     "rank": 79,
-     "trend30": 38,
-     "sidelined": false,
-     "status": "Questionable"
-    },
-    {
-     "name": "Tucker Kraft",
-     "pos": "TE",
-     "team": "GB",
-     "value": 2429,
-     "rank": 80,
-     "trend30": -726,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "team": "GB",
-     "value": 2155,
-     "rank": 93,
-     "trend30": -235,
+     "value": 2383,
+     "rank": 83,
+     "trend30": -175,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3384,19 +3374,29 @@
      "name": "Kirk Cousins",
      "pos": "QB",
      "team": "MIN",
-     "value": 2043,
-     "rank": 99,
-     "trend30": 206,
+     "value": 2133,
+     "rank": 95,
+     "trend30": 91,
      "sidelined": false,
      "status": ""
+    },
+    {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "team": "GB",
+     "value": 2073,
+     "rank": 97,
+     "trend30": -324,
+     "sidelined": false,
+     "status": "Questionable"
     },
     {
      "name": "T.J. Hockenson",
      "pos": "TE",
      "team": "MIN",
-     "value": 1903,
-     "rank": 109,
-     "trend30": 412,
+     "value": 1968,
+     "rank": 107,
+     "trend30": 404,
      "sidelined": false,
      "status": ""
     },
@@ -3404,9 +3404,9 @@
      "name": "Mike Evans",
      "pos": "WR",
      "team": "SF",
-     "value": 1878,
+     "value": 1848,
      "rank": 112,
-     "trend30": -36,
+     "trend30": -112,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3414,9 +3414,9 @@
      "name": "Tyler Allgeier",
      "pos": "RB",
      "team": "ARI",
-     "value": 1399,
-     "rank": 149,
-     "trend30": -97,
+     "value": 1380,
+     "rank": 150,
+     "trend30": -62,
      "sidelined": false,
      "status": ""
     },
@@ -3424,9 +3424,9 @@
      "name": "Oronde Gadsden",
      "pos": "TE",
      "team": "LAC",
-     "value": 1152,
-     "rank": 172,
-     "trend30": -128,
+     "value": 1155,
+     "rank": 173,
+     "trend30": -135,
      "sidelined": false,
      "status": ""
     },
@@ -3434,19 +3434,9 @@
      "name": "Mason Taylor",
      "pos": "TE",
      "team": "NYJ",
-     "value": 762,
-     "rank": 229,
-     "trend30": -212,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Courtland Sutton",
-     "pos": "WR",
-     "team": "DEN",
-     "value": 716,
-     "rank": 234,
-     "trend30": -398,
+     "value": 845,
+     "rank": 221,
+     "trend30": 88,
      "sidelined": false,
      "status": ""
     },
@@ -3454,9 +3444,19 @@
      "name": "Isaac TeSlaa",
      "pos": "WR",
      "team": "DET",
-     "value": 705,
-     "rank": 235,
-     "trend30": -20,
+     "value": 715,
+     "rank": 233,
+     "trend30": 202,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Courtland Sutton",
+     "pos": "WR",
+     "team": "DEN",
+     "value": 674,
+     "rank": 237,
+     "trend30": -500,
      "sidelined": false,
      "status": ""
     },
@@ -3464,19 +3464,9 @@
      "name": "Rachaad White",
      "pos": "RB",
      "team": "WAS",
-     "value": 644,
+     "value": 607,
      "rank": 240,
-     "trend30": -658,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jauan Jennings",
-     "pos": "WR",
-     "team": "MIN",
-     "value": 106,
-     "rank": 341,
-     "trend30": -201,
+     "trend30": -720,
      "sidelined": false,
      "status": ""
     }
@@ -3487,105 +3477,105 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 2656,
-     "trend30": 137
+     "value": 2652,
+     "trend30": 98
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Late)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1547,
-     "trend30": 83
+     "value": 1525,
+     "trend30": 27
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
-    },
-    {
-     "label": "2028 3rd",
-     "season": 2028,
-     "round": 3,
-     "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Late)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1027,
-     "trend30": -19
+     "value": 1021,
+     "trend30": -38
+    },
+    {
+     "label": "2028 3rd",
+     "season": 2028,
+     "round": 3,
+     "via": null,
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [],
-   "off_index": 0,
+   "off_index": 1,
    "rank": 4,
-   "since": "2026-12-05",
-   "since_change": 735
+   "since": "2026-12-06",
+   "since_change": 686
   },
   "CMac91": {
-   "total": 60010,
-   "players": 45676,
-   "picks": 14334,
+   "total": 60043,
+   "players": 45757,
+   "picks": 14286,
    "pick_count": 9,
    "by_pos": {
-    "TE": 4281,
-    "QB": 12104,
-    "WR": 16542,
-    "RB": 12749,
-    "PICK": 14334
+    "TE": 4273,
+    "QB": 12087,
+    "WR": 16646,
+    "RB": 12751,
+    "PICK": 14286
    },
-   "move30": 363,
-   "move30_pct": 0.6,
-   "sidelined": 2414,
-   "sidelined_pct": 4.0,
+   "move30": -116,
+   "move30_pct": -0.2,
+   "sidelined": 2364,
+   "sidelined_pct": 3.9,
    "status": "stable",
    "top": [
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
      "team": "DAL",
-     "value": 7026,
+     "value": 6907,
      "rank": 11,
-     "trend30": -4,
+     "trend30": -464,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3593,9 +3583,9 @@
      "name": "James Cook III",
      "pos": "RB",
      "team": "BUF",
-     "value": 5275,
+     "value": 5298,
      "rank": 20,
-     "trend30": 410,
+     "trend30": 168,
      "sidelined": false,
      "status": ""
     },
@@ -3603,9 +3593,9 @@
      "name": "Jordan Love",
      "pos": "QB",
      "team": "GB",
-     "value": 5038,
-     "rank": 24,
-     "trend30": -458,
+     "value": 5067,
+     "rank": 26,
+     "trend30": -485,
      "sidelined": false,
      "status": ""
     },
@@ -3613,9 +3603,9 @@
      "name": "Bryce Young",
      "pos": "QB",
      "team": "CAR",
-     "value": 3633,
+     "value": 3598,
      "rank": 53,
-     "trend30": -259,
+     "trend30": -324,
      "sidelined": false,
      "status": ""
     },
@@ -3623,9 +3613,9 @@
      "name": "Bo Nix",
      "pos": "QB",
      "team": "DEN",
-     "value": 3433,
+     "value": 3422,
      "rank": 58,
-     "trend30": -208,
+     "trend30": -163,
      "sidelined": false,
      "status": ""
     },
@@ -3633,9 +3623,9 @@
      "name": "Breece Hall",
      "pos": "RB",
      "team": "NYJ",
-     "value": 2982,
-     "rank": 67,
-     "trend30": -208,
+     "value": 3159,
+     "rank": 63,
+     "trend30": -87,
      "sidelined": false,
      "status": ""
     }
@@ -3645,9 +3635,9 @@
      "name": "CeeDee Lamb",
      "pos": "WR",
      "team": "DAL",
-     "value": 7026,
+     "value": 6907,
      "rank": 11,
-     "trend30": -4,
+     "trend30": -464,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3655,9 +3645,9 @@
      "name": "James Cook III",
      "pos": "RB",
      "team": "BUF",
-     "value": 5275,
+     "value": 5298,
      "rank": 20,
-     "trend30": 410,
+     "trend30": 168,
      "sidelined": false,
      "status": ""
     },
@@ -3665,9 +3655,9 @@
      "name": "Jordan Love",
      "pos": "QB",
      "team": "GB",
-     "value": 5038,
-     "rank": 24,
-     "trend30": -458,
+     "value": 5067,
+     "rank": 26,
+     "trend30": -485,
      "sidelined": false,
      "status": ""
     },
@@ -3675,9 +3665,9 @@
      "name": "Bryce Young",
      "pos": "QB",
      "team": "CAR",
-     "value": 3633,
+     "value": 3598,
      "rank": 53,
-     "trend30": -259,
+     "trend30": -324,
      "sidelined": false,
      "status": ""
     },
@@ -3685,9 +3675,9 @@
      "name": "Bo Nix",
      "pos": "QB",
      "team": "DEN",
-     "value": 3433,
+     "value": 3422,
      "rank": 58,
-     "trend30": -208,
+     "trend30": -163,
      "sidelined": false,
      "status": ""
     },
@@ -3695,9 +3685,9 @@
      "name": "Breece Hall",
      "pos": "RB",
      "team": "NYJ",
-     "value": 2982,
-     "rank": 67,
-     "trend30": -208,
+     "value": 3159,
+     "rank": 63,
+     "trend30": -87,
      "sidelined": false,
      "status": ""
     },
@@ -3705,9 +3695,9 @@
      "name": "Sam LaPorta",
      "pos": "TE",
      "team": "DET",
-     "value": 2874,
-     "rank": 69,
-     "trend30": -236,
+     "value": 2856,
+     "rank": 70,
+     "trend30": -132,
      "sidelined": false,
      "status": ""
     },
@@ -3715,9 +3705,9 @@
      "name": "Rhamondre Stevenson",
      "pos": "RB",
      "team": "NE",
-     "value": 2258,
-     "rank": 89,
-     "trend30": 416,
+     "value": 2071,
+     "rank": 98,
+     "trend30": 274,
      "sidelined": false,
      "status": ""
     },
@@ -3725,9 +3715,9 @@
      "name": "Marvin Harrison Jr.",
      "pos": "WR",
      "team": "HOU",
-     "value": 1842,
-     "rank": 114,
-     "trend30": -114,
+     "value": 1921,
+     "rank": 108,
+     "trend30": 136,
      "sidelined": false,
      "status": ""
     },
@@ -3735,29 +3725,29 @@
      "name": "Alec Pierce",
      "pos": "WR",
      "team": "IND",
-     "value": 1690,
-     "rank": 120,
-     "trend30": -12,
+     "value": 1727,
+     "rank": 118,
+     "trend30": -53,
      "sidelined": true,
      "status": "IR"
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "team": "NYG",
-     "value": 1641,
-     "rank": 127,
-     "trend30": 271,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Pat Bryant",
      "pos": "WR",
      "team": "DEN",
-     "value": 1581,
-     "rank": 134,
-     "trend30": 330,
+     "value": 1687,
+     "rank": 121,
+     "trend30": 346,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "team": "NYG",
+     "value": 1610,
+     "rank": 130,
+     "trend30": 271,
      "sidelined": false,
      "status": ""
     },
@@ -3765,9 +3755,9 @@
      "name": "Chig Okonkwo",
      "pos": "TE",
      "team": "WAS",
-     "value": 1407,
-     "rank": 148,
-     "trend30": 158,
+     "value": 1417,
+     "rank": 144,
+     "trend30": 131,
      "sidelined": false,
      "status": ""
     },
@@ -3775,9 +3765,9 @@
      "name": "Jordan Mason",
      "pos": "RB",
      "team": "MIN",
-     "value": 1338,
-     "rank": 152,
-     "trend30": 93,
+     "value": 1299,
+     "rank": 153,
+     "trend30": 83,
      "sidelined": false,
      "status": ""
     },
@@ -3785,9 +3775,9 @@
      "name": "Xavier Worthy",
      "pos": "WR",
      "team": "KC",
-     "value": 1123,
+     "value": 1137,
      "rank": 175,
-     "trend30": -122,
+     "trend30": -220,
      "sidelined": false,
      "status": ""
     },
@@ -3795,9 +3785,9 @@
      "name": "Jack Bech",
      "pos": "WR",
      "team": "LV",
-     "value": 915,
-     "rank": 212,
-     "trend30": 438,
+     "value": 1020,
+     "rank": 198,
+     "trend30": 646,
      "sidelined": false,
      "status": ""
     },
@@ -3805,9 +3795,9 @@
      "name": "Dontayvion Wicks",
      "pos": "WR",
      "team": "PHI",
-     "value": 724,
-     "rank": 233,
-     "trend30": -147,
+     "value": 637,
+     "rank": 238,
+     "trend30": -275,
      "sidelined": true,
      "status": "IR"
     },
@@ -3815,9 +3805,9 @@
      "name": "Alvin Kamara",
      "pos": "RB",
      "team": "NO",
-     "value": 600,
-     "rank": 246,
-     "trend30": -491,
+     "value": 568,
+     "rank": 251,
+     "trend30": -556,
      "sidelined": false,
      "status": ""
     },
@@ -3825,9 +3815,9 @@
      "name": "Jaylen Wright",
      "pos": "RB",
      "team": "MIA",
-     "value": 296,
-     "rank": 284,
-     "trend30": -113,
+     "value": 356,
+     "rank": 273,
+     "trend30": 118,
      "sidelined": false,
      "status": ""
     }
@@ -3838,72 +3828,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 2656,
-     "trend30": 137
+     "value": 2652,
+     "trend30": 98
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Late)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1547,
-     "trend30": 83
+     "value": 1525,
+     "trend30": 27
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
-    },
-    {
-     "label": "2028 3rd",
-     "season": 2028,
-     "round": 3,
-     "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Late)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1027,
-     "trend30": -19
+     "value": 1021,
+     "trend30": -38
+    },
+    {
+     "label": "2028 3rd",
+     "season": 2028,
+     "round": 3,
+     "via": null,
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -3911,9 +3901,9 @@
      "name": "Alec Pierce",
      "pos": "WR",
      "team": "IND",
-     "value": 1690,
-     "rank": 120,
-     "trend30": -12,
+     "value": 1727,
+     "rank": 118,
+     "trend30": -53,
      "sidelined": true,
      "status": "IR"
     },
@@ -3921,43 +3911,43 @@
      "name": "Dontayvion Wicks",
      "pos": "WR",
      "team": "PHI",
-     "value": 724,
-     "rank": 233,
-     "trend30": -147,
+     "value": 637,
+     "rank": 238,
+     "trend30": -275,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 7,
-   "since": "2026-12-05",
-   "since_change": -710
+   "since": "2026-12-06",
+   "since_change": 91
   },
   "YesChef23": {
-   "total": 62355,
-   "players": 44623,
-   "picks": 17732,
+   "total": 62252,
+   "players": 44541,
+   "picks": 17711,
    "pick_count": 9,
    "by_pos": {
-    "QB": 12456,
-    "WR": 14633,
-    "RB": 12801,
-    "TE": 4733,
-    "PICK": 17732
+    "QB": 12372,
+    "WR": 14435,
+    "RB": 13068,
+    "TE": 4666,
+    "PICK": 17711
    },
-   "move30": 1144,
-   "move30_pct": 1.9,
-   "sidelined": 9930,
-   "sidelined_pct": 15.9,
+   "move30": 321,
+   "move30_pct": 0.5,
+   "sidelined": 10041,
+   "sidelined_pct": 16.1,
    "status": "stable",
    "top": [
     {
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "value": 7760,
+     "value": 7752,
      "rank": 7,
-     "trend30": 242,
+     "trend30": 365,
      "sidelined": false,
      "status": ""
     },
@@ -3965,9 +3955,9 @@
      "name": "Jeremiyah Love",
      "pos": "RB",
      "team": "ARI",
-     "value": 5032,
-     "rank": 25,
-     "trend30": 207,
+     "value": 5121,
+     "rank": 23,
+     "trend30": 363,
      "sidelined": true,
      "status": "IR"
     },
@@ -3975,9 +3965,9 @@
      "name": "Matthew Golden",
      "pos": "WR",
      "team": "GB",
-     "value": 4763,
+     "value": 4761,
      "rank": 30,
-     "trend30": -117,
+     "trend30": -376,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -3985,9 +3975,9 @@
      "name": "George Pickens",
      "pos": "WR",
      "team": "DAL",
-     "value": 4232,
+     "value": 4077,
      "rank": 39,
-     "trend30": 788,
+     "trend30": 445,
      "sidelined": false,
      "status": ""
     },
@@ -3995,9 +3985,9 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "value": 3831,
-     "rank": 47,
-     "trend30": -454,
+     "value": 3740,
+     "rank": 49,
+     "trend30": -777,
      "sidelined": false,
      "status": ""
     },
@@ -4005,9 +3995,9 @@
      "name": "Tyler Shough",
      "pos": "QB",
      "team": "NO",
-     "value": 2668,
-     "rank": 74,
-     "trend30": -1056,
+     "value": 2625,
+     "rank": 76,
+     "trend30": -1070,
      "sidelined": true,
      "status": "Out"
     }
@@ -4017,9 +4007,9 @@
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "value": 7760,
+     "value": 7752,
      "rank": 7,
-     "trend30": 242,
+     "trend30": 365,
      "sidelined": false,
      "status": ""
     },
@@ -4027,9 +4017,9 @@
      "name": "Jeremiyah Love",
      "pos": "RB",
      "team": "ARI",
-     "value": 5032,
-     "rank": 25,
-     "trend30": 207,
+     "value": 5121,
+     "rank": 23,
+     "trend30": 363,
      "sidelined": true,
      "status": "IR"
     },
@@ -4037,9 +4027,9 @@
      "name": "Matthew Golden",
      "pos": "WR",
      "team": "GB",
-     "value": 4763,
+     "value": 4761,
      "rank": 30,
-     "trend30": -117,
+     "trend30": -376,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -4047,9 +4037,9 @@
      "name": "George Pickens",
      "pos": "WR",
      "team": "DAL",
-     "value": 4232,
+     "value": 4077,
      "rank": 39,
-     "trend30": 788,
+     "trend30": 445,
      "sidelined": false,
      "status": ""
     },
@@ -4057,9 +4047,9 @@
      "name": "Luther Burden III",
      "pos": "WR",
      "team": "CHI",
-     "value": 3831,
-     "rank": 47,
-     "trend30": -454,
+     "value": 3740,
+     "rank": 49,
+     "trend30": -777,
      "sidelined": false,
      "status": ""
     },
@@ -4067,9 +4057,9 @@
      "name": "Tyler Shough",
      "pos": "QB",
      "team": "NO",
-     "value": 2668,
-     "rank": 74,
-     "trend30": -1056,
+     "value": 2625,
+     "rank": 76,
+     "trend30": -1070,
      "sidelined": true,
      "status": "Out"
     },
@@ -4077,9 +4067,9 @@
      "name": "Jadarian Price",
      "pos": "RB",
      "team": "SEA",
-     "value": 2230,
-     "rank": 90,
-     "trend30": -235,
+     "value": 2295,
+     "rank": 88,
+     "trend30": -113,
      "sidelined": true,
      "status": "IR"
     },
@@ -4087,9 +4077,9 @@
      "name": "J.J. McCarthy",
      "pos": "QB",
      "team": "NYG",
-     "value": 2028,
-     "rank": 100,
-     "trend30": 200,
+     "value": 1995,
+     "rank": 103,
+     "trend30": 142,
      "sidelined": false,
      "status": ""
     },
@@ -4097,9 +4087,9 @@
      "name": "Kenyon Sadiq",
      "pos": "TE",
      "team": "NYJ",
-     "value": 1991,
-     "rank": 103,
-     "trend30": -193,
+     "value": 1994,
+     "rank": 104,
+     "trend30": -183,
      "sidelined": false,
      "status": ""
     },
@@ -4107,9 +4097,9 @@
      "name": "RJ Harvey",
      "pos": "RB",
      "team": "DEN",
-     "value": 1672,
+     "value": 1681,
      "rank": 122,
-     "trend30": 112,
+     "trend30": 96,
      "sidelined": false,
      "status": ""
     },
@@ -4117,19 +4107,9 @@
      "name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "team": "WAS",
-     "value": 1645,
-     "rank": 125,
-     "trend30": 449,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "team": "LV",
-     "value": 1448,
-     "rank": 143,
-     "trend30": 57,
+     "value": 1601,
+     "rank": 132,
+     "trend30": 337,
      "sidelined": false,
      "status": ""
     },
@@ -4137,9 +4117,19 @@
      "name": "Woody Marks",
      "pos": "RB",
      "team": "HOU",
-     "value": 1348,
-     "rank": 151,
-     "trend30": -169,
+     "value": 1497,
+     "rank": 138,
+     "trend30": 145,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "team": "LV",
+     "value": 1408,
+     "rank": 147,
+     "trend30": 41,
      "sidelined": false,
      "status": ""
     },
@@ -4147,9 +4137,9 @@
      "name": "Keon Coleman",
      "pos": "WR",
      "team": "BUF",
-     "value": 1054,
-     "rank": 195,
-     "trend30": -172,
+     "value": 1047,
+     "rank": 193,
+     "trend30": -187,
      "sidelined": false,
      "status": ""
     },
@@ -4157,9 +4147,9 @@
      "name": "Darren Waller",
      "pos": "TE",
      "team": "CAR",
-     "value": 929,
+     "value": 922,
      "rank": 208,
-     "trend30": 36,
+     "trend30": -55,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -4167,9 +4157,9 @@
      "name": "Samaje Perine",
      "pos": "RB",
      "team": "CIN",
-     "value": 874,
-     "rank": 216,
-     "trend30": 444,
+     "value": 873,
+     "rank": 212,
+     "trend30": 382,
      "sidelined": false,
      "status": ""
     },
@@ -4177,9 +4167,9 @@
      "name": "Zavion Thomas",
      "pos": "WR",
      "team": "CHI",
-     "value": 753,
-     "rank": 231,
-     "trend30": 393,
+     "value": 810,
+     "rank": 223,
+     "trend30": 410,
      "sidelined": false,
      "status": ""
     },
@@ -4187,9 +4177,9 @@
      "name": "Tyler Higbee",
      "pos": "TE",
      "team": "LAR",
-     "value": 365,
-     "rank": 274,
-     "trend30": -178,
+     "value": 342,
+     "rank": 276,
+     "trend30": -281,
      "sidelined": false,
      "status": ""
     }
@@ -4200,72 +4190,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 5132,
-     "trend30": 196
+     "value": 5162,
+     "trend30": 179
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2027 2nd (Early)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 2178,
-     "trend30": 143
+     "value": 2158,
+     "trend30": 85
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Early)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1318,
-     "trend30": 33
+     "value": 1303,
+     "trend30": -10
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -4273,9 +4263,9 @@
      "name": "Jeremiyah Love",
      "pos": "RB",
      "team": "ARI",
-     "value": 5032,
-     "rank": 25,
-     "trend30": 207,
+     "value": 5121,
+     "rank": 23,
+     "trend30": 363,
      "sidelined": true,
      "status": "IR"
     },
@@ -4283,9 +4273,9 @@
      "name": "Tyler Shough",
      "pos": "QB",
      "team": "NO",
-     "value": 2668,
-     "rank": 74,
-     "trend30": -1056,
+     "value": 2625,
+     "rank": 76,
+     "trend30": -1070,
      "sidelined": true,
      "status": "Out"
     },
@@ -4293,43 +4283,43 @@
      "name": "Jadarian Price",
      "pos": "RB",
      "team": "SEA",
-     "value": 2230,
-     "rank": 90,
-     "trend30": -235,
+     "value": 2295,
+     "rank": 88,
+     "trend30": -113,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 6,
-   "since": "2026-12-05",
-   "since_change": -1379
+   "since": "2026-12-06",
+   "since_change": -1280
   },
   "fumbduckdumbfuck": {
-   "total": 55853,
-   "players": 40383,
-   "picks": 15470,
+   "total": 55552,
+   "players": 40121,
+   "picks": 15431,
    "pick_count": 9,
    "by_pos": {
-    "WR": 9908,
-    "RB": 14887,
-    "TE": 10224,
-    "QB": 5364,
-    "PICK": 15470
+    "WR": 9706,
+    "RB": 14715,
+    "TE": 10282,
+    "QB": 5418,
+    "PICK": 15431
    },
-   "move30": -489,
-   "move30_pct": -0.9,
-   "sidelined": 1098,
-   "sidelined_pct": 2.0,
+   "move30": -549,
+   "move30_pct": -1.0,
+   "sidelined": 1066,
+   "sidelined_pct": 1.9,
    "status": "stable",
    "top": [
     {
      "name": "Brock Bowers",
      "pos": "TE",
      "team": "LV",
-     "value": 7349,
+     "value": 7468,
      "rank": 8,
-     "trend30": -481,
+     "trend30": -458,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -4337,19 +4327,9 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "team": "LV",
-     "value": 4835,
+     "value": 4909,
      "rank": 28,
-     "trend30": 442,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jonathan Taylor",
-     "pos": "RB",
-     "team": "IND",
-     "value": 4388,
-     "rank": 35,
-     "trend30": -878,
+     "trend30": 224,
      "sidelined": false,
      "status": ""
     },
@@ -4357,9 +4337,19 @@
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
-     "value": 4338,
-     "rank": 36,
-     "trend30": 389,
+     "value": 4393,
+     "rank": 34,
+     "trend30": 481,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "team": "IND",
+     "value": 4204,
+     "rank": 37,
+     "trend30": -847,
      "sidelined": false,
      "status": ""
     },
@@ -4367,19 +4357,19 @@
      "name": "DeVonta Smith",
      "pos": "WR",
      "team": "PHI",
-     "value": 3398,
+     "value": 3320,
      "rank": 59,
-     "trend30": 571,
+     "trend30": 556,
      "sidelined": false,
      "status": "Questionable"
     },
     {
-     "name": "Makai Lemon",
+     "name": "Rashee Rice",
      "pos": "WR",
-     "team": "PHI",
-     "value": 2413,
-     "rank": 81,
-     "trend30": 23,
+     "team": "KC",
+     "value": 2387,
+     "rank": 82,
+     "trend30": -543,
      "sidelined": false,
      "status": ""
     }
@@ -4389,9 +4379,9 @@
      "name": "Brock Bowers",
      "pos": "TE",
      "team": "LV",
-     "value": 7349,
+     "value": 7468,
      "rank": 8,
-     "trend30": -481,
+     "trend30": -458,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -4399,19 +4389,9 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "team": "LV",
-     "value": 4835,
+     "value": 4909,
      "rank": 28,
-     "trend30": 442,
-     "sidelined": false,
-     "status": ""
-    },
-    {
-     "name": "Jonathan Taylor",
-     "pos": "RB",
-     "team": "IND",
-     "value": 4388,
-     "rank": 35,
-     "trend30": -878,
+     "trend30": 224,
      "sidelined": false,
      "status": ""
     },
@@ -4419,9 +4399,19 @@
      "name": "Dak Prescott",
      "pos": "QB",
      "team": "DAL",
-     "value": 4338,
-     "rank": 36,
-     "trend30": 389,
+     "value": 4393,
+     "rank": 34,
+     "trend30": 481,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "team": "IND",
+     "value": 4204,
+     "rank": 37,
+     "trend30": -847,
      "sidelined": false,
      "status": ""
     },
@@ -4429,29 +4419,29 @@
      "name": "DeVonta Smith",
      "pos": "WR",
      "team": "PHI",
-     "value": 3398,
+     "value": 3320,
      "rank": 59,
-     "trend30": 571,
+     "trend30": 556,
      "sidelined": false,
      "status": "Questionable"
-    },
-    {
-     "name": "Makai Lemon",
-     "pos": "WR",
-     "team": "PHI",
-     "value": 2413,
-     "rank": 81,
-     "trend30": 23,
-     "sidelined": false,
-     "status": ""
     },
     {
      "name": "Rashee Rice",
      "pos": "WR",
      "team": "KC",
-     "value": 2335,
-     "rank": 88,
-     "trend30": -678,
+     "value": 2387,
+     "rank": 82,
+     "trend30": -543,
+     "sidelined": false,
+     "status": ""
+    },
+    {
+     "name": "Makai Lemon",
+     "pos": "WR",
+     "team": "PHI",
+     "value": 2328,
+     "rank": 85,
+     "trend30": -55,
      "sidelined": false,
      "status": ""
     },
@@ -4459,9 +4449,9 @@
      "name": "Tony Pollard",
      "pos": "RB",
      "team": "TEN",
-     "value": 2146,
-     "rank": 94,
-     "trend30": 251,
+     "value": 2215,
+     "rank": 92,
+     "trend30": 304,
      "sidelined": false,
      "status": ""
     },
@@ -4469,9 +4459,9 @@
      "name": "Kyle Monangai",
      "pos": "RB",
      "team": "CHI",
-     "value": 1846,
+     "value": 1847,
      "rank": 113,
-     "trend30": 18,
+     "trend30": 14,
      "sidelined": false,
      "status": ""
     },
@@ -4479,39 +4469,39 @@
      "name": "Hunter Henry",
      "pos": "TE",
      "team": "NE",
-     "value": 1126,
-     "rank": 174,
-     "trend30": 47,
+     "value": 1205,
+     "rank": 165,
+     "trend30": 180,
      "sidelined": false,
      "status": ""
-    },
-    {
-     "name": "Rico Dowdle",
-     "pos": "RB",
-     "team": "PIT",
-     "value": 1115,
-     "rank": 177,
-     "trend30": -278,
-     "sidelined": false,
-     "status": "Questionable"
     },
     {
      "name": "Chimere Dike",
      "pos": "WR",
      "team": "TEN",
-     "value": 1098,
-     "rank": 182,
-     "trend30": 778,
+     "value": 1066,
+     "rank": 188,
+     "trend30": 764,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "team": "PIT",
+     "value": 1053,
+     "rank": 191,
+     "trend30": -368,
+     "sidelined": false,
+     "status": "Questionable"
     },
     {
      "name": "Kyler Murray",
      "pos": "QB",
      "team": "MIN",
-     "value": 1026,
-     "rank": 198,
-     "trend30": -844,
+     "value": 1025,
+     "rank": 196,
+     "trend30": -771,
      "sidelined": false,
      "status": ""
     },
@@ -4519,9 +4509,9 @@
      "name": "Cade Otton",
      "pos": "TE",
      "team": "TB",
-     "value": 938,
-     "rank": 205,
-     "trend30": 327,
+     "value": 871,
+     "rank": 213,
+     "trend30": 356,
      "sidelined": false,
      "status": ""
     },
@@ -4529,9 +4519,9 @@
      "name": "Dallas Goedert",
      "pos": "TE",
      "team": "PHI",
-     "value": 811,
-     "rank": 226,
-     "trend30": -584,
+     "value": 738,
+     "rank": 230,
+     "trend30": -624,
      "sidelined": false,
      "status": "Questionable"
     },
@@ -4539,9 +4529,9 @@
      "name": "Cooper Kupp",
      "pos": "WR",
      "team": "SEA",
-     "value": 664,
-     "rank": 238,
-     "trend30": 83,
+     "value": 605,
+     "rank": 242,
+     "trend30": 30,
      "sidelined": false,
      "status": ""
     },
@@ -4549,9 +4539,9 @@
      "name": "MarShawn Lloyd",
      "pos": "RB",
      "team": "GB",
-     "value": 412,
-     "rank": 265,
-     "trend30": -281,
+     "value": 317,
+     "rank": 281,
+     "trend30": -327,
      "sidelined": false,
      "status": ""
     },
@@ -4559,9 +4549,9 @@
      "name": "Ty Johnson",
      "pos": "RB",
      "team": "BUF",
-     "value": 145,
-     "rank": 322,
-     "trend30": -84,
+     "value": 170,
+     "rank": 310,
+     "trend30": -1,
      "sidelined": false,
      "status": ""
     }
@@ -4572,72 +4562,72 @@
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 3380,
-     "trend30": 130
+     "value": 3399,
+     "trend30": 118
     },
     {
      "label": "2028 1st",
      "season": 2028,
      "round": 1,
      "via": null,
-     "value": 2325,
-     "trend30": 115
+     "value": 2326,
+     "trend30": 161
     },
     {
      "label": "2029 1st",
      "season": 2029,
      "round": 1,
      "via": null,
-     "value": 1947,
-     "trend30": 62
+     "value": 1943,
+     "trend30": 51
     },
     {
      "label": "2027 2nd (Mid)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1846,
-     "trend30": 147
+     "value": 1815,
+     "trend30": 75
     },
     {
      "label": "2028 2nd",
      "season": 2028,
      "round": 2,
      "via": null,
-     "value": 1478,
-     "trend30": 115
+     "value": 1483,
+     "trend30": 102
     },
     {
      "label": "2029 2nd",
      "season": 2029,
      "round": 2,
      "via": null,
-     "value": 1355,
-     "trend30": 66
+     "value": 1352,
+     "trend30": 57
     },
     {
      "label": "2027 3rd (Mid)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1140,
-     "trend30": -5
+     "value": 1129,
+     "trend30": -40
     },
     {
      "label": "2028 3rd",
      "season": 2028,
      "round": 3,
      "via": null,
-     "value": 1029,
-     "trend30": 44
+     "value": 1021,
+     "trend30": 1
     },
     {
      "label": "2029 3rd",
      "season": 2029,
      "round": 3,
      "via": null,
-     "value": 970,
-     "trend30": 16
+     "value": 963,
+     "trend30": 11
     }
    ],
    "sidelined_players": [
@@ -4645,17 +4635,17 @@
      "name": "Chimere Dike",
      "pos": "WR",
      "team": "TEN",
-     "value": 1098,
-     "rank": 182,
-     "trend30": 778,
+     "value": 1066,
+     "rank": 188,
+     "trend30": 764,
      "sidelined": true,
      "status": "IR"
     }
    ],
    "off_index": 0,
    "rank": 9,
-   "since": "2026-12-05",
-   "since_change": -2291
+   "since": "2026-12-06",
+   "since_change": -2014
   }
  },
  "history": [
@@ -5711,6 +5701,23 @@
     "CMac91": 60010,
     "YesChef23": 62355,
     "fumbduckdumbfuck": 55853
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "totals": {
+    "Darkspaces": 79114,
+    "Snipe58": 54997,
+    "StealingGas": 72196,
+    "Zygon": 81539,
+    "Hades9mm": 50532,
+    "Johnny4Skins": 59474,
+    "Sarge71": 52286,
+    "C33DeezNutzz": 64182,
+    "Painty69": 68038,
+    "CMac91": 60043,
+    "YesChef23": 62252,
+    "fumbduckdumbfuck": 55552
    }
   }
  ]
