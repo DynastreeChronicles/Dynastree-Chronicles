@@ -499,3 +499,7 @@ On a manager page the trophy case shows single-season trophies first, each with 
 
 Each manager page has a Head-to-head section: pick a rival to see the record, average margins in each side's wins, the highest-scoring shootout and every trade the two have made together. Regular season only. Files: `scripts/h2h.py`, `js/h2h.js`, `css/h2h.css`, wired in by `scripts/build_managers.py`.
 
+## Highlight Team
+
+The top bar has a "Highlight Team" selector and color picker (saved in the browser, nothing stored on the server). It outlines the chosen manager's rows, games, transactions and name on every page that lists managers. It all lives at the end of `js/nav.js`.
+
