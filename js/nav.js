@@ -58,7 +58,7 @@ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',sta
 (()=>{const nav=document.querySelector('nav.sticky .wrap');if(!nav)return;
 const KEY='dt-hl',DEF='#45e03a',src=document.currentScript&&document.currentScript.src;
 const HANDLES=['Zygon','Hades9mm','C33DeezNutzz','Johnny4Skins','YesChef23','Darkspaces','fumbduckdumbfuck','CMac91','Snipe58','StealingGas','Sarge71','Painty69'];
-const CONT='tr,.txr,.tx,.mcard,.pg,.tc',STOP='table,tbody,thead,section,main,.wire,.wrap,details,ul,ol,nav,header,footer,body';
+const CONT='tr,.txr,.tx,.mcard,.pg,.tc,.wire>div,.hz>div',STOP='table,tbody,thead,section,main,.wire,.wrap,details,ul,ol,nav,header,footer,body';
 let st={};const load=()=>{try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}if(typeof st!=='object'||st===null)st={}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};load();
 const style=document.createElement('style');style.textContent=
@@ -69,7 +69,7 @@ const style=document.createElement('style');style.textContent=
 '.hl-ctl.on select{border-color:var(--hl)}'+
 'tr.hl-me{outline:2px solid var(--hl);outline-offset:-2px;background:color-mix(in srgb,var(--hl) 10%,transparent)}'+
 '.hl-me:not(tr){box-shadow:0 0 0 2px var(--hl),0 0 16px color-mix(in srgb,var(--hl) 28%,transparent)}'+
-'a.hl-me-i{box-shadow:0 0 0 2px var(--hl);border-radius:4px;padding:0 .2em;margin:0 -.2em;background:color-mix(in srgb,var(--hl) 12%,transparent)}';
+'.hl-me-i{box-shadow:0 0 0 2px var(--hl);border-radius:4px;padding:0 .2em;margin:0 -.2em;background:color-mix(in srgb,var(--hl) 12%,transparent)}';
 document.head.appendChild(style);
 const box=document.createElement('label');box.className='hl-ctl';box.append('Highlight Team');
 const sel=document.createElement('select');sel.setAttribute('aria-label','Highlight team');
@@ -86,6 +86,13 @@ const mark=()=>{document.querySelectorAll('.hl-me,.hl-me-i').forEach(e=>e.classL
  document.querySelectorAll('a[href*="managers/"]').forEach(a=>{if(a.closest('nav,header,footer,h1,.ddm,summary')||mgrSlug(a)!==me)return;
   let c=null;for(let p=a.parentElement;p&&p!==document.body;p=p.parentElement){if(p.matches(CONT)){c=p;break}if(p.matches(STOP))break}
   (c||a).classList.add(c?'hl-me':'hl-me-i')});
+ /* Second pass by name text, for pages where handles are plain text and not links (the issue pages: wire rows, cards and bold names drawn by issue.js or bold_handles()).
+    Rows and cards that mention the handle get the outline (innermost only); a bare bold/inline name outside any outlined row gets the chip. */
+ const word=new RegExp('(^|[^A-Za-z0-9_])'+st.h.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![A-Za-z0-9_])','i');
+ const hit=[...document.querySelectorAll(CONT)].filter(e=>!e.closest('nav,header,footer,.ddm,.hl-ctl')&&word.test(e.innerText||e.textContent));
+ hit.filter(e=>!hit.some(o=>o!==e&&e.contains(o))).forEach(e=>e.classList.add('hl-me'));
+ document.querySelectorAll('b,strong,span,em,i').forEach(e=>{if(e.children.length||e.closest('nav,header,footer,h1,.ddm,summary,select,option,label,.hl-me,.hl-me-i,.hl-ctl'))return;
+  if(e.textContent.trim().toLowerCase()===me)e.classList.add('hl-me-i')});
  document.querySelectorAll('[data-opp]').forEach(b=>{if(slug(b.dataset.opp)===me){const t=b.closest('tr');if(t)t.classList.add('hl-me')}});
  if(((location.pathname.match(/\/managers\/([^/]+)\//)||[])[1]||'').toLowerCase()===me){const h=document.querySelector('.mhero,.hero');if(h)h.classList.add('hl-me')}};
 let t=0;const soon=()=>{clearTimeout(t);t=setTimeout(mark,60)};
