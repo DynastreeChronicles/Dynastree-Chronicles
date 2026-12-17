@@ -501,5 +501,5 @@ Each manager page has a Head-to-head section: pick a rival to see the record, av
 
 ## Highlight Team
 
-The top bar has a "Highlight Team" selector and color picker (saved in the browser, nothing stored on the server). It outlines the chosen manager's rows, games, transactions and name on every page that lists managers. It all lives at the end of `js/nav.js`.
+The top bar has a "Highlight Team" selector and color picker (saved in the browser, nothing stored on the server). It outlines the chosen manager's rows, games, transactions and name on every page that lists managers. It lives in `js/highlight.js`, which `js/nav.js` loads on every normal page; the issue page template loads it directly with one script tag.
 
