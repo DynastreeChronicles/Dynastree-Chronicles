@@ -7,7 +7,7 @@
   "numTeams": 12,
   "ppr": 1
  },
- "generated_at": "2026-12-21T19:20:35+00:00",
+ "generated_at": "2026-12-21T21:29:18+00:00",
  "thresholds": {
   "crash_move_pct": -5.0,
   "crash_sidelined_pct": 25.0,
@@ -2520,8 +2520,8 @@
    },
    "move30": 149,
    "move30_pct": 0.3,
-   "sidelined": 3063,
-   "sidelined_pct": 5.9,
+   "sidelined": 4167,
+   "sidelined_pct": 8.0,
    "status": "stable",
    "top": [
     {
@@ -2703,8 +2703,8 @@
      "value": 1104,
      "rank": 185,
      "trend30": 1104,
-     "sidelined": false,
-     "status": "Questionable"
+     "sidelined": true,
+     "status": "Out"
     },
     {
      "name": "Michael Pittman Jr.",
@@ -2871,6 +2871,16 @@
      "trend30": -44,
      "sidelined": true,
      "status": "IR"
+    },
+    {
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "team": "PIT",
+     "value": 1104,
+     "rank": 185,
+     "trend30": 1104,
+     "sidelined": true,
+     "status": "Out"
     },
     {
      "name": "Tyjae Spears",
