@@ -60,3 +60,6 @@ h+=`<div class="pcard prev"><small>Last week's poll</small><h3>${e(pp.q)}</h3>`+
 if(d.poll){const p=d.poll;h+=`<div class="pcard"><small>This week's poll</small><h3>${e(p.q)}</h3><ol class="opts ro">${p.opts.map((o,i)=>`<li><span>${'ABCD'[i]}</span> ${e(o)}</li>`).join('')}</ol><p class="how"><b>Vote in the league's Sleeper chat.</b> Results run in the next issue.</p>${p.desk?`<p class="desk">${e(p.desk)}</p>`:''}</div>`}
 $('poll').innerHTML=h}
 }).catch(err=>{console.error(err);const b=document.createElement('p');b.className='loaderr';b.textContent='Issue content failed to load. If you opened this file from your computer, view it on the live site, or run scripts/build_site.py to embed the data.';document.querySelector('main').prepend(b)});
+
+/* Highlight Team: the control and the highlighting (js/highlight.js). Issue pages do not load nav.js, so load it from here. */
+(()=>{const e=document.createElement('script');e.src='../../../js/highlight.js';document.head.appendChild(e)})();

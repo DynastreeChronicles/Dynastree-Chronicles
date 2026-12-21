@@ -4,10 +4,11 @@
    It works from the manager links that the name-linker above puts on every handle, so it needs no markup on the pages (nav.js loads this file on every normal page; the issue pages, which have their own section bar and do not load nav.js, load it directly with one script tag): a link to /managers/<you>/ is
    "you". The outline goes on the tightest row or card around the link (CONT below); if there is none (a name inside a paragraph) the name itself is marked.
    Content drawn later by other scripts is picked up through a MutationObserver. */
-(()=>{if(window.__dtHlDone)return;const nav=document.querySelector('nav.sticky .wrap')||document.querySelector('nav .wrap')||document.querySelector('nav');if(!nav)return;window.__dtHlDone=1;
+(()=>{if(window.__dtHlDone)return;const find=()=>document.querySelector('nav.sticky .wrap')||document.querySelector('nav .wrap')||document.querySelector('nav');
+const go=nav=>{window.__dtHlDone=1;
 const KEY='dt-hl',DEF='#45e03a',src=document.currentScript&&document.currentScript.src;
 const HANDLES=['Zygon','Hades9mm','C33DeezNutzz','Johnny4Skins','YesChef23','Darkspaces','fumbduckdumbfuck','CMac91','Snipe58','StealingGas','Sarge71','Painty69'];
-const CONT='tr,.txr,.tx,.mcard,.pg,.tc,.wire>div,.hz>div',STOP='table,tbody,thead,section,main,.wire,.wrap,details,ul,ol,nav,header,footer,body';
+const CONT='tr,.txr,.tx,.mcard,.pg,.tc,.wire>div,.hz>div,.pcard,.dr,.txg,.txn',STOP='table,tbody,thead,section,main,.wire,.wrap,details,ul,ol,nav,header,footer,body';
 let st={};const load=()=>{try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}if(typeof st!=='object'||st===null)st={}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};load();
 const style=document.createElement('style');style.textContent=
@@ -53,4 +54,5 @@ new MutationObserver(rs=>{if(rs.some(r=>[...r.addedNodes].some(n=>n.nodeType===1
 fill(HANDLES);mark();
 if(src)fetch(new URL('../data/managers.json',src)).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;
  const list=Array.isArray(j)?j:Array.isArray(j.managers)?j.managers:Object.entries(j).map(([k,v])=>v&&typeof v==='object'?{handle:v.handle||k}:{handle:k});
- const hs=list.map(m=>m&&(m.handle||m.name)).filter(Boolean);if(hs.length){fill([...HANDLES,...hs]);mark()}}).catch(()=>{});})();
+ const hs=list.map(m=>m&&(m.handle||m.name)).filter(Boolean);if(hs.length){fill([...HANDLES,...hs]);mark()}}).catch(()=>{});};
+const n0=find();if(n0)go(n0);else{const o=new MutationObserver(()=>{const x=find();if(x){o.disconnect();go(x)}});o.observe(document.documentElement,{childList:true,subtree:true})}})();
