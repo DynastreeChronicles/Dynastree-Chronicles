@@ -11,7 +11,7 @@ const HANDLES=['Zygon','Hades9mm','C33DeezNutzz','Johnny4Skins','YesChef23','Dar
 const CONT='tr,.txr,.tx,.mcard,.pg,.tc,.wire>div,.hz>div,.pcard,.dr,.txg,.txn',STOP='table,tbody,thead,section,main,.wire,.wrap,details,ul,ol,nav,header,footer,body';
 let st={};const load=()=>{try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}if(typeof st!=='object'||st===null)st={}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};load();
-const style=document.createElement('style');style.textContent=
+const style=document.createElement('style');style.textContent='nav .wrap{scrollbar-width:none}nav .wrap::-webkit-scrollbar{display:none}'+
 '.hl-ctl{display:flex;align-items:center;gap:.45rem;flex:none;margin-left:auto;padding-left:1rem;font:600 .82rem/1 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mute,#9fb0d6);white-space:nowrap}'+
 '.hl-ctl select{font:600 .9rem/1.2 Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;padding:.3rem .5rem;max-width:11rem;border-radius:8px;border:1px solid var(--line,#233152);background:var(--panel,#111a30);color:#fff}'+
 '.hl-ctl input[type=color]{width:1.8rem;height:1.8rem;padding:0;border:1px solid var(--line,#233152);border-radius:50%;background:none;cursor:pointer}'+

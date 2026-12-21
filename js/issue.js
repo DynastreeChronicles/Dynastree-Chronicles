@@ -63,3 +63,29 @@ $('poll').innerHTML=h}
 
 /* Highlight Team: the control and the highlighting (js/highlight.js). Issue pages do not load nav.js, so load it from here. */
 (()=>{const e=document.createElement('script');e.src='../../../js/highlight.js';document.head.appendChild(e)})();
+
+/* Issue section bar: keep the key sections in the bar and tuck the rest under "More" so the bar fits without a scrollbar. Nothing is removed; every
+   section stays one click away. To change which sections stay visible, edit KEEP (link text, lower case). */
+(()=>{const KEEP=['desk','wire','post-game','pre-game','poll'];
+const find=()=>document.querySelector('nav.sticky .wrap')||document.querySelector('nav .wrap');
+const go=w=>{if(w.dataset.tidy)return;
+ const links=[...w.querySelectorAll('a')].filter(a=>!a.closest('.hl-ctl'));
+ const keep=links.filter(a=>KEEP.includes(a.textContent.trim().toLowerCase())),rest=links.filter(a=>!keep.includes(a));
+ if(!keep.length||rest.length<2)return;w.dataset.tidy='1';
+ const st=document.createElement('style');st.textContent=
+  '.in-more{position:relative;flex:none;display:inline-flex}.in-more>button{background:none;border:0;padding:0;margin:0;cursor:pointer;display:inline-flex;align-items:center;gap:.3em}'+
+  '.in-menu{position:fixed;z-index:60;min-width:11rem;padding:.35rem;border-radius:10px;border:1px solid var(--line,#233152);background:var(--panel,#111a30);box-shadow:0 10px 30px rgba(0,0,0,.5)}'+
+  '.in-menu[hidden]{display:none}.in-menu a{display:block;padding:.5rem .8rem;border-radius:7px;white-space:nowrap}.in-menu a:hover,.in-menu a:focus-visible{background:rgba(143,180,255,.14)}';
+ document.head.appendChild(st);
+ const box=document.createElement('span');box.className='in-more';
+ const b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded','false');b.setAttribute('aria-haspopup','true');b.innerHTML='More <i style="font-style:normal;font-size:.8em">&#9662;</i>';
+ const cs=getComputedStyle(keep[0]);['fontFamily','fontSize','fontWeight','letterSpacing','textTransform','color','lineHeight'].forEach(p=>b.style[p]=cs[p]);
+ const menu=document.createElement('div');menu.className='in-menu';menu.hidden=true;rest.forEach(a=>menu.appendChild(a));
+ box.append(b,menu);keep[keep.length-1].after(box);
+ const close=()=>{menu.hidden=true;b.setAttribute('aria-expanded','false')};
+ b.onclick=e=>{e.stopPropagation();if(!menu.hidden)return close();menu.hidden=false;b.setAttribute('aria-expanded','true');const r=b.getBoundingClientRect();
+  menu.style.top=(r.bottom+6)+'px';menu.style.left=Math.max(8,Math.min(r.left,innerWidth-menu.offsetWidth-8))+'px'};
+ menu.addEventListener('click',close);document.addEventListener('click',e=>{if(!e.target.closest('.in-more'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});addEventListener('resize',close);w.addEventListener('scroll',close)};
+const w0=find();if(w0)go(w0);else{const o=new MutationObserver(()=>{const x=find();if(x){o.disconnect();go(x)}});o.observe(document.documentElement,{childList:true,subtree:true})}})();
+
