@@ -7,7 +7,7 @@
   "numTeams": 12,
   "ppr": 1
  },
- "generated_at": "2026-12-22T17:06:44+00:00",
+ "generated_at": "2026-12-22T17:51:09+00:00",
  "thresholds": {
   "crash_move_pct": -5.0,
   "crash_sidelined_pct": 25.0,
@@ -2899,21 +2899,21 @@
    "since_change": 97
   },
   "C33DeezNutzz": {
-   "total": 62986,
+   "total": 61824,
    "players": 47301,
-   "picks": 15685,
+   "picks": 14523,
    "pick_count": 9,
    "by_pos": {
     "WR": 22863,
     "QB": 14846,
     "RB": 6411,
     "TE": 3181,
-    "PICK": 15685
+    "PICK": 14523
    },
-   "move30": -494,
-   "move30_pct": -0.8,
+   "move30": -564,
+   "move30_pct": -0.9,
    "sidelined": 3655,
-   "sidelined_pct": 5.8,
+   "sidelined_pct": 5.9,
    "status": "stable",
    "top": [
     {
@@ -3171,12 +3171,12 @@
    ],
    "pick_list": [
     {
-     "label": "2027 1st (Mid)",
+     "label": "2027 1st (Late)",
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 3424,
-     "trend30": 141
+     "value": 2698,
+     "trend30": 116
     },
     {
      "label": "2028 1st",
@@ -3195,12 +3195,12 @@
      "trend30": 51
     },
     {
-     "label": "2027 2nd (Mid)",
+     "label": "2027 2nd (Late)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1886,
-     "trend30": 88
+     "value": 1579,
+     "trend30": 54
     },
     {
      "label": "2028 2nd",
@@ -3219,12 +3219,12 @@
      "trend30": 53
     },
     {
-     "label": "2027 3rd (Mid)",
+     "label": "2027 3rd (Late)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1160,
-     "trend30": 5
+     "value": 1031,
+     "trend30": -6
     },
     {
      "label": "2028 3rd",
@@ -3266,9 +3266,9 @@
     }
    ],
    "off_index": 0,
-   "rank": 5,
+   "rank": 7,
    "since": "2026-12-17",
-   "since_change": 215
+   "since_change": -947
   },
   "Painty69": {
    "total": 69010,
@@ -3663,21 +3663,21 @@
    "since_change": 476
   },
   "CMac91": {
-   "total": 61226,
+   "total": 62388,
    "players": 46703,
-   "picks": 14523,
+   "picks": 15685,
    "pick_count": 9,
    "by_pos": {
     "TE": 4344,
     "QB": 12878,
     "WR": 17085,
     "RB": 12396,
-    "PICK": 14523
+    "PICK": 15685
    },
-   "move30": 1157,
-   "move30_pct": 1.9,
+   "move30": 1227,
+   "move30_pct": 2.0,
    "sidelined": 3118,
-   "sidelined_pct": 5.1,
+   "sidelined_pct": 5.0,
    "status": "stable",
    "top": [
     {
@@ -3935,12 +3935,12 @@
    ],
    "pick_list": [
     {
-     "label": "2027 1st (Late)",
+     "label": "2027 1st (Mid)",
      "season": 2027,
      "round": 1,
      "via": null,
-     "value": 2698,
-     "trend30": 116
+     "value": 3424,
+     "trend30": 141
     },
     {
      "label": "2028 1st",
@@ -3959,12 +3959,12 @@
      "trend30": 51
     },
     {
-     "label": "2027 2nd (Late)",
+     "label": "2027 2nd (Mid)",
      "season": 2027,
      "round": 2,
      "via": null,
-     "value": 1579,
-     "trend30": 54
+     "value": 1886,
+     "trend30": 88
     },
     {
      "label": "2028 2nd",
@@ -3983,12 +3983,12 @@
      "trend30": 53
     },
     {
-     "label": "2027 3rd (Late)",
+     "label": "2027 3rd (Mid)",
      "season": 2027,
      "round": 3,
      "via": null,
-     "value": 1031,
-     "trend30": -6
+     "value": 1160,
+     "trend30": 5
     },
     {
      "label": "2028 3rd",
@@ -4040,9 +4040,9 @@
     }
    ],
    "off_index": 0,
-   "rank": 7,
+   "rank": 6,
    "since": "2026-12-17",
-   "since_change": -109
+   "since_change": 1053
   },
   "YesChef23": {
    "total": 62745,
@@ -4422,7 +4422,7 @@
     }
    ],
    "off_index": 0,
-   "rank": 6,
+   "rank": 5,
    "since": "2026-12-17",
    "since_change": 179
   },
@@ -6051,9 +6051,9 @@
     "Hades9mm": 50611,
     "Johnny4Skins": 60212,
     "Sarge71": 51778,
-    "C33DeezNutzz": 62986,
+    "C33DeezNutzz": 61824,
     "Painty69": 69010,
-    "CMac91": 61226,
+    "CMac91": 62388,
     "YesChef23": 62745,
     "fumbduckdumbfuck": 56968
    }
