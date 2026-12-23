@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T13:56:26+00:00",
+ "generated_at": "2026-12-23T19:31:35+00:00",
  "season": "2026",
  "volume": 1,
  "season_status": "active",
- "data_pulled_at": "2026-12-23T13:56:20+00:00",
+ "data_pulled_at": "2026-12-23T19:31:30+00:00",
  "ready_for_new_issue": false,
  "warnings": [
   "Week 15 is already covered by Issue 16. Wait for Week 16 to go final (Tuesday after its Monday game) before drafting a new issue."
@@ -560,278 +560,280 @@
  "market_portfolios": {
   "source": "FantasyCalc",
   "as_of": "2026-12-23",
-  "league_avg": 64059,
+  "league_avg": 64212,
   "how_to_read": "Values are FantasyCalc dynasty trade values (superflex, 12 teams, full PPR). move30 = 30-day market move of the players held now (trade-neutral). since_change = change since the snapshot dated `since` (includes trades). sidelined = value on IR/Out/PUP. Status flags: crash, correction, stable, bull.",
   "crash_watch": [],
   "teams": [
    {
     "manager": "Zygon",
     "rank": 1,
-    "total": 84163,
+    "total": 84383,
     "status": "stable",
-    "move30": 2872,
-    "move30_pct": 3.5,
+    "move30": 3092,
+    "move30_pct": 3.8,
     "since": "2026-12-18",
-    "since_change": 2001,
-    "sidelined": 743,
+    "since_change": 2221,
+    "sidelined": 729,
     "sidelined_pct": 0.9,
-    "picks": 27568,
+    "picks": 27594,
     "top_assets": [
-     "Jaxon Smith-Njigba (WR) 10376",
-     "Trey McBride (TE) 6696",
-     "Kenneth Walker III (RB) 6098"
+     "Jaxon Smith-Njigba (WR) 10447",
+     "Trey McBride (TE) 6690",
+     "Kenneth Walker III (RB) 6161"
     ],
     "sidelined_players": [
-     "Chris Brazzell II (IR) 632",
-     "Barion Brown (Out) 111"
+     "Chris Brazzell II (IR) 620",
+     "Barion Brown (Out) 109"
     ]
    },
    {
     "manager": "Darkspaces",
     "rank": 2,
-    "total": 79963,
+    "total": 80136,
     "status": "bull",
-    "move30": 6689,
-    "move30_pct": 9.1,
+    "move30": 6867,
+    "move30_pct": 9.4,
     "since": "2026-12-18",
-    "since_change": 112,
-    "sidelined": 11707,
-    "sidelined_pct": 14.6,
-    "picks": 26543,
+    "since_change": 285,
+    "sidelined": 11753,
+    "sidelined_pct": 14.7,
+    "picks": 26554,
     "top_assets": [
-     "Drake Maye (QB) 6127",
-     "Fernando Mendoza (QB) 4447",
-     "Parker Washington (WR) 4235"
+     "Drake Maye (QB) 6174",
+     "Fernando Mendoza (QB) 4456",
+     "Parker Washington (WR) 4234"
     ],
     "sidelined_players": [
-     "Drake Maye (Out) 6127",
-     "De'Von Achane (IR) 4156",
-     "Terrance Ferguson (IR) 1424"
+     "Drake Maye (Out) 6174",
+     "De'Von Achane (IR) 4160",
+     "Terrance Ferguson (IR) 1419"
     ]
    },
    {
     "manager": "StealingGas",
     "rank": 3,
-    "total": 72747,
+    "total": 72920,
     "status": "stable",
-    "move30": -315,
-    "move30_pct": -0.4,
+    "move30": -141,
+    "move30_pct": -0.2,
     "since": "2026-12-18",
-    "since_change": 601,
-    "sidelined": 14386,
+    "since_change": 774,
+    "sidelined": 14425,
     "sidelined_pct": 19.8,
-    "picks": 11924,
+    "picks": 11935,
     "top_assets": [
-     "Malik Nabers (WR) 6388",
-     "Puka Nacua (WR) 6155",
-     "Trevor Lawrence (QB) 5268"
+     "Malik Nabers (WR) 6374",
+     "Puka Nacua (WR) 6214",
+     "Trevor Lawrence (QB) 5361"
     ],
     "sidelined_players": [
-     "Puka Nacua (IR) 6155",
-     "Jaxson Dart (IR) 3856",
-     "De'Zhaun Stribling (IR) 1734",
-     "Michael Penix Jr. (IR) 1346",
-     "Jayden Higgins (IR) 1295"
+     "Puka Nacua (IR) 6214",
+     "Jaxson Dart (IR) 3863",
+     "De'Zhaun Stribling (IR) 1730",
+     "Michael Penix Jr. (IR) 1321",
+     "Jayden Higgins (IR) 1297"
     ]
    },
    {
     "manager": "Painty69",
     "rank": 4,
-    "total": 68843,
+    "total": 68915,
     "status": "stable",
-    "move30": 548,
-    "move30_pct": 0.8,
+    "move30": 622,
+    "move30_pct": 0.9,
     "since": "2026-12-18",
-    "since_change": 70,
-    "sidelined": 2456,
-    "sidelined_pct": 3.6,
-    "picks": 14552,
+    "since_change": 142,
+    "sidelined": 2429,
+    "sidelined_pct": 3.5,
+    "picks": 14564,
     "top_assets": [
-     "Jahmyr Gibbs (RB) 11065",
-     "Joe Burrow (QB) 7726",
-     "Carnell Tate (WR) 5239"
+     "Jahmyr Gibbs (RB) 11112",
+     "Joe Burrow (QB) 7709",
+     "Carnell Tate (WR) 5224"
     ],
     "sidelined_players": [
-     "Tucker Kraft (IR) 2456"
+     "Tucker Kraft (IR) 2429"
     ]
    },
    {
     "manager": "YesChef23",
     "rank": 5,
-    "total": 63085,
+    "total": 63217,
     "status": "stable",
-    "move30": 936,
-    "move30_pct": 1.5,
+    "move30": 1072,
+    "move30_pct": 1.7,
     "since": "2026-12-18",
-    "since_change": 759,
-    "sidelined": 9493,
-    "sidelined_pct": 15.0,
-    "picks": 18006,
+    "since_change": 891,
+    "sidelined": 9570,
+    "sidelined_pct": 15.1,
+    "picks": 18016,
     "top_assets": [
-     "Caleb Williams (QB) 7884",
-     "Matthew Golden (WR) 5455",
-     "Jeremiyah Love (RB) 4936"
+     "Caleb Williams (QB) 7882",
+     "Matthew Golden (WR) 5471",
+     "Jeremiyah Love (RB) 4963"
     ],
     "sidelined_players": [
-     "Jeremiyah Love (IR) 4936",
-     "Tyler Shough (Out) 2447",
-     "Jadarian Price (IR) 2110"
+     "Jeremiyah Love (IR) 4963",
+     "Tyler Shough (Out) 2474",
+     "Jadarian Price (IR) 2133"
     ]
    },
    {
     "manager": "CMac91",
     "rank": 6,
-    "total": 62381,
+    "total": 62485,
     "status": "stable",
-    "move30": 1954,
-    "move30_pct": 3.2,
+    "move30": 2057,
+    "move30_pct": 3.4,
     "since": "2026-12-18",
-    "since_change": 1242,
-    "sidelined": 2318,
+    "since_change": 1346,
+    "sidelined": 2309,
     "sidelined_pct": 3.7,
-    "picks": 15715,
+    "picks": 15727,
     "top_assets": [
-     "CeeDee Lamb (WR) 7275",
-     "Jordan Love (QB) 5447",
-     "James Cook III (RB) 5263"
+     "CeeDee Lamb (WR) 7256",
+     "Jordan Love (QB) 5466",
+     "James Cook III (RB) 5262"
     ],
     "sidelined_players": [
-     "Alec Pierce (IR) 1652",
-     "Dontayvion Wicks (IR) 666"
+     "Alec Pierce (IR) 1655",
+     "Dontayvion Wicks (IR) 654"
     ]
    },
    {
     "manager": "C33DeezNutzz",
     "rank": 7,
-    "total": 61999,
+    "total": 62123,
     "status": "stable",
-    "move30": 556,
-    "move30_pct": 0.9,
+    "move30": 681,
+    "move30_pct": 1.1,
     "since": "2026-12-18",
-    "since_change": -556,
-    "sidelined": 2472,
-    "sidelined_pct": 4.0,
-    "picks": 14552,
+    "since_change": -432,
+    "sidelined": 5100,
+    "sidelined_pct": 8.2,
+    "picks": 14564,
     "top_assets": [
-     "Josh Allen (QB) 9545",
-     "Christian Watson (WR) 4562",
-     "Chris Olave (WR) 4545"
+     "Josh Allen (QB) 9528",
+     "Christian Watson (WR) 4612",
+     "Chris Olave (WR) 4563"
     ],
     "sidelined_players": [
-     "Joe Milton (Doubtful) 1369",
-     "Jayden Reed (IR) 1103"
+     "Bucky Irving (Doubtful) 2652",
+     "Joe Milton (Doubtful) 1365",
+     "Jayden Reed (IR) 1083"
     ]
    },
    {
     "manager": "Johnny4Skins",
     "rank": 8,
-    "total": 60139,
+    "total": 60275,
     "status": "stable",
-    "move30": -666,
-    "move30_pct": -1.1,
+    "move30": -526,
+    "move30_pct": -0.9,
     "since": "2026-12-18",
-    "since_change": 232,
-    "sidelined": 11730,
+    "since_change": 368,
+    "sidelined": 11764,
     "sidelined_pct": 19.5,
-    "picks": 15715,
+    "picks": 15727,
     "top_assets": [
-     "Ja'Marr Chase (WR) 9196",
-     "Lamar Jackson (QB) 5043",
-     "Chuba Hubbard (RB) 4165"
+     "Ja'Marr Chase (WR) 9212",
+     "Lamar Jackson (QB) 5052",
+     "Chuba Hubbard (RB) 4189"
     ],
     "sidelined_players": [
-     "Lamar Jackson (IR) 5043",
-     "Jalen Hurts (IR) 3009",
-     "A.J. Brown (IR) 1848",
-     "Malik Washington (IR) 989",
-     "Kenny Gainwell (IR) 841"
+     "Lamar Jackson (IR) 5052",
+     "Jalen Hurts (IR) 3033",
+     "A.J. Brown (IR) 1842",
+     "Malik Washington (IR) 1012",
+     "Kenny Gainwell (IR) 825"
     ]
    },
    {
     "manager": "fumbduckdumbfuck",
     "rank": 9,
-    "total": 57219,
+    "total": 57453,
     "status": "bull",
-    "move30": 3050,
-    "move30_pct": 5.6,
+    "move30": 3284,
+    "move30_pct": 6.1,
     "since": "2026-12-18",
-    "since_change": 410,
-    "sidelined": 815,
+    "since_change": 644,
+    "sidelined": 800,
     "sidelined_pct": 1.4,
-    "picks": 15715,
+    "picks": 15727,
     "top_assets": [
-     "Brock Bowers (TE) 7696",
-     "Ashton Jeanty (RB) 5238",
-     "Jonathan Taylor (RB) 4643"
+     "Brock Bowers (TE) 7709",
+     "Ashton Jeanty (RB) 5335",
+     "Jonathan Taylor (RB) 4628"
     ],
     "sidelined_players": [
-     "Chimere Dike (IR) 815"
+     "Chimere Dike (IR) 800"
     ]
    },
    {
     "manager": "Snipe58",
     "rank": 10,
-    "total": 55900,
+    "total": 56026,
     "status": "stable",
-    "move30": 1817,
-    "move30_pct": 3.4,
+    "move30": 1943,
+    "move30_pct": 3.6,
     "since": "2026-12-18",
-    "since_change": 788,
-    "sidelined": 211,
-    "sidelined_pct": 0.4,
-    "picks": 14796,
+    "since_change": 914,
+    "sidelined": 1461,
+    "sidelined_pct": 2.6,
+    "picks": 14804,
     "top_assets": [
-     "Brock Purdy (QB) 7015",
-     "Justin Jefferson (WR) 6418",
-     "Omarion Hampton (RB) 3384"
+     "Brock Purdy (QB) 7013",
+     "Justin Jefferson (WR) 6429",
+     "Omarion Hampton (RB) 3367"
     ],
     "sidelined_players": [
-     "Demond Claiborne (IR) 211"
+     "Jake Ferguson (IR) 1255",
+     "Demond Claiborne (IR) 206"
     ]
    },
    {
     "manager": "Sarge71",
     "rank": 11,
-    "total": 51635,
+    "total": 51737,
     "status": "stable",
-    "move30": 789,
-    "move30_pct": 1.6,
+    "move30": 898,
+    "move30_pct": 1.8,
     "since": "2026-12-18",
-    "since_change": -101,
-    "sidelined": 4144,
+    "since_change": 1,
+    "sidelined": 4136,
     "sidelined_pct": 8.0,
-    "picks": 18006,
+    "picks": 18016,
     "top_assets": [
-     "Bijan Robinson (RB) 9057",
-     "Tetairoa McMillan (WR) 4743",
-     "Sam Darnold (QB) 2419"
+     "Bijan Robinson (RB) 8963",
+     "Tetairoa McMillan (WR) 4766",
+     "Sam Darnold (QB) 2423"
     ],
     "sidelined_players": [
-     "David Montgomery (IR) 1306",
-     "Terry McLaurin (IR) 1253",
-     "Mason Rudolph (Out) 1106",
-     "Tyjae Spears (IR) 479"
+     "David Montgomery (IR) 1308",
+     "Terry McLaurin (IR) 1250",
+     "Mason Rudolph (Out) 1108",
+     "Tyjae Spears (IR) 470"
     ]
    },
    {
     "manager": "Hades9mm",
     "rank": 12,
-    "total": 50633,
+    "total": 50870,
     "status": "bull",
-    "move30": 2712,
-    "move30_pct": 5.7,
+    "move30": 2949,
+    "move30_pct": 6.2,
     "since": "2026-12-18",
-    "since_change": 312,
-    "sidelined": 3727,
-    "sidelined_pct": 7.4,
+    "since_change": 549,
+    "sidelined": 3712,
+    "sidelined_pct": 7.3,
     "picks": 0,
     "top_assets": [
-     "Amon-Ra St. Brown (WR) 6966",
-     "Jayden Daniels (QB) 4959",
-     "Cam Ward (QB) 4413"
+     "Amon-Ra St. Brown (WR) 6947",
+     "Jayden Daniels (QB) 4968",
+     "Cam Ward (QB) 4422"
     ],
     "sidelined_players": [
-     "TreVeyon Henderson (IR) 1975",
+     "TreVeyon Henderson (IR) 1960",
      "Davante Adams (IR) 1752"
     ]
    }
@@ -849,12 +851,50 @@
     "bs": [
      "Jaylen Warren"
     ],
-    "a_sends_value": 2373,
-    "b_sends_value": 2353,
-    "gap_pct": 1,
+    "a_sends_value": 2376,
+    "b_sends_value": 2370,
+    "gap_pct": 0,
     "why": [
      "Johnny4Skins: the deal works on value and timing rather than a lineup hole.",
-     "C33DeezNutzz gains 1,067 in starting lineup value."
+     "C33DeezNutzz gains 1,116 in starting lineup value."
+    ]
+   },
+   {
+    "a": "Zygon",
+    "b": "Johnny4Skins",
+    "as": [
+     "2027 1st-round pick",
+     "Emmett Johnson"
+    ],
+    "bs": [
+     "Chuba Hubbard",
+     "Jalon Daniels"
+    ],
+    "a_sends_value": 4718,
+    "b_sends_value": 4723,
+    "gap_pct": 0,
+    "why": [
+     "Johnny4Skins would start Emmett Johnson, a -2,235 upgrade to their starting lineup.",
+     "Zygon gains 2,048 in starting lineup value."
+    ]
+   },
+   {
+    "a": "Zygon",
+    "b": "Darkspaces",
+    "as": [
+     "2027 1st-round pick",
+     "2028 1st-round pick"
+    ],
+    "bs": [
+     "Nico Collins",
+     "Konata Mumpfield"
+    ],
+    "a_sends_value": 5082,
+    "b_sends_value": 5082,
+    "gap_pct": 0,
+    "why": [
+     "Darkspaces: the deal works on value and timing rather than a lineup hole.",
+     "Zygon gains 1,792 in starting lineup value."
     ]
    },
    {
@@ -867,52 +907,15 @@
      "Pat Freiermuth",
      "Chris Godwin Jr."
     ],
-    "a_sends_value": 1901,
-    "b_sends_value": 1897,
-    "gap_pct": 0,
+    "a_sends_value": 1890,
+    "b_sends_value": 1904,
+    "gap_pct": 1,
     "why": [
      "Sarge71 would start Braelon Allen, a 563 upgrade to their starting lineup.",
      "StealingGas gives up 0 in starting lineup value."
     ]
    },
    {
-    "a": "Zygon",
-    "b": "Darkspaces",
-    "as": [
-     "2027 1st-round pick",
-     "2028 1st-round pick"
-    ],
-    "bs": [
-     "Nico Collins",
-     "Konata Mumpfield"
-    ],
-    "a_sends_value": 5080,
-    "b_sends_value": 5056,
-    "gap_pct": 0,
-    "why": [
-     "Darkspaces: the deal works on value and timing rather than a lineup hole.",
-     "Zygon gains 1,760 in starting lineup value."
-    ]
-   },
-   {
-    "a": "Johnny4Skins",
-    "b": "Sarge71",
-    "as": [
-     "2027 1st-round pick"
-    ],
-    "bs": [
-     "Sam Darnold",
-     "2028 3rd-round pick"
-    ],
-    "a_sends_value": 3425,
-    "b_sends_value": 3424,
-    "gap_pct": 0,
-    "why": [
-     "Sarge71: the deal works on value and timing rather than a lineup hole.",
-     "Johnny4Skins gains 1,924 in starting lineup value."
-    ]
-   },
-   {
     "a": "Painty69",
     "b": "Darkspaces",
     "as": [
@@ -923,66 +926,67 @@
      "Nico Collins",
      "Konata Mumpfield"
     ],
-    "a_sends_value": 5080,
-    "b_sends_value": 5056,
+    "a_sends_value": 5082,
+    "b_sends_value": 5082,
     "gap_pct": 0,
     "why": [
      "Darkspaces: the deal works on value and timing rather than a lineup hole.",
-     "Painty69 gains 1,591 in starting lineup value."
+     "Painty69 gains 1,632 in starting lineup value."
     ]
    },
    {
-    "a": "Zygon",
-    "b": "YesChef23",
-    "as": [
-     "Ollie Gordon II"
-    ],
-    "bs": [
-     "Samaje Perine",
-     "Tyler Higbee"
-    ],
-    "a_sends_value": 1638,
-    "b_sends_value": 1642,
-    "gap_pct": 0,
-    "why": [
-     "YesChef23 would start Ollie Gordon II, a 286 upgrade to their starting lineup.",
-     "Zygon gives up 0 in starting lineup value."
-    ]
-   },
-   {
-    "a": "C33DeezNutzz",
-    "b": "YesChef23",
+    "a": "Painty69",
+    "b": "Sarge71",
     "as": [
      "2028 1st-round pick"
     ],
     "bs": [
-     "Woody Marks",
-     "Samaje Perine"
+     "Jaylen Waddle",
+     "Chris Godwin Jr."
     ],
-    "a_sends_value": 2373,
+    "a_sends_value": 2376,
     "b_sends_value": 2376,
     "gap_pct": 0,
     "why": [
-     "YesChef23: the deal works on value and timing rather than a lineup hole.",
-     "C33DeezNutzz gains 66 in starting lineup value."
+     "Sarge71: the deal works on value and timing rather than a lineup hole.",
+     "Painty69 gives up 0 in starting lineup value."
     ]
    },
    {
-    "a": "Painty69",
+    "a": "StealingGas",
     "b": "Snipe58",
     "as": [
-     "2027 1st-round pick"
+     "2027 1st-round pick (from Hades9mm)"
     ],
     "bs": [
      "Malik Willis",
      "Juwan Johnson"
     ],
-    "a_sends_value": 2707,
-    "b_sends_value": 2687,
+    "a_sends_value": 2706,
+    "b_sends_value": 2700,
+    "gap_pct": 0,
+    "why": [
+     "Snipe58: the deal works on value and timing rather than a lineup hole.",
+     "StealingGas gives up 0 in starting lineup value."
+    ]
+   },
+   {
+    "a": "YesChef23",
+    "b": "Snipe58",
+    "as": [
+     "2027 1st-round pick",
+     "2028 1st-round pick"
+    ],
+    "bs": [
+     "Justin Jefferson",
+     "Juwan Johnson"
+    ],
+    "a_sends_value": 7577,
+    "b_sends_value": 7485,
     "gap_pct": 1,
     "why": [
      "Snipe58: the deal works on value and timing rather than a lineup hole.",
-     "Painty69 gives up 0 in starting lineup value."
+     "YesChef23 gains 5,074 in starting lineup value."
     ]
    }
   ]
