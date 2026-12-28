@@ -46,5 +46,4 @@
 /* Rookie mock draft (market/#rookies) */
 .rkh{margin:1.1rem 0 .3rem;font:italic 800 1.3rem Oswald,sans-serif;text-transform:uppercase;color:#fff}
 .rkn{flex:none;width:2.8rem;color:var(--green);font-variant-numeric:tabular-nums}
-.rkp{width:44%;display:flex;flex-direction:column}.rkp small{color:var(--mute);font-size:.8rem}
-@media(max-width:560px){.citems li.rkr{flex-wrap:wrap}.rkp{width:100%}}
+.rkl{max-height:26rem;overflow:auto;border:1px solid var(--line);border-radius:10px}

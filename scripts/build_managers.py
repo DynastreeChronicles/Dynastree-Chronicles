@@ -542,7 +542,9 @@ def rookie_data():
             if v.get("yoe") == 0:
                 pool[k] = [v["name"], v["pos"], v["value"]]
     return {"year": year, "picks": sorted(picks), "pool": sorted(pool.values(), key=lambda x: -x[2]),
-            "pickvals": [[v["name"], v["value"]] for v in vals if v.get("pos") == "PICK" and v["name"].startswith(str(year))]}
+            "pickvals": [[v["name"], v["value"]] for v in vals if v.get("pos") == "PICK" and v["name"].startswith(str(year)) and not re.search(r"4th| 4\.", v["name"])],
+            "teams": {m: {pos: sum(sorted((a["value"] for a in (t.get("assets") or t.get("top") or []) if a["pos"] == pos), reverse=True)[:n])
+                          for pos, n in (("QB", 2), ("RB", 3), ("WR", 3), ("TE", 1))} for m, t in PORTFOLIO["teams"].items()}}
 
 def market_page():
     """market/index.html: The Market at the top, the trade calculator below it. The top bar links to #market and to #calculator."""
@@ -560,9 +562,9 @@ def market_page():
               '<script type="application/json" id="rookie-data">' + json.dumps(rk, separators=(",", ":")).replace("</", "<\\/") + '</script>'
               if rk else '<div class="calc-soon"><h3>Waiting for data</h3><p>The mock appears once pick ownership is available.</p></div>')
     body = ('<section id="market"><h2 class="sec">The market</h2>' + market_board("../") + '</section>'
+            '<section id="rookies"><h2 class="sec">Rookie values &amp; mock draft</h2>' + rookie + '</section>'
             '<section id="calculator"><h2 class="sec">Trade calculator</h2>' + calc + '</section>'
-            '<section id="finder"><h2 class="sec">Trade finder</h2>' + finder + '</section>'
-            '<section id="rookies"><h2 class="sec">Rookie values &amp; mock draft</h2>' + rookie + '</section>')
+            '<section id="finder"><h2 class="sec">Trade finder</h2>' + finder + '</section>')
     bs.write_page("market/index.html", sh.page("../", "The Market", "The Market &amp; Trade Calculator", body,
                   bs.og_block("The Market | Dynastree Chronicles", "Every roster and pick in the Dynastree dynasty league, valued by FantasyCalc, and a trade calculator.", "market/"),
                   "Every roster and pick in the Dynastree dynasty league, valued by FantasyCalc dynasty trade values, and a trade calculator.",
