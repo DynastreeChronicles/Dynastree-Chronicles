@@ -263,3 +263,7 @@ DYNASTREE CHRONICLES: Documenting your worst takes and archiving your receipts, 
 * **"More" menu.** The issue section bar (Desk, Standings, Wire, Post-Game, Drama, Trade Machine, Pre-Game, Bottom Line, Poll) plus the Highlight Team control was wider than the page column, so a scrollbar appeared. `js/issue.js` (the last block) now keeps the key sections in the bar (`KEEP`: Desk, Wire, Post-Game, Pre-Game, Poll) and moves the rest (Standings, Drama, Trade Machine, Bottom Line) into a "More" dropdown. Nothing is removed. To change which sections stay visible, edit `KEEP` (link text, lower case); with all of them listed there is no More menu.
 * **Scrollbar.** `js/highlight.js` hides the scrollbar on every top bar (`nav .wrap`). The bar still scrolls sideways by touch, trackpad or shift+wheel on small screens.
 
+
+### Rookie values and mock draft (market page)
+
+`/market/#rookies`: `rookie_data()` in `build_managers.py`, `js/rookie.js`, styles at the end of `css/calc.css`. Pick owners come from `portfolio.json`; slots from `standings.json` `draft_pick` (linear, 3 rounds). `data/rookies.json` is a hand-edited name list for the next class (`class` year and `[name, position]`). FantasyCalc values attach by name, and from May of the class year every `yoe` 0 player is added. Mocks are saved per browser only.

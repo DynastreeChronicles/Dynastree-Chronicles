@@ -519,6 +519,31 @@ def calc_data():
     lineup = {k: pos.get(k, 0) for k in ("QB", "RB", "WR", "TE", "FLEX", "SUPER_FLEX")}
     return {"players": players, "picks": picks, "managers": mgrs, "lineup": lineup}
 
+def rookie_data():
+    """Next rookie draft: pick owners (traded picks included), 1.01 = lowest MAXPF, plus the incoming class."""
+    fc = jload("data/market/fantasycalc.json", {}) or {}
+    season = bs.display_season(); year = int(season) + 1
+    slot = {r["manager"]: r.get("draft_pick") for r in (jload(f"data/{season}/standings.json", []) or [])}
+    picks = []
+    for owner, t in (PORTFOLIO.get("teams") or {}).items():
+        for p in t.get("pick_list", []):
+            orig = p.get("via") or owner
+            if p["season"] == year and p["round"] <= 3 and slot.get(orig):
+                picks.append([p["round"], slot[orig], owner, orig if orig != owner else "", p["value"]])
+    if not picks:
+        return None
+    seed = jload("data/rookies.json", {}) or {}
+    names = seed.get("players", []) if seed.get("class") == year else []
+    vals = fc.get("values") or []
+    by = {mk.norm(v["name"]): v for v in vals if v.get("pos") != "PICK"}
+    pool = {mk.norm(n): [n, pos, (by.get(mk.norm(n)) or {}).get("value") or 0] for n, pos in names}
+    if (fc.get("fetched_at") or "") >= f"{year}-05":   # after the NFL draft, yoe 0 means this class
+        for k, v in by.items():
+            if v.get("yoe") == 0:
+                pool[k] = [v["name"], v["pos"], v["value"]]
+    return {"year": year, "picks": sorted(picks), "pool": sorted(pool.values(), key=lambda x: -x[2]),
+            "pickvals": [[v["name"], v["value"]] for v in vals if v.get("pos") == "PICK" and v["name"].startswith(str(year))]}
+
 def market_page():
     """market/index.html: The Market at the top, the trade calculator below it. The top bar links to #market and to #calculator."""
     data = calc_data()
@@ -530,13 +555,18 @@ def market_page():
         calc = '<div class="calc-soon"><h3>Waiting for data</h3><p>The calculator appears after the first FantasyCalc update has run.</p></div>'
     finder = ('<div id="finder-app" class="calc"><noscript><p class="key">The trade finder needs JavaScript.</p></noscript></div>' if data else
               '<div class="calc-soon"><h3>Waiting for data</h3><p>The finder appears after the first FantasyCalc update has run.</p></div>')
+    rk = rookie_data()
+    rookie = ('<div id="rookie-app" class="calc"><noscript><p class="key">The mock draft needs JavaScript.</p></noscript></div>'
+              '<script type="application/json" id="rookie-data">' + json.dumps(rk, separators=(",", ":")).replace("</", "<\\/") + '</script>'
+              if rk else '<div class="calc-soon"><h3>Waiting for data</h3><p>The mock appears once pick ownership is available.</p></div>')
     body = ('<section id="market"><h2 class="sec">The market</h2>' + market_board("../") + '</section>'
             '<section id="calculator"><h2 class="sec">Trade calculator</h2>' + calc + '</section>'
-            '<section id="finder"><h2 class="sec">Trade finder</h2>' + finder + '</section>')
+            '<section id="finder"><h2 class="sec">Trade finder</h2>' + finder + '</section>'
+            '<section id="rookies"><h2 class="sec">Rookie values &amp; mock draft</h2>' + rookie + '</section>')
     bs.write_page("market/index.html", sh.page("../", "The Market", "The Market &amp; Trade Calculator", body,
                   bs.og_block("The Market | Dynastree Chronicles", "Every roster and pick in the Dynastree dynasty league, valued by FantasyCalc, and a trade calculator.", "market/"),
                   "Every roster and pick in the Dynastree dynasty league, valued by FantasyCalc dynasty trade values, and a trade calculator.",
-                  css=("calc",), scripts=("calc", "finder") if data else ()))
+                  css=("calc",), scripts=(("calc", "finder") if data else ()) + (("rookie",) if rk else ())))
 
 def hub(rows, quotes, moves, active, alumni):
     """rows: the display season's standings. alumni: [(manager, last season)] for people with no row in it."""

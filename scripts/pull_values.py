@@ -48,7 +48,7 @@ def fetch_index():
     for it in raw:
         p = it.get("player") or {}
         rows.append({
-            "name": p.get("name"), "pos": p.get("position"), "team": p.get("maybeTeam"), "age": p.get("maybeAge"),
+            "name": p.get("name"), "pos": p.get("position"), "team": p.get("maybeTeam"), "age": p.get("maybeAge"), "yoe": p.get("maybeYoe"),
             "sleeper_id": p.get("sleeperId"), "value": it.get("value") or 0, "rank": it.get("overallRank"),
             "pos_rank": it.get("positionRank"), "trend30": it.get("trend30Day") or 0,
         })

@@ -42,3 +42,9 @@
 .fcols ul{list-style:none;margin:.3rem 0 0;padding:0}.fcols li{display:flex;gap:.6rem;padding:.4rem 0;border-bottom:1px solid var(--line)}.fcols p{margin:.4rem 0 0;text-align:right;font:700 1.15rem Oswald,sans-serif;color:var(--green);font-variant-numeric:tabular-nums}
 .fwhy{margin:.9rem 0 0;padding-left:1.1rem;color:var(--cream,#f5efe0)}.fwhy li{margin:.3rem 0}.fwhy b{color:var(--green)}.fact{margin:.9rem 0 0}
 @media(max-width:760px){.fcols{grid-template-columns:1fr}.fopt .cvm{margin-left:0}}
+
+/* Rookie mock draft (market/#rookies) */
+.rkh{margin:1.1rem 0 .3rem;font:italic 800 1.3rem Oswald,sans-serif;text-transform:uppercase;color:#fff}
+.rkn{flex:none;width:2.8rem;color:var(--green);font-variant-numeric:tabular-nums}
+.rkp{width:44%;display:flex;flex-direction:column}.rkp small{color:var(--mute);font-size:.8rem}
+@media(max-width:560px){.citems li.rkr{flex-wrap:wrap}.rkp{width:100%}}
