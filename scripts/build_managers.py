@@ -542,7 +542,6 @@ def rookie_data():
             if v.get("yoe") == 0:
                 pool[k] = [v["name"], v["pos"], v["value"]]
     return {"year": year, "picks": sorted(picks), "pool": sorted(pool.values(), key=lambda x: -x[2]),
-            "pickvals": [[v["name"], v["value"]] for v in vals if v.get("pos") == "PICK" and v["name"].startswith(str(year)) and not re.search(r"4th| 4\.", v["name"])],
             "teams": {m: {pos: sum(sorted((a["value"] for a in (t.get("assets") or t.get("top") or []) if a["pos"] == pos), reverse=True)[:n])
                           for pos, n in (("QB", 2), ("RB", 3), ("WR", 3), ("TE", 1))} for m, t in PORTFOLIO["teams"].items()}}
 

@@ -30,8 +30,9 @@ function auto(){
   take(a.reduce((b,x)=>score(t,x)>score(t,b)?x:b));
  }
 }
-root.innerHTML='<details class="cown"><summary>'+D.year+' pick values (FantasyCalc)</summary><ul class="citems">'
- +D.pickvals.map(p=>'<li><span class="cn"><b>'+E(p[0])+'</b></span>'+val(p[1])+'</li>').join('')+'</ul></details>'
+root.innerHTML='<details class="cown"><summary>'+D.year+' draft order and pick values</summary>'
+ +[1,2,3].map(r=>'<h3 class="rkh">Round '+r+'</h3><ul class="citems">'+D.picks.filter(p=>p[0]===r).map(p=>
+   row(id(p),p[2],p[3]?'via '+p[3]:'Own pick',val(p[4]))).join('')+'</ul>').join('')+'</details>'
  +'<h3 class="rkh">'+D.year+' incoming rookies</h3>'
  +(P.some(x=>x.v)?'':'<p class="key">FantasyCalc has not valued these players yet, so this is a starter ranking.</p>')
  +'<ul class="citems rkl">'+P.map(x=>row(x.rank,x.n,x.p,val(x.v))).join('')+'</ul>'

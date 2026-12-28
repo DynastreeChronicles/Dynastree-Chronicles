@@ -13,6 +13,7 @@ RESEARCH = [("market/", "The Market", "Portfolio values &amp; trends"),
 # The Research dropdown has its own list so Rules and Scoring keep separate links into the one /rules/ page
 # (#rules and #scoring). The home page shows the 4 tiles in RESEARCH above.
 RESEARCH_MENU = [("market/", "The Market", "Portfolio values &amp; trends"),
+                 ("market/#rookies", "Rookie Values", "Draft order &amp; mock draft"),
                  ("market/#calculator", "Trade Calculator", "Test a deal before you send it"),
                  ("market/#finder", "Trade Finder", "Find deals for your surplus"),
                  ("rules/#rules", "Rules", "League settings"),
