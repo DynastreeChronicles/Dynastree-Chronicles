@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "final": false,
+  "final": true,
   "teams": [
     {
       "roster_id": 1,
@@ -29,17 +29,17 @@
     {
       "roster_id": 2,
       "manager": "Snipe58",
-      "points": 51.68,
-      "maxpf": 69.86,
-      "roster_points": 86.1,
+      "points": 67.68,
+      "maxpf": 80.36,
+      "roster_points": 102.1,
       "bench_points": 34.42,
-      "optimal": 69.86,
-      "left_on_bench": 18.18,
-      "efficiency": 74.0,
+      "optimal": 80.36,
+      "left_on_bench": 12.68,
+      "efficiency": 84.2,
       "mvp": {
-        "name": "Justin Jefferson",
+        "name": "Jameson Williams",
         "pos": "WR",
-        "pts": 11.9
+        "pts": 16.0
       },
       "best_bench": {
         "name": "Germie Bernard",
@@ -53,13 +53,13 @@
     {
       "roster_id": 3,
       "manager": "StealingGas",
-      "points": 128.72,
+      "points": 135.32,
       "maxpf": 165.66,
-      "roster_points": 186.26,
+      "roster_points": 192.86,
       "bench_points": 57.54,
       "optimal": 165.66,
-      "left_on_bench": 36.94,
-      "efficiency": 77.7,
+      "left_on_bench": 30.34,
+      "efficiency": 81.7,
       "mvp": {
         "name": "Garrett Wilson",
         "pos": "WR",
@@ -71,7 +71,7 @@
         "pts": 21.3
       },
       "opponent": "Johnny4Skins",
-      "opponent_points": 77.8,
+      "opponent_points": 100.4,
       "result": "W"
     },
     {
@@ -101,17 +101,17 @@
     {
       "roster_id": 5,
       "manager": "Hades9mm",
-      "points": 51.7,
-      "maxpf": 101.8,
-      "roster_points": 117.4,
-      "bench_points": 65.7,
-      "optimal": 101.8,
-      "left_on_bench": 50.1,
-      "efficiency": 50.8,
+      "points": 80.1,
+      "maxpf": 112.5,
+      "roster_points": 150.1,
+      "bench_points": 70.0,
+      "optimal": 112.5,
+      "left_on_bench": 32.4,
+      "efficiency": 71.2,
       "mvp": {
-        "name": "Harold Fannin Jr.",
-        "pos": "TE",
-        "pts": 10.9
+        "name": "Amon-Ra St. Brown",
+        "pos": "WR",
+        "pts": 15.4
       },
       "best_bench": {
         "name": "Justice Hill",
@@ -125,17 +125,17 @@
     {
       "roster_id": 6,
       "manager": "Johnny4Skins",
-      "points": 77.8,
-      "maxpf": 91.9,
-      "roster_points": 91.9,
+      "points": 100.4,
+      "maxpf": 114.5,
+      "roster_points": 114.5,
       "bench_points": 14.1,
-      "optimal": 91.9,
+      "optimal": 114.5,
       "left_on_bench": 14.1,
-      "efficiency": 84.7,
+      "efficiency": 87.7,
       "mvp": {
-        "name": "Tyler Warren",
+        "name": "Isaiah Likely",
         "pos": "TE",
-        "pts": 21.3
+        "pts": 22.6
       },
       "best_bench": {
         "name": "Kyren Williams",
@@ -143,7 +143,7 @@
         "pts": 10.6
       },
       "opponent": "StealingGas",
-      "opponent_points": 128.72,
+      "opponent_points": 135.32,
       "result": "L"
     },
     {
@@ -198,36 +198,36 @@
       "roster_id": 9,
       "manager": "Painty69",
       "points": 70.24,
-      "maxpf": 111.52,
-      "roster_points": 132.28,
-      "bench_points": 62.04,
-      "optimal": 111.52,
-      "left_on_bench": 41.28,
-      "efficiency": 63.0,
+      "maxpf": 131.12,
+      "roster_points": 156.68,
+      "bench_points": 86.44,
+      "optimal": 131.12,
+      "left_on_bench": 60.88,
+      "efficiency": 53.6,
       "mvp": {
         "name": "Denzel Boston",
         "pos": "WR",
         "pts": 18.9
       },
       "best_bench": {
-        "name": "Joe Burrow",
-        "pos": "QB",
-        "pts": 21.48
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "pts": 24.4
       },
       "opponent": "Snipe58",
-      "opponent_points": 51.68,
+      "opponent_points": 67.68,
       "result": "W"
     },
     {
       "roster_id": 10,
       "manager": "CMac91",
-      "points": 106.72,
-      "maxpf": 142.54,
-      "roster_points": 173.72,
-      "bench_points": 67.0,
-      "optimal": 142.54,
-      "left_on_bench": 35.82,
-      "efficiency": 74.9,
+      "points": 112.22,
+      "maxpf": 143.44,
+      "roster_points": 181.12,
+      "bench_points": 68.9,
+      "optimal": 143.44,
+      "left_on_bench": 31.22,
+      "efficiency": 78.2,
       "mvp": {
         "name": "Pat Bryant",
         "pos": "WR",
@@ -239,19 +239,19 @@
         "pts": 18.6
       },
       "opponent": "YesChef23",
-      "opponent_points": 123.5,
+      "opponent_points": 135.28,
       "result": "L"
     },
     {
       "roster_id": 11,
       "manager": "YesChef23",
-      "points": 123.5,
-      "maxpf": 155.9,
-      "roster_points": 167.7,
-      "bench_points": 44.2,
-      "optimal": 155.9,
-      "left_on_bench": 32.4,
-      "efficiency": 79.2,
+      "points": 135.28,
+      "maxpf": 167.28,
+      "roster_points": 190.48,
+      "bench_points": 55.2,
+      "optimal": 167.28,
+      "left_on_bench": 32.0,
+      "efficiency": 80.9,
       "mvp": {
         "name": "Samaje Perine",
         "pos": "RB",
@@ -263,7 +263,7 @@
         "pts": 21.2
       },
       "opponent": "CMac91",
-      "opponent_points": 106.72,
+      "opponent_points": 112.22,
       "result": "W"
     },
     {
@@ -287,7 +287,7 @@
         "pts": 7.4
       },
       "opponent": "Hades9mm",
-      "opponent_points": 51.7,
+      "opponent_points": 80.1,
       "result": "W"
     }
   ]
