@@ -1,15 +1,18 @@
 {
- "generated_at": "2026-12-30T16:00:12+00:00",
+ "generated_at": "2026-12-30T16:16:53+00:00",
  "season": "2026",
  "volume": 1,
  "season_status": "active",
- "data_pulled_at": "2026-12-30T16:00:06+00:00",
- "ready_for_new_issue": true,
- "warnings": [],
+ "data_pulled_at": "2026-12-30T16:16:47+00:00",
+ "ready_for_new_issue": false,
+ "warnings": [
+  "Week 16 is already covered by Issue 17. Wait for Week 17 to go final (Tuesday after its Monday game) before drafting a new issue."
+ ],
  "next_issue": {
-  "no": 17,
-  "wire_week": 16,
-  "pre_week": 17
+  "no": 18,
+  "wire_week": 17,
+  "pre_week": 18,
+  "blocked_until": "Week 17 is final"
  },
  "season_end": {
   "decided": false
@@ -17,17 +20,17 @@
  "predictions_to_rule": [
   {
    "year": 2026,
-   "issue": 16,
+   "issue": 17,
    "i": 0,
-   "prediction": "Zygon beats C33DeezNutzz by double digits in Week 16",
-   "context": "The desk projects 151 to 133. Deadline: Week 16 final."
+   "prediction": "Zygon beats fumbduckdumbfuck and finishes 16-1",
+   "context": "Deadline: Week 17 final."
   },
   {
    "year": 2026,
-   "issue": 16,
+   "issue": 17,
    "i": 1,
-   "prediction": "fumbduckdumbfuck finishes within 10 points of Hades9mm or beats him in Week 16",
-   "context": "The desk projects an 11-point gap and thinks it will be tighter. Deadline: Week 16 final."
+   "prediction": "Hades9mm vs C33DeezNutzz is decided by fewer than 20 points",
+   "context": "Deadline: Week 17 final."
   }
  ],
  "final_weeks": [
@@ -50,22 +53,22 @@
  ],
  "in_progress_weeks": [],
  "latest_published_issue": {
-  "no": 16,
+  "no": 17,
   "year": 2026,
-  "title": "StealingGas Finally Scores 140 and Loses by 1.7",
-  "weeks": "Week 15 post-game and Week 16 pre-game",
+  "title": "Hades9mm Gets Run Over; Zygon vs fumbduckdumbfuck for the Title",
+  "weeks": "Week 16 post-game and Week 17 championship pre-game",
   "web": true,
   "month": "December 2026",
-  "dek": "Round one is over. fumbduckdumbfuck follows a 55.4 with a week-high 141.84 and knocks out StealingGas. Zygon, Hades9mm and C33DeezNutzz join him in the semifinals, all six losers had a winning lineup available, and Sarge71 locks up the 1.01.",
-  "banner": "Final four set: StealingGas scores 140 and still goes down",
+  "dek": "fumbduckdumbfuck wins his semifinal by 65.08, Zygon moves to 15-1, and one game is left to decide Volume 1.",
+  "banner": "The final is set: Zygon vs fumbduckdumbfuck",
   "ticker": [
-   "StealingGas scores 140.14 and loses to fumbduckdumbfuck by 1.7",
-   "Semifinals: Zygon vs C33DeezNutzz, Hades9mm vs fumbduckdumbfuck",
-   "All six Week 15 losers had a lineup that would have won",
-   "Rookie order final: Sarge71 1.01 by 23.02 over Darkspaces"
+   "fumbduckdumbfuck flattens Hades9mm 145.18 to 80.1",
+   "Zygon beats C33DeezNutzz and moves to 15-1",
+   "StealingGas wins, wishes everyone bad luck",
+   "Two issues left in Volume 1"
   ],
-  "wire_week": 15,
-  "standings_week": 15
+  "wire_week": 16,
+  "standings_week": 16
  },
  "week_summary": {
   "week": 16,
@@ -1109,11 +1112,11 @@
  },
  "bios": {
   "Darkspaces": {
-   "tagline": "103.66, Mendoza's 28.96, and Shit Bowl bragging rights.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "110.04, Estime's 23.7, and a winning exit.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The injury report. Maye is Out, Achane and Ferguson are on IR.",
-    "The desk is watching": "Sarge71 in Week 16, $0 of FAAB, and the 1.02 at 1862.7."
+    "Nemesis": "The injury report.",
+    "The desk is watching": "Volume 2 and $0 of FAAB."
    },
    "season": "2026",
    "headline": null,
@@ -1121,11 +1124,11 @@
    "takes": null
   },
   "Snipe58": {
-   "tagline": "111.98, Purdy's 23.58, and a 2.86 loss.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "67.68 and a 2.56 loss.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "Close calls. His best lineup had 26.5 more, and he lost by 2.86.",
-    "The desk is watching": "Painty69 in Week 16 and the 1.03 at 1923.56."
+    "Nemesis": "His own bench, which held the win.",
+    "The desk is watching": "The offseason."
    },
    "season": "2026",
    "headline": null,
@@ -1133,11 +1136,11 @@
    "takes": null
   },
   "StealingGas": {
-   "tagline": "140.14, the number at last, and a 1.7 loss.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "135.32, Wilson's 25.6, still sulking.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "fumbduckdumbfuck and 1.7 points.",
-    "The desk is watching": "Johnny4Skins in Week 16, and Nacua and Dart on IR."
+    "Nemesis": "The entire league, by his own account.",
+    "The desk is watching": "YesChef23 in Week 17."
    },
    "season": "2026",
    "headline": null,
@@ -1145,11 +1148,11 @@
    "takes": null
   },
   "Zygon": {
-   "tagline": "139.34, DJ Moore's 29.3, and 14-1.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "159.4, 15-1, and the final.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "Anyone with one huge week. There are two games left to lose.",
-    "The desk is watching": "C33DeezNutzz in the Week 16 semifinal."
+    "Nemesis": "fumbduckdumbfuck, the last one standing.",
+    "The desk is watching": "The championship game."
    },
    "season": "2026",
    "headline": null,
@@ -1157,11 +1160,11 @@
    "takes": null
   },
   "Hades9mm": {
-   "tagline": "118.5, Higgins's 21.6, and a semifinal.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "80.1 and rubbed raw.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The IR slots holding Henderson and Adams.",
-    "The desk is watching": "fumbduckdumbfuck in Week 16, with no picks and everything on now."
+    "Nemesis": "Ashton Jeanty's 25.7.",
+    "The desk is watching": "C33DeezNutzz in the third-place game."
    },
    "season": "2026",
    "headline": null,
@@ -1169,11 +1172,11 @@
    "takes": null
   },
   "Johnny4Skins": {
-   "tagline": "107.1, Chase's 27.1, and out of the title race.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "100.4, Likely's 22.6.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The injured list, 19.5% of his market value.",
-    "The desk is watching": "StealingGas in Week 16 and the 1.05."
+    "Nemesis": "The IR list.",
+    "The desk is watching": "CMac91 in Week 17."
    },
    "season": "2026",
    "headline": null,
@@ -1181,11 +1184,11 @@
    "takes": null
   },
   "Sarge71": {
-   "tagline": "114.84, McMillan's 34.1, and the 1.01.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "78.82 and 3-13.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The record. 3-12 with the lowest MAXPF at 1839.68.",
-    "The desk is watching": "Darkspaces in Week 16, holding the top pick."
+    "Nemesis": "The record.",
+    "The desk is watching": "The rookie draft."
    },
    "season": "2026",
    "headline": null,
@@ -1193,11 +1196,11 @@
    "takes": null
   },
   "C33DeezNutzz": {
-   "tagline": "135.48, Allen's 33.54, and a semifinal.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "138.82, third-best score, still out.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "Zygon, 14-1 and next.",
-    "The desk is watching": "The Week 16 semifinal, with $500 of FAAB."
+    "Nemesis": "Zygon.",
+    "The desk is watching": "Hades9mm in the third-place game."
    },
    "season": "2026",
    "headline": null,
@@ -1205,11 +1208,11 @@
    "takes": null
   },
   "Painty69": {
-   "tagline": "99.88, McCaffrey's 28.2, and 3-12.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "70.24 and somehow a win.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The lineup screen. 73.58 more points were available.",
-    "The desk is watching": "Snipe58 in Week 16 and the 1.11."
+    "Nemesis": "The lineup screen.",
+    "The desk is watching": "The offseason."
    },
    "season": "2026",
    "headline": null,
@@ -1217,11 +1220,11 @@
    "takes": null
   },
   "CMac91": {
-   "tagline": "115.54, Bryce Young's 30.5, and out of the title race.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "112.22 with 143.44 available.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "C33DeezNutzz, two weeks running.",
-    "The desk is watching": "YesChef23 in Week 16 and the 1.08."
+    "Nemesis": "His bench.",
+    "The desk is watching": "Johnny4Skins in Week 17."
    },
    "season": "2026",
    "headline": null,
@@ -1229,11 +1232,11 @@
    "takes": null
   },
   "YesChef23": {
-   "tagline": "109.76, Caleb Williams's 32.54, and out of the title race.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "135.28, Perine's 31.6.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "The 30.3 points that would have beaten Zygon.",
-    "The desk is watching": "CMac91 in Week 16 and the 1.04."
+    "Nemesis": "The sulking man next door.",
+    "The desk is watching": "StealingGas in Week 17."
    },
    "season": "2026",
    "headline": null,
@@ -1241,11 +1244,11 @@
    "takes": null
   },
   "fumbduckdumbfuck": {
-   "tagline": "141.84, Prescott's 28.04, and a semifinal.",
-   "asof": "Issue 16, through Week 15",
+   "tagline": "145.18 and playing for the title.",
+   "asof": "Issue 17, through Week 16",
    "file": {
-    "Nemesis": "His own variance: 55.4 one week, 141.84 the next.",
-    "The desk is watching": "Hades9mm in the Week 16 Match of the Week."
+    "Nemesis": "The 55.4 version of himself.",
+    "The desk is watching": "Zygon in the championship."
    },
    "season": "2026",
    "headline": null,
@@ -1256,160 +1259,130 @@
  "bios_note": "Write data/bios/weekly/<handle>.json (see the issue guide, 6b-weekly). Paragraph 1 of each story is kept from the stable bio; the weekly file replaces everything after it.",
  "previous_issue_json": {
   "desk": [
-   "StealingGas finally got his 140. He scored 140.14, hit the number the desk and his own laboratory had been chasing, and lost to fumbduckdumbfuck by 1.7. His best lineup was worth 164.6. Somewhere a therapist just bought a boat.",
-   "He was not alone in doing this to himself. All six teams that lost in Week 15 had a lineup on the roster that would have won. The winners bracket is down to four: Zygon plays C33DeezNutzz and Hades9mm plays fumbduckdumbfuck, with the two survivors meeting for the title in Week 17.",
-   "The rookie order is also final, this time for real. The desk called it after Week 14, but Week 15 counts too. MAXPF is what your best possible lineup would have scored each week, added up, and the lowest total picks first. Sarge71 keeps the 1.01 at 1839.68, only 23.02 ahead of Darkspaces in the race to be worst."
+   "The title game is Zygon against fumbduckdumbfuck. One is 15-1. The other posted 55.4 three weeks ago and still has his own username.",
+   "fumbduckdumbfuck did not edge his semifinal. He beat Hades9mm 145.18 to 80.1 and left 2.1 points on the bench. Hades9mm described the experience himself, further down, with no lubrication and no filter.",
+   "Zygon took the other side 159.4 to 138.82. C33DeezNutzz put up the third-highest score of the week and got sent to the third-place game for it."
   ],
-  "pull": "StealingGas finally scored 140, and it lost by 1.7.",
+  "pull": "145.18 to 80.1. That was not a semifinal, it was a welfare check.",
   "hero": {
    "manager": "fumbduckdumbfuck",
-   "text": "141.84, the top score of the week, one week after posting 55.4. Dak Prescott led him with 28.04, and the 6 seed is in the semifinals.",
-   "desk": "From worst score in the league to best in seven days. Nobody investigate this."
+   "text": "145.18, a 65.08-point win and a ticket to the final. Ashton Jeanty led with 25.7, and only 2.1 points stayed on the bench.",
+   "desk": "He picked the right lineup. Scientists are being notified."
   },
   "zero": {
-   "manager": "Painty69",
-   "text": "99.88, the low score of the week, in a 3.78 loss to Darkspaces. Christian McCaffrey gave him 28.2, and his best lineup was 73.58 points higher than the one he started.",
-   "desk": "He had 173.46 available and needed 103.67. That is not bad luck, that is self-harm with a drag-and-drop interface."
+   "manager": "Snipe58",
+   "text": "67.68, the low score of the week, in a 2.56 loss to Painty69. His best lineup would have scored 80.36 and won.",
+   "desk": "Losing a game where 71 points wins is like drowning in a birdbath."
   },
   "quote": {
-   "text": "I never deserved to be in contention but the league left some open roads straight there.  Too bad injuries get the best of me when it matters.",
-   "by": "StealingGas",
-   "desk": "A eulogy delivered by the deceased. Nacua and Dart are on IR, and 19.8% of his market value is sidelined."
+   "text": "I've never been fucked so raw in my life . . . the promise land was so close I could taste it",
+   "by": "Hades9mm",
+   "desk": "Final score 80.1. That is not tasting the promised land. That is being hit by the bus to it."
   },
   "poll": {
-   "id": "issue-16",
-   "q": "Who wins Hades9mm vs fumbduckdumbfuck in Week 16?",
+   "id": "issue-17",
+   "q": "Who wins the championship, Zygon vs fumbduckdumbfuck?",
    "opts": [
-    "Hades9mm by double digits",
-    "Hades9mm in a squeaker",
+    "Zygon by double digits",
+    "Zygon in a squeaker",
     "fumbduckdumbfuck in a squeaker",
     "fumbduckdumbfuck by double digits"
    ],
-   "desk": "The desk leans Hades9mm. The desk also leaned Johnny4Skins, so weigh accordingly."
+   "desk": "Vote wisely. Your last effort was a mass casualty event."
   },
   "bold": [
    [
-    "Zygon beats C33DeezNutzz by double digits in Week 16",
-    "The desk projects 151 to 133. Deadline: Week 16 final."
+    "Zygon beats fumbduckdumbfuck and finishes 16-1",
+    "Deadline: Week 17 final."
    ],
    [
-    "fumbduckdumbfuck finishes within 10 points of Hades9mm or beats him in Week 16",
-    "The desk projects an 11-point gap and thinks it will be tighter. Deadline: Week 16 final."
+    "Hades9mm vs C33DeezNutzz is decided by fewer than 20 points",
+    "Deadline: Week 17 final."
    ]
   ],
   "receipts": [
    {
-    "who": "Darkspaces",
-    "text": "@Painty69 is win now and losing to me in the shit bowl bracket. that's crazy work",
-    "context": "Week 15 chat",
-    "date": "Week 15",
-    "tags": [
-     "rivalry",
-     "commissioner"
-    ],
-    "status": "aged_well",
-    "note": "Darkspaces won 103.66 to 99.88."
-   },
-   {
-    "who": "Darkspaces",
-    "text": "you have a crazy foundation for coming years though. getting dart and the WR core you have will be juicy",
-    "context": "Week 15 chat, to StealingGas",
-    "date": "Week 15",
-    "tags": [
-     "dynasty"
-    ],
-    "status": "pending",
-    "note": "Check back in 2027."
-   },
-   {
     "who": "Hades9mm",
-    "text": "i can only pray every acl magically heals in two day for my guys",
-    "context": "Week 14 chat, as the 2 seed",
-    "date": "Week 14",
+    "text": "my only hope is some how goff and brown connect for 47 points each",
+    "context": "Week 16 chat",
+    "date": "Week 16",
     "tags": [
-     "injuries",
      "playoffs"
     ],
     "status": "aged_badly",
-    "note": "Henderson and Adams are still on IR. He advanced anyway."
+    "note": "He scored 80.1 as a team."
+   },
+   {
+    "who": "Darkspaces",
+    "text": "wonder if he'll retire or if he has any juice left.",
+    "context": "Week 16 chat, on Derek Henry",
+    "date": "Week 16",
+    "tags": [
+     "dynasty"
+    ],
+    "status": "pending"
    }
   ],
   "hits": [
    [
-    "@Darkspaces AI still be taunting me after the deadline",
-    "Zygon"
-   ],
-   [
-    "hit me up after the draft",
-    "Darkspaces"
-   ],
-   [
-    "(Austin Powers GIF) I also like to live dangerously",
+    "I've never been fucked so raw in my life . . . the promise land was so close I could taste it",
     "Hades9mm"
    ],
    [
-    "the chiefs are not a good team and mahomes and this offense are completely broken. even with the refs spoon feeding us this game we got our ass kicked. at this point I hope we don't make the playoffs so andy feels the heat a bit more. time for some change and to see what the next stage of mahomes career is going to look like without Andy and Kelce.",
+    "reminds me of the colts trading off their entire future last year for a washed CB and then realizing they're actually in a rebuild instead of competing",
     "Darkspaces"
    ],
    [
-    "what is there draft picks looking like?",
+    "Derek Henry is the washed one 0.40 is crazy to me and then some how san Francisco getting their ass kick to Kansas\nlol my only hope is some how goff and brown connect for 47 points each",
     "Hades9mm"
    ],
    [
-    "probably like yours in dynasty / @Painty69 is win now and losing to me in the shit bowl bracket. that's crazy work",
+    "yeah Henry went to shit once Lamar went down. I have him in another league. wonder if he'll retire or if he has any juice left.",
     "Darkspaces"
    ],
    [
-    "I never deserved to be in contention but the league left some open roads straight there.  Too bad injuries get the best of me when it matters.",
-    "StealingGas"
-   ],
-   [
-    "yeah you had some bad luck. you have a crazy foundation for coming years though. getting dart and the WR core you have will be juicy",
-    "Darkspaces"
-   ],
-   [
-    "Mahomes highlights from last night: https://x.com/memerunnergpt/status/2135360636343464341?a=DOXqyIY8Bw8RJp682H0&s=46",
-    "StealingGas"
-   ],
-   [
-    "wtf lmao. AI is getting so insane",
-    "Darkspaces"
-   ],
-   [
-    "As far as I understand, there was no AI use.",
-    "StealingGas"
-   ],
-   [
-    "sad but true",
-    "Darkspaces"
-   ],
-   [
-    "reminds me of Prescott",
+    "i didn't watch the game but he's already hit 10yrs in the league I feel like this year was gonna be the year for them to win him a ring the retire but I have a feeling this is probably it\na rb with his run style can only take so much and with 17 carries for 24 yards it's hard for me to believe that it's the rest of the teams fault but with lamar out he lost that duel threat that would keep the heat off him",
     "Hades9mm"
+   ],
+   [
+    "he looked good before Lamar went down but yeah. hes getting old for a RB. the wall is gonna hit harder than  crack in the 80's",
+    "Darkspaces"
+   ],
+   [
+    "@Zygon and @fumbduckdumbfuck good luck in the chip this weekend!",
+    "Darkspaces"
+   ],
+   [
+    "yes good luck @fumbduckdumbfuck good game this week",
+    "Hades9mm"
+   ],
+   [
+    "I actually hope you all have bad luck.  I'm still sulking.",
+    "StealingGas"
    ]
   ],
   "closer": {
    "label": "The desk's last word",
-   "h": "Merry Christmas, Check Your Flex",
-   "text": "Santa knows who has been naughty. He also knows who started the wrong receiver. Semifinals are this week, and the desk wishes every ACL in this league a silent, uneventful holiday."
+   "h": "Happy New Year, Set Your Lineup",
+   "text": "One game decides it. Whoever loses gets to think about it until September."
   },
   "motw": {
-   "a": "Hades9mm",
+   "a": "Zygon",
    "b": "fumbduckdumbfuck",
-   "desk": "The 2 seed with no picks against the most unstable element known to science.",
-   "verdict": "The desk leans Hades9mm 134 to 123. He has no future picks to protect, which makes this the future."
+   "desk": "The final: a machine against a slot machine.",
+   "verdict": "The desk takes Zygon, 151 to 124. Anything else and the group chat burns."
   },
   "drama_sample": {
-   "h": "The 140 Curse",
-   "heat": 100,
-   "p": "StealingGas scored 140.14 and lost to fumbduckdumbfuck's 141.84. The desk's bold call on his 140 cashed, which is the only thing of his that did.",
-   "desk": "Be specific with your wishes. Next time ask for 140 and a win."
+   "h": "Raw",
+   "heat": 105,
+   "p": "Hades9mm went in as the 2 seed with no picks and everything on now. Now is over.",
+   "desk": "No picks, no ring, no aftercare."
   },
   "trade_titles": [
-   "The Taunting Continues",
-   "Warren Peace",
-   "Spare Parts",
-   "The Jefferson Ransom"
+   "Raw Materials",
+   "Grief Shopping",
+   "Mortgage the Children",
+   "Jefferson Ransom, Part Two"
   ],
   "trimmed": "Cut to continuity fields. Use issue_template for the schema."
  },
