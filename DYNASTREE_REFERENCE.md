@@ -7,7 +7,7 @@
 |Section|Lives in|
 |-|-|
 |1, 4, 5, 6, 6b-weekly, 9, 10, 11, 14|`DYNASTREE_ISSUE_GUIDE.md` (stable; read every issue)|
-|7, 8, 12, 13|`DYNASTREE_STATE.md` (changes every issue; returned every issue)|
+|7, 8, 12, 13|`DYNASTREE_STATE.md` (changes every issue; not written weekly (season start and end only))|
 |2, 3, 3b, 6b, 6c, 6d, 6e, 6f, 14b, 15, 16|`DYNASTREE_REFERENCE.md` (site, scripts, pages; read only when changing them)|
 
 ---
@@ -49,7 +49,7 @@ So: **upload the issue files, wait about a minute, and the site is rebuilt, incl
 ### What is automatic and what is not
 
 * **Fully automatic, every Action run:** standings, records, MAXPF, every manager page, the FantasyCalc value index and every manager's portfolio (with its crash flag), the Hall of Fame (records, careers, issue index, awards once a season is closed), the Ledger (every pick and trade, pick grades at 12/24/36 months), the Receipts archive, the champion and runner-up when Sleeper's bracket decides them, closing a season once the review issue is out, drafts (new draft dates and, for a new draft, its picks), and `brief.json`.
-* **Comes with each issue (the one Claude bundle):** `issue-NN.json` (with `rulings` and `receipts`), the `issues.json` entry, the 12 weekly bios.
+* **Comes with each issue (the one Claude bundle):** `issue-NN.json` (with `rulings` and `receipts`), the `issues.json` entry.
 * **Once a year:** the volume `story` in `history.json`, and flagging the season-review issue `"season_final": true`.
 * **By hand, rarely:** `settings.json` (league rules changed), a hand `verdicts` override or trade obituary in `ledger.json`, a Toilet Bowl entry, a rename the pull could not match.
 
@@ -58,7 +58,7 @@ So: **upload the issue files, wait about a minute, and the site is rebuilt, incl
 |Path|What it is|Who writes it|
 |-|-|-|
 |`data/bios/<handle>.json`|stable desk bio per manager (see 6b): story paragraph 1, The type, Signature move; changes only on a rewrite|**Claude**|
-|`data/bios/weekly/<handle>.json`|weekly bio laid over the stable one by `bs.load_bio()` (`merge_bio()` in `build_site.py`); returned every issue|**Claude**|
+|`data/bios/weekly/<handle>.json`|weekly bio laid over the stable one by `bs.load_bio()` (`merge_bio()` in `build_site.py`); not written weekly (season start and end only)|**Claude**|
 |`DYNASTREE_STATE.md`|weekly memory: open threads, voice bits, poll memory (keep in the repo root so it is in every zip)|Claude returns it every issue, you upload|
 |`DYNASTREE_ISSUE_GUIDE.md`|stable rules for making an issue (repo root)|Claude returns it only when a rule changes, you upload|
 |`DYNASTREE_REFERENCE.md`|this file: how the site, scripts and pages work (repo root)|Claude returns it only when the build changes, you upload|

@@ -45,7 +45,7 @@ Claude must, in this order:
 Prepare the next issue. Follow DYNASTREE_ISSUE_GUIDE.md and DYNASTREE_STATE.md. Numbers come only from
 the attached brief.json (never type a record, score, FAAB, or pick). Check ready_for_new_issue, show me
 a short data summary first, then write issue-NN.json in the schema of issue_template (previous_issue_json is a trimmed
-voice sample), the new data/issues.json entry, the 12 weekly bios and the updated DYNASTREE_STATE.md. Chat log is the narrative source.
+voice sample), the new data/issues.json entry, the updated DYNASTREE_STATE.md. Chat log is the narrative source.
 Please do not give a preview or extras to keep token allowance low.
 ```
 
@@ -53,13 +53,12 @@ Attach: the chat log, `DYNASTREE_STATE.md`, `DYNASTREE_ISSUE_GUIDE.md` and `brie
 
 ### Where to put files Claude hands back
 
-For a normal issue Claude returns **`issue-NN.json`, the `issues.json` entry, the twelve manager bios and the updated `DYNASTREE_STATE.md`** (more only if a style or code change was requested). Upload each to the same path in GitHub (**Add file > Upload files**, or the pencil icon on an existing file; for a new folder, type the path in the filename box). Commit to `main`.
+For a normal issue Claude returns **`issue-NN.json`, the `issues.json` entry, the updated `DYNASTREE_STATE.md`** (more only if a style or code change was requested). Upload each to the same path in GitHub (**Add file > Upload files**, or the pencil icon on an existing file; for a new folder, type the path in the filename box). Commit to `main`.
 
 |File Claude returns|Upload to|New or replace|
 |-|-|-|
 |`issue-NN.json`|`data/issues/<season>/issue-NN.json`|new|
 |`issues.json` (or its new entry, pasted at the top)|`data/issues.json`|replace|
-|`<handle>.json` (all 12 weekly bios)|`data/bios/weekly/<handle>.json`|replace|
 |`DYNASTREE_STATE.md`|repo root|replace|
 
 Never upload `index.html`, `issues/.../index.html`, anything in `managers/`, `data/brief.json`, or anything else the Action writes; it is rebuilt on every push. If Claude changed `scripts/`, `css/`, `js/`, or `scripts/templates/`, it will say so and give the exact path for each file.
@@ -71,7 +70,7 @@ Never upload `index.html`, `issues/.../index.html`, anything in `managers/`, `da
 1. **Wait for final data.** Monday night games done, then the Tuesday 11:00 UTC or Wednesday 13:00 UTC Action run. To force it earlier: GitHub > **Actions** > "Update league data" > **Run workflow**. Then open `brief.json` and check `ready_for_new_issue` is `true` and `data_pulled_at` is after the games. You never run any script yourself.
 2. **Start a chat** with the four items in section 1 and the prompt there.
 3. **Claude shows the data summary.** You confirm or add narrative notes.
-4. **Claude writes** `issue-NN.json` (including its `rulings` and `receipts`, section 9), the `issues.json` entry, the 12 weekly bios, and the updated `DYNASTREE_STATE.md`. That is the whole bundle: prediction results, receipts, pick grades, the champion and the season close are all automatic.
+4. **Claude writes** `issue-NN.json` (including its `rulings` and `receipts`, section 9), the `issues.json` entry, and the updated `DYNASTREE_STATE.md`. That is the whole bundle: prediction results, receipts, pick grades, the champion and the season close are all automatic.
 5. **You upload** the files to the paths in section 1 (one commit). The Action rebuilds the site and a new `brief.json` automatically.
 6. **Check the live site:** home page banner and ticker, the new issue page, standings order, one or two manager pages (new week in the game log, new quotes under "What the desk said"), and that no section says "failed to load". Open the Actions tab if anything is off.
 7. **Update `DYNASTREE_STATE.md`** (section 14 checklist) so the next chat starts correct.
@@ -115,8 +114,8 @@ The pull prints `MAXPF check: ...` in the Action log (GitHub > Actions > the run
 
 ## 6b-weekly. WEEKLY BITS OF THE MANAGER PAGES (bios, trade machine, market flag)
 
-* **Words (bios):** each manager has a **stable bio** `data/bios/<handle>.json` (tagline, the four-blurb `file`, per-season `headline`, `story`, `takes`, `drama`; the wealth line on each manager page is automatic, do not write it) and a **weekly bio** `data/bios/weekly/<handle>.json` that the build lays over it. The stable bio keeps the parts that do not change (story paragraph 1, The type, Signature move). Claude only ever writes the weekly file.
-* **Weekly bio update (part of every issue):** Claude reads `bios` in `brief.json` (each manager's current merged bio for the active season) and returns all 12 `data/bios/weekly/<handle>.json`. A weekly file is complete for what it carries and replaces the previous one. Fields, all optional except `asof`:
+* **Words (bios):** each manager has a **stable bio** `data/bios/<handle>.json` (tagline, the four-blurb `file`, per-season `headline`, `story`, `takes`, `drama`; the wealth line on each manager page is automatic, do not write it) and a **weekly bio** `data/bios/weekly/<handle>.json` that the build lays over it. The stable bio keeps the parts that do not change (story paragraph 1, The type, Signature move). No weekly bio files are written during the season.
+* Bios are NOT part of weekly issues. Claude writes them twice a season: intros at the start (`data/bios/<handle>.json`) and detailed breakdowns at the end. Record, rank, points and transactions rebuild automatically. Ignore `bios_note` in `brief.json`.
   `{"asof": "Issue 9, through Week 8", "tagline": "...", "file": {"Nemesis": "...", "The desk is watching": "..."}, "season": "2026", "headline": "...", "story_keep": 1, "story": ["paragraph 2", "paragraph 3"], "takes": ["...", "..."]}`.
   `file` is a label-to-text map and lists only the blurbs that changed (normally Nemesis and The desk is watching). `story` replaces every paragraph after the first `story_keep` (default 1) of the stable bio, so write the whole tail. Facts must come from `brief.json` or the issue JSON, never from memory. The record, rank, points and transactions lines rebuild automatically; the prose changes only when the weekly files are uploaded. Desk quotes, takes and drama are mined from `data/issues/<season>/issue-*.json`. To rewrite paragraph 1 or The type, return a full stable bio instead and delete that manager's weekly file.
 * **Writing rule for new issues:** use the exact handle in every `desk` line and keep `wire.desk` and `bank.notes` filled for all managers, because those lines become the manager pages' quotes.
@@ -149,7 +148,7 @@ Copy the latest issue file; `data/issues/issue-template.json` is the empty skele
 |`quote`|`{text, by, desk}`|Quote of the week.|
 |`drama`|list of `{h, heat, p, desk}`|About 4; `heat` 0 to 100+.|
 |`hits`|list of `[quote, who]`|Chat greatest hits.|
-|`trades`|`{note, items:[{t, a, as, b, bs, ay, by, desk}]}`|Hypothetical trade machine. `as/bs` are asset lists, `ay/by` the reasons. `note` is exactly "The Hypothetical Trade Machine stays open through Week 12." (no Trade Finder or 10% wording).|
+|`trades`|`{note, items:[{t, a, as, b, bs, ay, by, desk}]}`|Hypothetical trade machine. `as/bs` are asset lists, `ay/by` the reasons. `note` is always an empty string: the section has no lead-in.|
 |`pre`|list of `{a, b, pa, pb, wa, wb, ma, mb, la, lb, edge, desk}`|One per Week N+1 game. `pa/pb` projections, `wa/wb` win % (sum 100), `ma/mb` must-get-right, `la/lb` landmines. Records are filled from data.|
 |`motw`|same as `pre` plus `stakes`, `sw`, `verdict`|`sw` = `[[handle, [strengths x3], [weak links x3]], [other handle, ...]]`. `stats` is computed.|
 |`bottom`|`{paras:[...]}`|Bottom line. The MAXPF explainer is appended automatically only for issues in `EXPLAIN` in `build_site.py` (Issue 4); other issues use `closer`.|
@@ -191,7 +190,7 @@ Copy the latest issue file; `data/issues/issue-template.json` is the empty skele
 * [ ] Change "Last updated" and "Next issue" at the top of `DYNASTREE_STATE.md`.
 * [ ] Display text owned by the build, not the issue file (as of Issue 6 feedback): remove "Grouped by manager. Gold marks the Waiver Wire MVP, green the Desk Favorite." under Transactions, and shorten the trade-values footer to "Values: FantasyCalc dynasty trade values (superflex, 12 teams, full PPR)" (linked, no lock date or pick/FAAB sentence). Both live in the build scripts, so they need a repo change, not an issue edit.
 * [ ] Issue values: after the Action builds the issue, `data/issues/<year>/values-NN.json` exists (it freezes every FantasyCalc number the issue shows).
-* [ ] Manager bios: all 12 `data/bios/weekly/*.json` uploaded (new `asof`, new story tail, refreshed Nemesis and watching blurbs). - [ ] Section 7 baseline order. [ ] Section 8 bits. [ ] Sections 12 and 13 threads, predictions, poll.
+* [ ] Section 7 baseline order. [ ] Section 8 bits. [ ] Sections 12 and 13 threads, predictions, poll.
 * [ ] Upload the files from the table in section 1 together in one commit.
 * [ ] After the Action finishes, open one manager page and confirm the new week and a new desk quote appear (manager pages rebuild automatically; no extra upload).
 * [ ] Renames are now detected automatically (same Sleeper user id, new handle) and the old handle is added to `former_names`. Check the Actions log for a `rename detected:` line. Add `former_names` by hand only for an old handle the pull could not match.

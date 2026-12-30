@@ -101,6 +101,11 @@ def slim_bios(season):
                   "season": y, "headline": sd.get("headline"), "story": sd.get("story"), "takes": sd.get("takes")}
     return out
 
+def bio_block(season):
+    """Bios are written twice a season (intros at the start, breakdowns at the end), so weekly briefs leave them out."""
+    return {"bios": slim_bios(season),
+            "bios_note": "Only for season intros or end-of-season breakdowns (see the issue guide, 6b-weekly). Skip for any other issue."}
+
 def main():
     reg = bs.ss.load()
     season = bs.ss.active(reg) or bs.display_season()
@@ -114,7 +119,8 @@ def main():
     covered = {i.get("wire_week") for i in man if i.get("wire_week")}
     warn = []
     if not final:
-        brief = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "season": season,
+        brief = {**bio_block(season),     # offseason: season intros
+                 "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "season": season,
                  "volume": bs.vol(season), "ready_for_new_issue": False, "phase": league.get("phase"),
                  "warnings": [f"Season {season} has no final weeks yet (phase: {league.get('phase')}). Offseason moves carried in: "
                               f"{sum(1 for t in bs.txfeed() if t['week'] == 0)}. The Volume {bs.vol(season)} opener is a look-forward issue, "
@@ -194,11 +200,11 @@ def main():
         "managers": {k: v.get("team_name") for k, v in bs.managers().items() if v.get("active", True)},
         "alumni": [k for k, v in bs.managers().items() if not v.get("active", True)],
         "league": {k: league.get(k) for k in ("league_id", "name", "season", "volume", "roster_positions", "waiver_budget")},
-        "bios": slim_bios(season),
-        "bios_note": "Write data/bios/weekly/<handle>.json (see the issue guide, 6b-weekly). Paragraph 1 of each story is kept from the stable bio; the weekly file replaces everything after it.",
         "previous_issue_json": slim_prev(prev_json),
         "issue_template": bs.jload("data/issues/issue-template.json"),
     }
+    if se["decided"]:
+        brief.update(bio_block(season))     # champion decided: end-of-season breakdowns
     out = os.path.join(bs.ROOT, "data", "brief.json")
     json.dump(brief, open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"brief written: ready={ready}, Issue {nxt['no']} = Week {nxt['wire_week']} post-game + Week {nxt['pre_week']} pre-game, {os.path.getsize(out)//1024} KB")
