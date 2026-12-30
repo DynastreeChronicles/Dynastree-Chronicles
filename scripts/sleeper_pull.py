@@ -45,7 +45,7 @@ OUT = DATA                                   # main() points this at data/<seaso
 CACHE = os.path.normpath(os.path.join(HERE, "..", ".cache"))
 
 # MAXPF = Max PF = the points of each week's OPTIMAL lineup (the best legal lineup the
-# roster could have started), summed over final weeks. This is the same idea as Sleeper's
+# roster could have started), summed over final REGULAR-SEASON weeks (playoff weeks never count). This is the same idea as Sleeper's
 # built-in "Max PF" and it is what orders the next season's rookie draft (lowest MAXPF = 1.01).
 #
 # It is NOT starters + bench. That number is kept as `roster_points` for reference only.
@@ -53,7 +53,7 @@ CACHE = os.path.normpath(os.path.join(HERE, "..", ".cache"))
 # True  -> IR/taxi players may be used to build the optimal lineup
 # False -> only players who were eligible to be started (IR/taxi excluded)
 MAXPF_INCLUDE_RESERVE = False
-MAXPF_DEFINITION = "optimal lineup points per week, summed (Sleeper Max PF)"
+MAXPF_DEFINITION = "optimal lineup points per regular-season week, summed (Sleeper Max PF)"
 
 SLOT_ELIGIBLE = {
     "QB": {"QB"}, "RB": {"RB"}, "WR": {"WR"}, "TE": {"TE"}, "K": {"K"}, "DEF": {"DEF"},
@@ -256,7 +256,7 @@ def build_transactions(lid, weeks, rmeta, after=None, force_week=None):
     return out
 
 
-def build_standings(weeks, info):
+def build_standings(weeks, info, playoff_start):
     """weeks: FINAL weeks only. info: {roster_id: {"manager", "faab_remaining"}}.
     Rank = wins (ties count half), then points for. Movement compares with the previous final week."""
     def agg(ws):
@@ -264,7 +264,8 @@ def build_standings(weeks, info):
         for wk in ws:
             for t in wk["teams"]:
                 x = a[t["roster_id"]]
-                x["pf"] += t["points"]; x["pa"] += t["opponent_points"] or 0; x["maxpf"] += t["maxpf"]
+                x["pf"] += t["points"]; x["pa"] += t["opponent_points"] or 0
+                x["maxpf"] += t["maxpf"] if wk["week"] < playoff_start else 0   # draft order: regular season only
                 x["w"] += t["result"] == "W"; x["l"] += t["result"] == "L"; x["t"] += t["result"] == "T"
         return a
 
@@ -357,6 +358,18 @@ def pull_draft(lid, rid_name):
                 print(f"Draft: wrote draft.json ({len(rows)} picks, {d.get('type')} draft finished {se.draft_meta(d)['completed_at']})")
     except Exception as ex:
         print(f"::warning::draft pull skipped ({ex})")
+
+
+def playoff_week(src):
+    """First playoff week: Sleeper's setting, else data/settings.json, else 15."""
+    start = (src.get("settings") or {}).get("playoff_week_start")
+    if not start:
+        try:
+            with open(os.path.join(ROOT, "data", "settings.json"), encoding="utf-8") as f:
+                start = json.load(f).get("playoff_start")
+        except Exception:
+            start = None
+    return int(start or 15)
 
 
 def detect_result(lid, src, weeks, rid_name):
@@ -546,7 +559,7 @@ def main():
                   "sleeper_maxpf": rmeta[rid].get("sleeper_ppts"),
                   "faab_remaining": budget - (rmeta[rid]["roster"].get("settings") or {}).get("waiver_budget_used", 0)}
             for rid in rmeta}
-    rows = build_standings(final_weeks, info)
+    rows = build_standings(final_weeks, info, playoff_week(src))
     dump("standings.json", rows)
     check_against_sleeper(rows, final_weeks, state)
 
