@@ -50,9 +50,10 @@ CACHE = os.path.normpath(os.path.join(HERE, "..", ".cache"))
 #
 # It is NOT starters + bench. That number is kept as `roster_points` for reference only.
 #
-# True  -> IR/taxi players may be used to build the optimal lineup
-# False -> only players who were eligible to be started (IR/taxi excluded)
-MAXPF_INCLUDE_RESERVE = False
+# Sleeper only reports who is on IR TODAY, not who was on it in a past week. Dropping today's IR players would
+# erase points they scored while still active, so they stay in. Taxi players are always excluded.
+# (A player who was on IR in a given week normally scored 0 that week, so keeping him changes nothing.)
+MAXPF_INCLUDE_RESERVE = True
 MAXPF_DEFINITION = "optimal lineup points per regular-season week, summed (Sleeper Max PF)"
 
 SLOT_ELIGIBLE = {
@@ -171,12 +172,12 @@ def process_week(lid, week, rmeta, slots, final):
         pp = m.get("players_points") or {}
         starters = [s for s in (m.get("starters") or []) if s and s != "0"]
         players = list(m.get("players") or [])
-        blocked = rmeta[rid]["reserve"] | rmeta[rid]["taxi"]
+        blocked = rmeta[rid]["taxi"] | (set() if MAXPF_INCLUDE_RESERVE else rmeta[rid]["reserve"])
         startable = (set(players) - blocked) | set(starters)
         bench = [p for p in players if p not in set(starters)]
 
         points = m.get("points") or 0
-        pool = players if MAXPF_INCLUDE_RESERVE else list(startable)
+        pool = list(startable)
         roster_pts = sum(pp.get(p, 0) for p in pool)       # starters + bench, reference only
         bench_pts = sum(pp.get(p, 0) for p in bench if p in startable)
         opt = optimal_lineup(slots, [(p, pp.get(p, 0)) for p in pool])
