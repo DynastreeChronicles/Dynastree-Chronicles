@@ -27,7 +27,7 @@ Desk order after Issue 4 (Issues 5 through 15 carried no separate power-rankings
 
 * **Format (from the user):** Issue 18 = championship review and awards. Issue 19 (a week later) = season review, player by player, and Volume 2 (starts in the offseason). Check `ready_for_new_issue` for 19, since it adds no new week.
 * **Week 17:** Zygon vs fumbduckdumbfuck (title, Match of the Week); Hades9mm vs C33DeezNutzz (third place); StealingGas vs YesChef23; Johnny4Skins vs CMac91.
-* **Rookie order (user's ruling, replaces all earlier ones):** Sleeper's Max PF, REGULAR SEASON ONLY (Weeks 1-14). No playoff weeks. The brief and site include playoffs, so do not quote their MAXPF or draft slots. Website fix still needed.
+* **Rookie order (user's ruling, replaces all earlier ones):** Sleeper's Max PF, REGULAR SEASON ONLY (Weeks 1-14). No playoff weeks. Fixed in scripts/sleeper_pull.py; quote MAXPF and draft slots only from a brief pulled after that file is uploaded (check: Sarge71 MAXPF should be below 1839.68).
 * FAAB: Darkspaces $0, StealingGas $94, Hades9mm $159, Snipe58 $400, YesChef23 $448, Zygon $493; the other six $500.
 * Chat showed moves missing from the Week 15 feed (Zygon Jets DEF and Rattler adds, Bateman drop; Darkspaces Virgil, Estime, Tremble adds; Hades9mm Flournoy drop). Left out of print; they may appear in the next feed. Older: Carson Beck and Deshaun Watson moves still unprinted.
 * Issue 15 predictions ruled: 0 miss, 1 hit.
