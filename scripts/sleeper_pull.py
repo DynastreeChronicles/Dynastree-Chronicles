@@ -256,9 +256,11 @@ def build_transactions(lid, weeks, rmeta, after=None, force_week=None):
     return out
 
 
-def build_standings(weeks, info, playoff_start):
+def build_standings(weeks, info, playoff_start=None):
     """weeks: FINAL weeks only. info: {roster_id: {"manager", "faab_remaining"}}.
     Rank = wins (ties count half), then points for. Movement compares with the previous final week."""
+    playoff_start = playoff_start or playoff_week({})   # other scripts call this without it
+
     def agg(ws):
         a = defaultdict(lambda: defaultdict(float))
         for wk in ws:
