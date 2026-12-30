@@ -129,6 +129,12 @@ def find_league(season, entry=None, required=True):
     return hits[0]
 
 
+def positions(pid):
+    """Every position Sleeper lets this player start at (some have two, or one that differs from their listed position)."""
+    p = PLAYERS.get(str(pid)) or {}
+    return set(p.get("fantasy_positions") or [p.get("position", "UNK")])
+
+
 def optimal_lineup(slots, pool):
     """pool: list of (pid, pts). Fill least-flexible slots first, best player each time."""
     order = sorted((s for s in slots if s in SLOT_ELIGIBLE), key=lambda s: len(SLOT_ELIGIBLE[s]))
@@ -136,7 +142,7 @@ def optimal_lineup(slots, pool):
     used, total = set(), 0.0
     for s in order:
         for pid, pts in ranked:
-            if pid not in used and pinfo(pid)[1] in SLOT_ELIGIBLE[s]:
+            if pid not in used and positions(pid) & SLOT_ELIGIBLE[s]:
                 used.add(pid)
                 total += pts
                 break
@@ -175,6 +181,10 @@ def process_week(lid, week, rmeta, slots, final):
         blocked = rmeta[rid]["taxi"] | (set() if MAXPF_INCLUDE_RESERVE else rmeta[rid]["reserve"])
         startable = (set(players) - blocked) | set(starters)
         bench = [p for p in players if p not in set(starters)]
+
+        for p in set(players) - startable:        # shows in the Action log, to explain any gap with Sleeper's Max PF
+            if pp.get(p, 0):
+                print(f"  MAXPF left out: week {week}, {rmeta[rid]['manager']}, {pinfo(p)[0]} (taxi), {pp[p]} points")
 
         points = m.get("points") or 0
         pool = list(startable)
