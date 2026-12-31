@@ -215,7 +215,7 @@ def process_week(lid, week, rmeta, slots, final):
             "opponent_points": round(pts_by_rid[opp[rid]], 2) if rid in opp else None,
             "result": result,
         })
-    return {"week": week, "final": final, "teams": teams}
+    return {"week": week, "final": final, "league_id": str(lid), "teams": teams}
 
 
 def build_transactions(lid, weeks, rmeta, after=None, force_week=None):
@@ -267,6 +267,17 @@ def build_transactions(lid, weeks, rmeta, after=None, force_week=None):
     return out
 
 
+# Sleeper's own final regular-season Max PF, copied from the app. Keyed by league id, which changes every season,
+# so these can never carry into a later year. They replace our calculation once the whole regular season is in.
+OFFICIAL_MAXPF = {
+    "1389008727859806208": {   # 2026
+        "Sarge71": 1710.18, "Snipe58": 1785.08, "Darkspaces": 1790.34, "YesChef23": 1899.92,
+        "Johnny4Skins": 2001.12, "fumbduckdumbfuck": 2071.56, "StealingGas": 2147.08, "C33DeezNutzz": 2153.84,
+        "CMac91": 2164.30, "Hades9mm": 2252.04, "Painty69": 2334.68, "Zygon": 2471.08,
+    },
+}
+
+
 def build_standings(weeks, info, playoff_start=None):
     """weeks: FINAL weeks only. info: {roster_id: {"manager", "faab_remaining"}}.
     Rank = wins (ties count half), then points for. Movement compares with the previous final week."""
@@ -289,6 +300,12 @@ def build_standings(weeks, info, playoff_start=None):
     cur = agg(weeks)
     rk = ranks(cur)
     pk = ranks(agg(weeks[:-1])) if len(weeks) > 1 else rk
+    official = {}
+    if weeks and max(w["week"] for w in weeks) >= playoff_start - 1:
+        official = OFFICIAL_MAXPF.get(str(weeks[-1].get("league_id")), {})
+    for rid, a in cur.items():
+        if info[rid]["manager"] in official:
+            a["maxpf"] = official[info[rid]["manager"]]
     rows = []
     for rid, a in cur.items():
         rows.append({
