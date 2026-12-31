@@ -371,6 +371,25 @@ def dump(name, obj, base=None):
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
 
 
+def add_pick_owners(rows, draft_id, rid_name):
+    """Adds "orig" (whose pick the slot originally was) to each row, so trade trees can follow a traded pick to its player."""
+    try:
+        slots = (get(f"/draft/{draft_id}") or {}).get("slot_to_roster_id") or {}
+        orig = {}
+        for p in get(f"/draft/{draft_id}/picks") or []:
+            md = p.get("metadata") or {}
+            name = f"{md.get('first_name', '')} {md.get('last_name', '')}".strip().lower()
+            rid = slots.get(str(p.get("draft_slot")))
+            if rid is not None:
+                orig[(p.get("round"), name)] = rid_name.get(int(rid))
+        for row in rows:
+            who = orig.get((row.get("r"), str(row.get("name", "")).strip().lower()))
+            if who:
+                row["orig"] = who
+    except Exception as ex:
+        print(f"  note: draft pick owners not recorded ({ex})")
+
+
 def pull_draft(lid, rid_name):
     """Record the league's finished draft. draft_meta.json (draft date, type) is refreshed every run. draft.json (one row per
     pick) is written only when it does not exist yet, so a hand-made one (the startup draft, with its auto-pick flags) is never
@@ -383,6 +402,7 @@ def pull_draft(lid, rid_name):
         dump("draft_meta.json", se.draft_meta(d))
         if not os.path.exists(os.path.join(OUT, "draft.json")):
             rows = se.draft_records(get(f"/draft/{d['draft_id']}/picks"), rid_name)
+            add_pick_owners(rows, d["draft_id"], rid_name)
             if rows:
                 dump("draft.json", rows)
                 print(f"Draft: wrote draft.json ({len(rows)} picks, {d.get('type')} draft finished {se.draft_meta(d)['completed_at']})")
