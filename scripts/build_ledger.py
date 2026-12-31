@@ -225,10 +225,84 @@ def trade_panel(L):
     return (value_note() + '<h3 class="sub">Every trade, biggest first</h3>' + trades + '<h3 class="sub">Obituaries</h3>' + cem)
 
 # ------------------------------------------------------------------ page
+def tree_key(x):
+    """One identity per asset: a player by name, a pick by season, round and original owner."""
+    return ("k", str(x["season"]), int(x["round"]), x.get("original_owner")) if "round" in x else ("p", norm(x["name"]))
+
+
+def received(side):
+    return (side.get("receives_players") or []) + (side.get("receives_picks") or [])
+
+
+def asset_name(x):
+    if "round" in x:
+        return f'{x["season"]} {bs.ordinal(int(x["round"]))} ({x.get("original_owner") or "?"})'
+    return x["name"]
+
+
+def tree_panel():
+    """Each trade where something received was later traded again, followed branch by branch."""
+    moves = sorted((bs.canon(t) for y in sorted(ss.load()) for t in jload(f"data/{y}/transactions.json", []) or []),
+                   key=lambda t: t.get("created", 0))
+    trades = [t for t in moves if t.get("type") == "trade"]
+
+    def next_trade(k, holder, after):
+        for t in trades:
+            if t.get("created", 0) <= after:
+                continue
+            sides = t.get("sides") or []
+            if any(s["manager"] == holder for s in sides) and any(s["manager"] != holder and k in map(tree_key, received(s)) for s in sides):
+                return t
+        return None
+
+    def ending(x, holder, after):
+        k = tree_key(x)
+        for t in moves:
+            if t.get("created", 0) > after and t.get("type") != "trade" and t.get("manager") == holder and k[0] == "p":
+                if k[1] in [norm(d["name"] if isinstance(d, dict) else d) for d in t.get("dropped") or []]:
+                    return "later dropped"
+        if k[0] == "p":
+            return "not traded again"
+        d = jload(f"data/{k[1]}/draft.json", None)
+        if not d:
+            return "pick not used yet"
+        for q in d if isinstance(d, list) else d.get("picks", []):     # "orig" = the pick slot's original owner, when the pull records it
+            if q.get("r") == k[2] and q.get("orig") == k[3]:
+                return f'became {q["name"]}'
+        return "pick used (player not linked)"
+
+    def branches(items, holder, after):
+        flips, rows = {}, []
+        for x in items:
+            t = next_trade(tree_key(x), holder, after)
+            if t:
+                flips.setdefault(t["id"], (t, []))[1].append(x)
+            else:
+                rows.append(f'<li>{esc(asset_name(x))} <small>{esc(ending(x, holder, after))}</small></li>')
+        for t, sent in flips.values():
+            back = next(s for s in t["sides"] if s["manager"] == holder)
+            others = sum(len(received(s)) for s in t["sides"] if s["manager"] != holder)
+            part = f' <small>(part of a package of {others} assets)</small>' if others > len(sent) else ""
+            got = branches(received(back), holder, t.get("created", 0)) or "<li><small>nothing but FAAB</small></li>"
+            rows.append(f'<li><details open><summary>{esc(", ".join(map(asset_name, sent)))} traded, Week {t["week"]}{part}</summary>'
+                        f'<small>{esc(holder)} got back:</small><ul>{got}</ul></details></li>')
+        return "".join(rows)
+
+    out = []
+    for t in reversed(trades):
+        c = t.get("created", 0)
+        if not any(next_trade(tree_key(x), s["manager"], c) for s in t["sides"] for x in received(s)):
+            continue
+        sides = "".join(f'<li><b>{esc(s["manager"])} received</b><ul>{branches(received(s), s["manager"], c)}</ul></li>' for s in t["sides"])
+        title = " &harr; ".join(esc(s["manager"]) for s in t["sides"])
+        out.append(f'<details class="tt"><summary>Week {t["week"]}: {title}</summary><ul>{sides}</ul></details>')
+    return "".join(out) or '<p class="lg-empty">No traded assets have been flipped yet.</p>'
+
+
 JS = '''<script>(function(){var t=document.querySelectorAll('.lg-tabs button'),p=document.querySelectorAll('.lg-panel');
 function show(id){t.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===id)});p.forEach(function(x){x.hidden=x.id!==id})}
 t.forEach(function(b){b.onclick=function(){show(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t)}});
-show(location.hash==='#drafts'?'drafts':'trades');
+show(location.hash==='#drafts'?'drafts':location.hash==='#trees'?'trees':'trades');
 var K='all',R=[].slice.call(document.querySelectorAll('tr.pk')),m=document.getElementById('dgm'),q=document.getElementById('dgq'),n=document.getElementById('dgn');
 function go(){if(!m)return;var s=q.value.toLowerCase().trim(),v=0,f=K!=='all'||m.value||s;
 R.forEach(function(r){var ok=(K==='all'||r.dataset.v===K)&&(!m.value||r.dataset.m===m.value)&&(!s||r.dataset.p.indexOf(s)>-1);r.hidden=!ok;if(ok)v++});
@@ -259,8 +333,8 @@ def build():
     LV.update(jload("data/market/ledger_values.json", {}) or {})
     hero = ('<section class="hf-hero"><small>Receipts on file</small><h2>Draft <i>&amp;</i> Trade Ledger</h2>'
             '<p>In dynasty, draft capital is everything. See how every pick aged and which trades deserve a eulogy.</p></section>')
-    body = (hero + '<div class="lg-tabs" role="tablist"><button data-t="trades" role="tab">The Blockbuster Registry</button><button data-t="drafts" role="tab">All-Time Draft History</button></div>'
-            f'<section class="lg-panel" id="drafts" hidden>{draft_panel(L)}</section><section class="lg-panel" id="trades">{trade_panel(L)}</section>')
+    body = (hero + '<div class="lg-tabs" role="tablist"><button data-t="trades" role="tab">The Blockbuster Registry</button><button data-t="drafts" role="tab">All-Time Draft History</button><button data-t="trees" role="tab">Trade Trees</button></div>'
+            f'<section class="lg-panel" id="drafts" hidden>{draft_panel(L)}</section><section class="lg-panel" id="trades">{trade_panel(L)}</section><section class="lg-panel" id="trees" hidden>{tree_panel()}</section>')
     p = os.path.join(ROOT, "ledger", "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write(shell(body))
     print(f'built ledger page ({len(L.get("verdicts", {}))} verdicts, {len(L.get("trades", {}))} trade notes)')

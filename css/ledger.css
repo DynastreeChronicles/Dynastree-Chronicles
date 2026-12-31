@@ -71,3 +71,8 @@ abbr[title]{text-decoration:none;cursor:help;color:var(--gold,#e6b94a)}
 .edge2 .ec small{font:700 .7rem Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.62);display:inline;opacity:1}
 .edge2 .ec b{font-weight:700;color:#fff}.edge2 .ec b.even{color:rgba(255,255,255,.75)}.edge2 .ec em{font-style:normal;font-weight:800;color:var(--hit);font-variant-numeric:tabular-nums}
 .edge2 .ear{color:rgba(255,255,255,.45)}.edge2 .flip{padding:.12rem .6rem;border-radius:99px;background:var(--mid);color:#1b1304;font:800 .72rem Oswald,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+/* Trade trees */
+.tt{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.8rem 1rem;margin:0 0 .8rem}
+.tt>summary,.tt summary{cursor:pointer;font-weight:700}
+.tt ul{list-style:none;margin:.3rem 0 .3rem .3rem;padding-left:.8rem;border-left:2px solid var(--gold,#e6b94a)}
+.tt li{margin:.3rem 0}.tt small{opacity:.7}
